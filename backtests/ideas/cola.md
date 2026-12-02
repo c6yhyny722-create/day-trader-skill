@@ -15,6 +15,7 @@ Monedas operables: BTC, ETH, SOL, DOGE y XLM. Métrica: R medio en el mundo real
 | 28/11/2026 | No operar tras una «barrida» (el interés abierto cae más de un 1,5 % en la última hora; aproxima liquidaciones) | idem | −0,04 frente a +0,16, peor en P1 y P2, igual en P3. Con umbral −2 % es mejor en P3: no es firme. 208 ops | 👀 en observación |
 | 28/11/2026 | Operar solo si los compradores agresivos van a favor (ratio comprador/vendedor de la última hora > 1,05 al comprar, < 0,95 al vender) | idem | +0,18 frente a +0,05, mejor en los 3 periodos y con todos los umbrales vecinos. IC +0,07 a +0,29. Pero quita casi la mitad de las operaciones y el R total baja (117 frente a 141) | 👀 en observación |
 | 28/11/2026 | Interés abierto 24 h (sube o baja más de un 3 %) | idem | Sin efecto claro: cambia de signo según el periodo | ❌ descartada |
+| 02/12/2026 | Fábrica de 11.232 estrategias (vídeo Hobbiecode): finalista «COMPRA viernes 00:00 Madrid si precio > EMA 200 1h, stop 2 ATR, obj. 3R» | YouTube, Hobbiecode | Búsqueda +0,35 R (252 ops); examen último año +0,23 R (97 ops), caída 14,8 R, gana en las 5 monedas. Pero 7 de 10 finalistas pierden en el examen: posible azar. `backtests/fabrica-estrategias-2026-12-02/` | 👀 en observación |
 
 ## Lo descartado de la misma guía, y por qué
 
