@@ -3,7 +3,7 @@ encontraron con BTC, ETH, SOL, DOGE y XLM. Aquí se prueban, sin tocar nada, en 
 usaron: LINK, XRP, ADA, LTC, BCH, AVAX, DOT, UNI y AAVE (Bitstamp, 3 años, mundo real con fugas).
 Apuesta escrita antes de mirar: si las candidatas son reales, mejoran el R medio también aquí.
 
-Solo simulación. Uso: python3 datos_nuevos.py CARPETA_DATOS
+Solo simulación. Uso: python3 datos_nuevos.py CARPETA_DATOS (si faltan velas, las baja de Bitstamp)
 """
 import json
 import os
@@ -34,7 +34,19 @@ def calma(carpeta, m, vw=10, pc=70):
     return {int(tt[k]) // 86400: bool(vol[k] <= np.percentile(vol[k - 365:k], pc)) for k in range(365, len(tt))}
 
 
+def asegurar_datos(carpeta):
+    """Baja de Bitstamp lo que falte (3 años de velas de 1h y 2.500 diarias) a la carpeta."""
+    os.makedirs(carpeta, exist_ok=True)
+    for m in NUEVAS + ["BTC"]:
+        for paso, cuantas, suf in ((3600, 26400, "1h"), (86400, 2500, "1d")):
+            ruta = os.path.join(carpeta, "%s-%s.json" % (m, suf))
+            if not os.path.exists(ruta):
+                with open(ruta, "w") as fh:
+                    json.dump(cripto.bajar_velas(m, paso, cuantas), fh)
+
+
 def main(carpeta):
+    asegurar_datos(carpeta)
     btc = calma(carpeta, "BTC")
     filas = []
     for m in NUEVAS:

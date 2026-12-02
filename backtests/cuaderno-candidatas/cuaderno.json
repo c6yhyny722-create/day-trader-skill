@@ -1,0 +1,20 @@
+{
+ "desde": "2026-12-02",
+ "filas": [
+  {
+   "moneda": "XLM",
+   "lado": "VENTA",
+   "vela_cierre_madrid": "2026-12-02 03:00",
+   "entrada": 0.122414,
+   "stop": 0.127109,
+   "objetivo": 0.11302399999999999,
+   "estado": "pendiente",
+   "R": null,
+   "calma_btc": true,
+   "calma_propia": true,
+   "sin_noche": false,
+   "vela_grande": false,
+   "sin_techo": true
+  }
+ ]
+}
