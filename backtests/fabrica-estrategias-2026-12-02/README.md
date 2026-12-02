@@ -99,7 +99,7 @@ Ideas medibles probadas en nuestra regla (mundo real, 5 monedas, 3 años; base +
 | **No operar si la volatilidad de BTC de 10 días está en su 30 % más alto del año** | **+0,131 R, mejor en los 3 años, caída 24,5 R, vecinos todos mejores, costes x2 +0,085** | ⭐ candidata |
 | ATR 1h sobre su media de 20 | +0,062 R | ❌ |
 | Mitad de riesgo tras 2 pérdidas | +0,072 R, total +86 R | ❌ |
-| Swap 0,03 % por noche | +0,065 R (hoy se cuenta 0) | ❓ mirar Quantfury |
+| Swap 0,03 % por noche | +0,065 R (hoy se cuenta 0) | ✅ Quantfury no cobra por noche: el 0 es correcto |
 
 Rachas normales de la regla (5 monedas juntas): hasta 18 pérdidas seguidas, 14 de 36 meses en negativo,
 peor mes -22,8 R (dic-2023), mejor mes +30 R.
