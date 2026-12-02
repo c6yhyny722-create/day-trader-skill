@@ -22,7 +22,7 @@ MONEDAS = fabrica.MONEDAS
 def resumen(rs):
     rs = np.array(rs, float)
     if len(rs) == 0:
-        return "—"
+        return "-"
     return "%+.3f R · %d ops · total %+.1f R · caída %.1f R" % (rs.mean(), len(rs), rs.sum(), fabrica.caida_max(rs))
 
 
