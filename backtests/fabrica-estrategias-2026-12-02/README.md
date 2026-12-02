@@ -58,3 +58,33 @@ Detalle por moneda, Monte Carlo y vecinos: `resultado.json`. Las 11.232: `todas.
   Queda en observación (cola de ideas); no cambia la regla actual.
 
 Repetir: `python3 fabrica.py CARPETA_DATOS .` (CARPETA_DATOS con BTC-1h.json … XLM-1h.json). ~15 min.
+
+## Comparación con nuestra regla (`comparar.py`, mundo real con fugas, 5 monedas)
+
+| | 2 primeros años | Último año |
+|---|---|---|
+| Nuestra regla (ruptura 20 + contexto 4h) | +0,075 R · 780 ops · caída 43,2 R | +0,115 R · 411 ops · caída 22,9 R |
+| Viernes 00:00, COMPRA, > EMA 200 | +0,327 R · 252 ops · caída 15,8 R | +0,206 R · 97 ops · caída 15,2 R |
+
+El viernes gana más por operación, pero salió de 11.232 pruebas y el martes, con la misma regla,
+pierde −0,39 R: los efectos por día son frágiles. El 80 % de las veces cae con nuestra regla ya
+abierta en la misma moneda (doble riesgo si se suman).
+
+### Filtros del vídeo aplicados a nuestra regla
+
+| Filtro | 2 primeros años | Último año |
+|---|---|---|
+| Sin filtro | +0,075 R · 780 | +0,115 R · 411 |
+| EMA 200 de 1h a favor | igual (nuestras señales ya lo cumplen) | igual |
+| **Vela de señal ≥ 1,5 ATR** | **+0,139 R · 438 · caída 13,6** | **+0,259 R · 237 · caída 11,5** |
+| Objetivo 3R en vez de 2R | +0,100 R · 600 | +0,077 R · 326 (peor) |
+
+Vela ≥ 1,5 ATR por años: P1 +0,19 (sin filtro +0,03), P2 +0,09 (+0,12), P3 +0,26 (+0,12).
+Vecinos: 1,25 ATR +0,11/+0,08/+0,16; 1,75 ATR +0,20/+0,06/+0,29. Costes al doble: +0,14 R,
+margen +0,03 a +0,25 (sin filtro +0,05, margen −0,04 a +0,13). Falla en P2: no cumple los tres periodos.
+
+### Bolsa americana (Yahoo 1h, 2 años, SPY, QQQ, AAPL, MSFT, NVDA, AMZN, META, TSLA, MSTR, GOOGL)
+
+Comprar en la apertura si el precio está sobre la EMA 200 de 1h, stop 2 ATR, objetivo 3R:
+lunes +0,02, martes +0,06, miércoles +0,01, jueves −0,21, viernes +0,06 R. El viernes no destaca:
+el efecto es solo de cripto (mercado 24/7; a las 00:00 del viernes la bolsa está cerrada).
