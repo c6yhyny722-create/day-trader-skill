@@ -1,13 +1,13 @@
 # Locución del vídeo «Probé 11.232 estrategias con IA»
 
 Texto limpio para leer en voz alta o para una herramienta de voz. Sin acotaciones ni notas internas.
-Ritmo recomendado: unas 150 palabras por minuto. «…» = pausa corta; cambio de apartado = pausa larga.
+Ritmo recomendado: unas 150 palabras por minuto.
 
-Palabras: 1730 (unos 12 minutos).
+Palabras: 2033 (unos 14 minutos).
 
 ## 1. Probé 11.232 estrategias de trading con IA…
 
-¿Has visto esos vídeos de «esta estrategia hizo un 35.000 %»? Yo también. Así que hice algo que casi nadie hace: cogí más de 30 ideas de vídeos de trading con inteligencia artificial, monté una trituradora de 11.232 estrategias y las puse a prueba con 3 años de datos reales y costes reales. Spoiler: casi todas eran humo. Pero una… una aguantó hasta el examen final. Quédate, porque al final te cuento cuál es, y las 5 reglas para que no te vuelvan a colar una curva bonita.
+¿Has visto esos vídeos de «esta estrategia hizo un 35.000 %»? Yo también. Así que hice algo que casi nadie hace: cogí más de 30 ideas de vídeos de trading con inteligencia artificial, monté una trituradora de 11.232 estrategias y las puse a prueba con 3 años de datos reales y costes reales. Spoiler: casi todas eran humo. Pero una… una aguantó hasta el examen final. Y te voy a enseñar por qué, para quien no tiene prisa, puede ser una herramienta más para ir sumando año tras año. Quédate, porque al final te cuento cuál es, y las 5 reglas para que no te vuelvan a colar una curva bonita.
 
 ## 2. Lo que este vídeo es… y lo que no
 
@@ -27,7 +27,7 @@ Nuestra regla es tan sencilla que cabe en una servilleta. Paso uno: miramos las 
 
 ## 6. Las fugas por donde se escapa el dinero
 
-Y aquí viene lo que casi ningún vídeo te cuenta: las fugas. En un backtest de juguete, entras al precio exacto y sin pagar nada. En la vida real pagas el diferencial entre compra y venta, que de noche y en fin de semana es más caro; pagas deslizamiento; entras tarde, porque la alerta llega al cierre de la vela; y a veces pagas comisiones o un coste por noche. Metiendo todo eso, nuestra regla gana de media 0,09 R por operación. Traducido: si arriesgas 100 euros, unos 9 euros por operación de media. Parece poco, ¿verdad? Es que el trading honesto se parece más a esto que a un treinta y cinco mil por ciento. Y ojo: es una media; por el camino hay rachas malas de verdad, que veremos más adelante.
+Y aquí viene lo que casi ningún vídeo te cuenta: las fugas. En un backtest de juguete, entras al precio exacto y sin pagar nada. En la vida real pagas el diferencial entre compra y venta, que de noche y en fin de semana es más caro; pagas deslizamiento; entras tarde, porque la alerta llega al cierre de la vela; y a veces pagas comisiones o un coste por noche. Metiendo todo eso, nuestra regla gana de media 0,09 R por operación. Traducido: si arriesgas 100 euros, unos 9 euros por operación de media. Parece poco, ¿verdad? Pues guárdate este número, porque en un rato vas a ver lo que hace cuando se repite cientos de veces al año. El trading honesto se parece más a esto que a un treinta y cinco mil por ciento… y, con paciencia, rinde mucho más de lo que parece. Eso sí, es una media: por el camino hay rachas malas de verdad, y también te las enseñaré.
 
 ## 7. 11.232 estrategias entran. ¿Cuántas salen?
 
@@ -53,22 +53,26 @@ De todo lo que probamos, solo una idea sobrevivió a todo: no operar cuando el m
 
 Y llegó el examen sorpresa. Todas estas ideas las encontramos mirando las mismas cinco monedas. ¿Y si solo funcionaban ahí por casualidad? Para saberlo, las probé en nueve monedas que nunca habíamos tocado, y antes de mirar dejé escrita la apuesta: si son reales, tienen que mejorar también aquí. Resultados: la calma mirando Bitcoin, aprobada, mejora en siete de las nueve monedas. La versión que mira cada moneda, aprobada pero justita. Y dos ideas que en nuestras monedas parecían buenísimas, no operar de madrugada y operar solo velas grandes… suspendidas. Sin este examen, una de ellas habría acabado dentro de la estrategia por pura suerte. Este examen es, probablemente, lo más valioso de todo el vídeo.
 
-## 13. Lo que te toca vivir aunque funcione
+## 13. Lo que te llevas y lo que pagas
 
-Y ahora, lo que casi nadie enseña: lo que te toca vivir aunque la estrategia funcione. En la simulación hubo una racha de catorce pérdidas seguidas. Dieciséis de treinta y siete meses acabaron en negativo. Y arriesgando el uno por ciento por operación, la cuenta llegó a estar un veinte por ciento por debajo de su máximo. Con límites prudentes, de 10.000 se habría pasado a unos 19.700 en tres años. ¿Está bien? Sí. ¿Es dinero diario sin esfuerzo? Para nada. Esto es paciencia. Y recuerda: es una simulación del pasado, no una promesa de nada. Si una caída del veinte por ciento te quitaría el sueño, arriesga menos.
+Vale, una ganancia media de una décima de lo que arriesgas por operación. Parece poco, ¿verdad? Pues mira lo que pasa cuando lo repites unas doscientas cuarenta veces al año. En la simulación, arriesgando el uno por ciento por operación, la cuenta pasó de diez mil a unos diecinueve mil setecientos en tres años: más o menos un veinticinco por ciento al año de media. Pero te cuento la verdad completa, porque es justo lo importante: no fue un veinticinco cada año. Fueron dos años tranquilos, un cinco y un diez por ciento, y un tercero muy bueno, de un setenta y uno. Si lo hubieras dejado el segundo año por aburrimiento, te habrías perdido lo mejor. Y el peaje existe: hubo una racha de catorce pérdidas seguidas y la cuenta llegó a estar un veinte por ciento por debajo de su máximo. Por eso esto es para gente sin prisa. Poquito, muchas veces, hace mucho con el tiempo. Y recuerda: es una simulación del pasado, no una promesa.
 
-## 14. Ahora manda el futuro, no el pasado
+## 14. Una herramienta más en tu caja
 
-¿Y ahora qué? Ahora manda el futuro. Desde el 2 de diciembre, cada señal de la estrategia se apunta sola en un cuaderno, junto a lo que habría hecho cada idea candidata. Son datos que nadie usó para encontrar las ideas: el examen definitivo. Y una regla de oro: ninguna idea entra en la estrategia si no aprueba el examen en monedas nuevas y si los datos en vivo no la respaldan. Aquí tienes el filtro de calma en tres líneas, para que veas que no hay magia: mides cuánto se ha movido Bitcoin en diez días, lo comparas con su último año y, si está en la parte más nerviosa, no operas.
+Y quiero dejar algo muy claro: esto no es para que tires lo que ya te funciona. Si tienes una estrategia que te va bien, o simplemente te gusta, quédatela. Esta es una herramienta más en tu caja. ¿Por qué sumar otra? Porque una regla distinta, que entra en otros momentos y en otras monedas, puede añadir ganancias a lo largo del año, y cuando sus rachas malas no coinciden con las de tu estrategia, la curva total se suaviza. Eso sí, un consejo de oro: si añades una estrategia, no dupliques el riesgo. Reparte el que ya usas entre las dos. Y pruébala primero en simulación, con calma. Para quien no tiene prisa, es una alternativa sencilla, con reglas claras y comprobada con datos.
 
-## 15. Llévatela y mejórala tú
+## 15. Ahora manda el futuro, no el pasado
 
-¿Te ha gustado la regla? Llévatela. Te dejo un kit gratis en la descripción: las reglas explicadas paso a paso, con lo bueno y lo malo, y el indicador para TradingView. Lo copias, lo pegas y lo ves en tu gráfico. Ojo: solo avisa, no compra ni vende por ti. Y lo más valioso: el método, para que examines tu propia estrategia antes de jugarte un euro. Úsala, cámbiala, mejórala… y si encuentras algo mejor, cuéntamelo en comentarios. Eso sí: pruébalo primero en simulación; el riesgo es tuyo.
+¿Y ahora qué? Esto no se queda aquí: la estrategia se estudia constantemente. Cada noche se buscan mejoras, cada semana se revisa todo, y el objetivo es subir los porcentajes sin perder calidad ni beneficio. Pero con una condición: manda el futuro. Desde el 2 de diciembre, cada señal de la estrategia se apunta sola en un cuaderno, junto a lo que habría hecho cada idea candidata. Son datos que nadie usó para encontrar las ideas: el examen definitivo. Y una regla de oro: ninguna idea entra en la estrategia si no aprueba el examen en monedas nuevas y si los datos en vivo no la respaldan. Aquí tienes el filtro de calma en tres líneas, para que veas que no hay magia: mides cuánto se ha movido Bitcoin en diez días, lo comparas con su último año y, si está en la parte más nerviosa, no operas.
 
-## 16. 5 reglas para que la IA no te la cuele
+## 16. Llévatela y mejórala tú
+
+¿Te ha gustado la regla? Llévatela. Te dejo un kit gratis en la descripción: las reglas explicadas paso a paso, con lo bueno y lo malo, y el indicador para TradingView. Lo copias, lo pegas y lo ves en tu gráfico. Ojo: solo avisa, no compra ni vende por ti. Y lo más valioso: el método, para que examines tu propia estrategia antes de jugarte un euro. Pruébala en simulación junto a tus estrategias de siempre y, si te convence, súmala con poco riesgo. Cámbiala, mejórala… y si encuentras algo mejor, cuéntamelo en comentarios. Eso sí: el riesgo siempre es tuyo.
+
+## 17. 5 reglas para que la IA no te la cuele
 
 Si te quedas con algo, que sea esto. Cinco reglas para que la inteligencia artificial no te la cuele. Una: mete todos los costes. Dos: guarda un trozo de datos sin mirar y examínate al final. Tres: compite contra entradas al azar con la misma gestión. Cuatro: mueve un poco los números; si la estrategia se rompe, era suerte. Y cinco, mi favorita: antes de que la IA te dé la razón, pídele tres motivos por los que tu idea puede fallar. Te sorprenderá lo distinta que es la respuesta.
 
-## 17. Gracias por llegar hasta aquí
+## 18. Gracias por llegar hasta aquí
 
-Y hasta aquí. Si este vídeo te ha ahorrado un susto, o un curso caro, ya ha valido la pena. Cuéntame en comentarios qué idea de YouTube quieres que pase por la trituradora la próxima vez. Recuerda: esto es educativo, son simulaciones, y en cripto puedes perder todo lo que inviertas. ¡Nos vemos en el próximo examen!
+Y hasta aquí. Si este vídeo te ha ahorrado un susto, o un curso caro, ya ha valido la pena. Y si no tienes prisa, ya tienes una herramienta más: sencilla, comprobada y que seguiremos mejorando. Cuéntame en comentarios qué idea de YouTube quieres que pase por la trituradora la próxima vez. Recuerda: esto es educativo, son simulaciones, y en cripto puedes perder todo lo que inviertas. ¡Nos vemos en el próximo examen!
