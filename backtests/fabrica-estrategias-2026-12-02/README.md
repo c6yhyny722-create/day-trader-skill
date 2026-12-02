@@ -88,3 +88,18 @@ margen +0,03 a +0,25 (sin filtro +0,05, margen −0,04 a +0,13). Falla en P2: no
 Comprar en la apertura si el precio está sobre la EMA 200 de 1h, stop 2 ATR, objetivo 3R:
 lunes +0,02, martes +0,06, miércoles +0,01, jueves −0,21, viernes +0,06 R. El viernes no destaca:
 el efecto es solo de cripto (mercado 24/7; a las 00:00 del viernes la bolsa está cerrada).
+
+## Curso «trading con Claude» (5 h) · `estudio_curso.py`
+
+Ideas medibles probadas en nuestra regla (mundo real, 5 monedas, 3 años; base +0,089 R, 1.191 ops, caída 43,2 R):
+
+| Idea | Resultado | Veredicto |
+|---|---|---|
+| Regímenes HMM de BTC (3 estados, sin futuro): operar solo en «tranquilo» | +0,136 R, mejor en los 3 años; inestable con 2 o 4 estados | La versión simple de abajo hace lo mismo |
+| **No operar si la volatilidad de BTC de 10 días está en su 30 % más alto del año** | **+0,131 R, mejor en los 3 años, caída 24,5 R, vecinos todos mejores, costes x2 +0,085** | ⭐ candidata |
+| ATR 1h sobre su media de 20 | +0,062 R | ❌ |
+| Mitad de riesgo tras 2 pérdidas | +0,072 R, total +86 R | ❌ |
+| Swap 0,03 % por noche | +0,065 R (hoy se cuenta 0) | ❓ mirar Quantfury |
+
+Rachas normales de la regla (5 monedas juntas): hasta 18 pérdidas seguidas, 14 de 36 meses en negativo,
+peor mes -22,8 R (dic-2023), mejor mes +30 R.
