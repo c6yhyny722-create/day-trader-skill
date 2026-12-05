@@ -1,0 +1,157 @@
+//@version=6
+// 10 cripto · ruptura 1h + contexto 4h · v2.1 (licencia MIT). Simulación: NO envía órdenes.
+// Misma regla probada en el estudio (trader-cripto/cripto.py): ruptura por cierre de 1h de las 20 velas
+// anteriores, EMA50 de 4h a favor, stop en el extremo de 10 velas (incluye la señal), zona de entrada
+// de 0,5 R medida desde el cierre y objetivo 2R. Mejoras técnicas tomadas de la v2: gráfico anfitrión de
+// 5 min, control de datos atrasados o con huecos, sin avisos repetidos ni símbolos duplicados.
+// Gráfico anfitrión: velas normales de 5 min de una cripto 24/7 (ej.: BITSTAMP:BTCUSD). La señal es de 1h.
+indicator("10 cripto · ruptura 1h y contexto 4h · v2.1", shorttitle="Cripto v2.1", overlay=true, max_bars_back=250)
+
+const string G = "Mercados (exchange:símbolo)"
+s1 = input.symbol("BITSTAMP:BTCUSD", "1", group=G, inline="s1")
+a1 = input.bool(true, "", group=G, inline="s1")
+s2 = input.symbol("BITSTAMP:ETHUSD", "2", group=G, inline="s2")
+a2 = input.bool(true, "", group=G, inline="s2")
+s3 = input.symbol("BITSTAMP:SOLUSD", "3", group=G, inline="s3")
+a3 = input.bool(true, "", group=G, inline="s3")
+s4 = input.symbol("BITSTAMP:DOGEUSD", "4", group=G, inline="s4")
+a4 = input.bool(true, "", group=G, inline="s4")
+s5 = input.symbol("BITSTAMP:XLMUSD", "5", group=G, inline="s5")
+a5 = input.bool(true, "", group=G, inline="s5")
+s6 = input.symbol("BITSTAMP:XRPUSD", "6 (solo información)", group=G, inline="s6")
+a6 = input.bool(false, "", group=G, inline="s6")
+s7 = input.symbol("BITSTAMP:HYPEUSD", "7 (solo información)", group=G, inline="s7")
+a7 = input.bool(false, "", group=G, inline="s7")
+s8 = input.symbol("BITSTAMP:ZECUSD", "8 (solo información)", group=G, inline="s8")
+a8 = input.bool(false, "", group=G, inline="s8")
+s9 = input.symbol("BITSTAMP:LINKUSD", "9 (solo información)", group=G, inline="s9")
+a9 = input.bool(false, "", group=G, inline="s9")
+s10 = input.symbol("BITSTAMP:ADAUSD", "10 (solo información)", group=G, inline="s10")
+a10 = input.bool(false, "", group=G, inline="s10")
+
+const string RGL = "Reglas y aviso"
+modo = input.string("Ambas", "Señales", options=["Solo COMPRA", "Solo VENTA", "Ambas"], group=RGL)
+nBrk = input.int(20, "Velas anteriores para la ruptura", minval=2, maxval=200, group=RGL)
+nStop = input.int(10, "Velas para el stop (incluye la señal)", minval=1, maxval=100, group=RGL)
+emaLen = input.int(50, "EMA de 4h", minval=2, maxval=200, group=RGL)
+zonaR = input.float(0.5, "Ancho de zona (R, con R = distancia del cierre al stop)", minval=0, maxval=5, step=0.1, group=RGL)
+objR = input.float(2.0, "Objetivo (R)", minval=0.5, maxval=10, step=0.5, group=RGL)
+avisarFuera = input.bool(false, "Avisar también rupturas fuera de zona (solo seguimiento)", group=RGL)
+usarVol = input.bool(false, "Exigir volumen relativo (experimental, no probado)", group=RGL)
+minVol = input.float(1.25, "Volumen / media de 20h anteriores", minval=0.1, step=0.05, group=RGL)
+ventana = input.int(15, "Máxima edad del cierre de 1h (minutos)", minval=5, maxval=30, step=5, group=RGL)
+verTabla = input.bool(true, "Mostrar tabla", group=RGL)
+
+const int H = 3600000
+const int M = 60000
+if not timeframe.isminutes or timeframe.multiplier != 5 or not chart.is_standard
+    runtime.error("Usa velas normales de 5 minutos en una cripto 24/7, por ejemplo BITSTAMP:BTCUSD. La señal sigue siendo de 1h.")
+
+// Datos de la última vela de 1h CERRADA ([1]) y de las anteriores, sin mirar el futuro.
+datos1h() =>
+    float hh = ta.highest(high, nBrk)
+    float ll = ta.lowest(low, nBrk)
+    float stL = ta.lowest(low, nStop)
+    float stS = ta.highest(high, nStop)
+    float volBase = ta.sma(volume, 20)
+    int tramo = math.max(nBrk, nStop - 1)
+    tramo := math.max(tramo, usarVol ? 20 : 0)
+    bool continuo = not na(time[tramo]) and time - time[tramo] == tramo * H
+    [time[1], time_close[1], close[1], hh[2], ll[2], stL[1], stS[1], volume[1], volBase[2], syminfo.mintick, continuo[1]]
+
+// Las dos últimas velas de 4h cerradas, para elegir la que ya estaba cerrada al empezar la vela de señal.
+datos4h() =>
+    float media = ta.ema(close, emaLen)
+    [time_close[1], close[1], media[1], bar_index[1], time_close[2], close[2], media[2], bar_index[2]]
+
+precio(float x, float tick) =>
+    str.tostring(math.round(x / tick) * tick, "0.############")
+
+madrid(int ts) =>
+    na(ts) ? "—" : str.format_time(ts, "dd/MM HH:mm", "Europe/Madrid")
+
+var array<string> simbolos = array.from(s1, s2, s3, s4, s5, s6, s7, s8, s9, s10)
+var array<bool> activos = array.from(a1, a2, a3, a4, a5, a6, a7, a8, a9, a10)
+var array<int> procesada = array.new_int(10, 0)
+var array<int> ultimoCierre = array.new_int(10, na)
+var array<string> estado = array.new_string(10, "Esperando dato")
+var table tb = table.new(position.top_right, 3, 11, bgcolor=color.new(color.black, 15), border_width=1)
+array<string> lineas = array.new_string()
+array<string> vistos = array.new_string()
+int reloj = barstate.isrealtime ? math.max(time_close, timenow) : time_close
+
+for i = 0 to 9
+    string sym = array.get(simbolos, i)
+    bool activo = array.get(activos, i)
+    if not activo
+        array.set(estado, i, "Desactivado")
+    else if array.includes(vistos, sym)
+        array.set(estado, i, "Duplicado")
+    else
+        array.push(vistos, sym)
+        [inicio, fin, c, hh, ll, stL, stS, vol, base, tick, continuo] = request.security(sym, "60", datos1h(), gaps=barmerge.gaps_off, lookahead=barmerge.lookahead_on, ignore_invalid_symbol=true)
+        [f4a, c4a, e4a, b4a, f4b, c4b, e4b, b4b] = request.security(sym, "240", datos4h(), gaps=barmerge.gaps_off, lookahead=barmerge.lookahead_on, ignore_invalid_symbol=true)
+        if barstate.isconfirmed
+            array.set(ultimoCierre, i, fin)
+            // Contexto: la última vela de 4h ya cerrada AL INICIO de la vela de 1h de señal (igual que el estudio).
+            bool reciente4 = not na(f4a) and not na(inicio) and f4a <= inicio
+            int f4 = reciente4 ? f4a : f4b
+            float c4 = reciente4 ? c4a : c4b
+            float e4 = reciente4 ? e4a : e4b
+            int b4 = reciente4 ? b4a : b4b
+            bool datosOK = not na(c) and not na(hh) and not na(ll) and not na(stL) and not na(stS) and not na(tick) and tick > 0 and continuo
+            bool contextoOK = not na(f4) and f4 <= inicio and inicio - f4 < 4 * H and not na(c4) and not na(e4) and b4 >= emaLen - 1
+            bool fresco = not na(fin) and fin - inicio == H and fin <= reloj and reloj - fin <= ventana * M
+            if na(fin)
+                array.set(estado, i, "Sin datos / símbolo no válido")
+            else if not fresco
+                if fin != array.get(procesada, i) or reloj - fin >= H + ventana * M
+                    array.set(estado, i, "Dato atrasado")
+            else if fin > array.get(procesada, i)
+                float rv = not na(base) and base > 0 and not na(vol) ? vol / base : na
+                bool volOK = not usarVol or (not na(rv) and rv >= minVol)
+                bool compra = modo != "Solo VENTA" and c > hh and c4 > e4
+                bool venta = modo != "Solo COMPRA" and c < ll and c4 < e4
+                if not datosOK or not contextoOK
+                    array.set(estado, i, "Historial incompleto / huecos")
+                else if not (compra or venta)
+                    array.set(estado, i, "Sin señal")
+                    array.set(procesada, i, fin)
+                else if not volOK
+                    array.set(estado, i, "Ruptura filtrada: volumen")
+                    array.set(procesada, i, fin)
+                else
+                    float nivel = compra ? hh : ll
+                    float stop = compra ? stL : stS
+                    // R como en el estudio: distancia del CIERRE al stop.
+                    float r = compra ? c - stop : stop - c
+                    if r <= 0
+                        array.set(estado, i, "Ruptura sin stop válido")
+                    else
+                        float borde = compra ? nivel + zonaR * r : nivel - zonaR * r
+                        bool enZona = compra ? c >= nivel and c <= borde : c <= nivel and c >= borde
+                        float obj = compra ? c + objR * r : c - objR * r
+                        string orden = compra ? "🟢 COMPRA (abrir largo)" : "🔴 VENTA (abrir corto)"
+                        array.set(estado, i, (compra ? "🟢 COMPRA" : "🔴 VENTA") + (enZona ? " · en zona" : " · fuera de zona"))
+                        if enZona or avisarFuera
+                            string zona = precio(math.min(nivel, borde), tick) + " a " + precio(math.max(nivel, borde), tick)
+                            string etiqueta = enZona ? "En zona de entrada" : "Fuera de zona: NO perseguir, solo seguimiento"
+                            string sl = "\n" + orden + " | " + sym + " | vela 1h cerrada " + madrid(fin) + " (Madrid) | cierre " + precio(c, tick)
+                            sl += "\n" + etiqueta + " | zona " + zona + " | stop " + precio(stop, tick) + " | objetivo " + str.tostring(objR) + "R " + precio(obj, tick)
+                            if usarVol
+                                sl += " | vol. " + str.tostring(rv, "0.00") + "×"
+                            array.push(lineas, sl)
+                    array.set(procesada, i, fin)
+
+if barstate.isconfirmed and array.size(lineas) > 0
+    alert("Escáner 1h · revisión " + madrid(time_close) + " (Madrid)" + "\n" + array.join(lineas, "\n") + "\n\nAviso técnico de simulación: no es una orden ni asesoramiento.", alert.freq_once_per_bar_close)
+plotshape(barstate.isconfirmed and array.size(lineas) > 0, title="Hay aviso", style=shape.diamond, location=location.top, color=color.yellow, size=size.tiny)
+
+if verTabla and barstate.islast
+    table.cell(tb, 0, 0, "Mercado", text_color=color.white)
+    table.cell(tb, 1, 0, "Cierre 1h (Madrid)", text_color=color.white)
+    table.cell(tb, 2, 0, "Estado", text_color=color.white)
+    for i = 0 to 9
+        table.cell(tb, 0, i + 1, array.get(simbolos, i), text_color=color.white)
+        table.cell(tb, 1, i + 1, madrid(array.get(ultimoCierre, i)), text_color=color.white)
+        table.cell(tb, 2, i + 1, array.get(estado, i), text_color=color.white)
