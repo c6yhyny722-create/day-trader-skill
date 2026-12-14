@@ -139,6 +139,35 @@ Hay dos tipos de revisión: el informe diario de las 08:47 y la revisión intrad
 
 **Las dos tareas existen como skills de Claude:** «informe-diario-cripto» y «revision-cripto-intradia».
 
+## Alertas de TradingView
+
+Desde el 14/12/2026 hay dos alertas activas. Solo la de 1h sigue la regla probada.
+
+| Alerta | Marco | Para qué |
+| --- | --- | --- |
+| 10 cripto 1h · ruptura 20 + contexto 4h | 1h, sobre BITSTAMP:BTCUSD | **Señales para operar.** Avisa de BTC, ETH, SOL, DOGE y XLM |
+| Escáner Tendencia 4h (17 cripto) | 4h, sobre BITSTAMP:BTCUSD | **Solo información.** Regla frágil: no operar con ella |
+
+**Alerta de 1h (creada el 14/12/2026):**
+
+- Condición: indicador «10 cripto 1h» → «Cualquier llamada a la función alert()». Intervalo 1 hora. Sin caducidad. Aviso en la app, emergente y con sonido.
+- En el indicador están desactivadas XRP, HYPE, ZEC, LINK y ADA (solo información).
+- El aviso empieza por 🟢 COMPRA o 🔴 VENTA, con la hora de cierre de la vela en Madrid, la zona de entrada y la invalidación.
+- En el iPhone, la opción «alert()» está en el recuadro «Cruce», no en el de los valores del indicador.
+- La alerta guarda los ajustes del indicador al crearla. Si se cambian las monedas, hay que borrarla y crearla otra vez.
+- Crear una sola alerta con este indicador. Con dos, cada aviso llega repetido.
+
+**Escáner de 4h (prueba del 14/12/2026):** compra cuando la EMA 20 cruza sobre la EMA 50 con ADX > 20 y BTC sobre su EMA 200; vende en el cruce contrario. Sin stop.
+
+- 283 operaciones en 3 años: +6,1 % de media, pero las 5 mejores son del mismo día (06/11/2024). Sin las 10 mejores, −0,03 %.
+- Últimos 2 años: +0,2 % por operación, con un margen que cruza el 0. Caída de hasta −23 %.
+- Con un 10 % por compra llegó a pedir el 140 % del capital.
+- Detalle: `backtests/escaner-4h-2026-12-14/` en el repositorio.
+
+**Borradas el 14/12/2026:** las alertas de precio caducadas «BTC 1h · posible COMPRA · rompe 48.300» y «BTC 1h · posible VENTA · rompe 46.200».
+
+**Ojo con el gráfico:** tiene otros 14 indicadores (Head and Shoulders, Pro Scalper, Fib, etc.) con etiquetas como «SELL», «COMPRAR» o «A SHORT». No están probados. Para decidir, solo cuenta el aviso de «10 cripto 1h».
+
 ## Herramientas del repositorio
 
 El repositorio day-trader-skill tiene 13 herramientas. La principal para tu caso es **trader-cripto**.
@@ -198,6 +227,8 @@ La mejor mejora encontrada es el **filtro de calma de BTC**: es la única candid
 
 | Fecha | Qué se hizo |
 | --- | --- |
+| 14/12/2026 | Prueba del escáner de 4h: frágil, solo información. Alerta de la regla de 1h creada. Alertas de precio caducadas borradas |
+| 14/12/2026 | Documento «Trading Todo» creado y guardado en el repositorio |
 | 05/12/2026 | Escáner Pine v2.1: mejoras técnicas con la zona y las ventas de la regla probada. Material para un vídeo |
 | 02/12/2026 | Cuaderno en vivo de candidatas y examen en monedas nuevas. Pasa el filtro de calma de BTC |
 | 02/12/2026 | Fábrica de 11.232 estrategias: solo 3 de 10 finalistas siguen ganando en el examen |
