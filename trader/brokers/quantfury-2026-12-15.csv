@@ -1,0 +1,1985 @@
+categoria,nombre,simbolo,mercado
+Acciones,Banco ABC Brasil S.A.,ABCB4,B3
+Acciones,Ambev S.A.,ABEV3,B3
+Acciones,BrasilAgro - Companhia Brasileira de Propriedades Agrícolas,AGRO3,B3
+Acciones,Allos S.A.,ALOS3,B3
+Acciones,Alpargatas S.A.,ALPA4,B3
+Acciones,Auren Energia S.A.,AURE3,B3
+Acciones,AXIA Energia,AXIA3,B3
+Acciones,"B3 S.A. - Brasil, Bolsa, Balcão",B3SA3,B3
+Acciones,Banco do Brasil S.A.,BBAS3,B3
+Acciones,Banco Bradesco S.A.,BBDC4,B3
+Acciones,BB Seguridade Participações S.A.,BBSE3,B3
+Acciones,Minerva S.A.,BEEF3,B3
+Acciones,Grupo Casas Bahia S.A.,BHIA3,B3
+Acciones,Banco BTG Pactual S.A.,BPAC11,B3
+Acciones,Bradespar S.A.,BRAP4,B3
+Acciones,Brava Energia,BRAV3,B3
+Acciones,Braskem S.A.,BRKM5,B3
+Acciones,Companhia Energética de Minas Gerais S.A.,CMIG4,B3
+Acciones,CSN Mineração S.A.,CMIN3,B3
+Acciones,Cogna Educação S.A.,COGN3,B3
+Acciones,CPFL Energia S.A.,CPFE3,B3
+Acciones,Cosan S.A.,CSAN3,B3
+Acciones,Companhia de Saneamento de Minas Gerais,CSMG3,B3
+Acciones,Companhia Siderurgica Nacional S.A.,CSNA3,B3
+Acciones,Caixa Seguridade Participações S.A.,CXSE3,B3
+Acciones,Dexco S.A.,DXCO3,B3
+Acciones,Engie Brasil Energia S.A.,EGIE3,B3
+Acciones,Embraer S.A.,EMBJ3,B3
+Acciones,Eneva S.A.,ENEV3,B3
+Acciones,Energisa S.A.,ENGI11,B3
+Acciones,Equatorial Energia S.A.,EQTL3,B3
+Acciones,Fleury S.A.,FLRY3,B3
+Acciones,Gerdau S.A.,GGBR4,B3
+Acciones,Metalurgica Gerdau S.A.,GOAU4,B3
+Acciones,Hapvida Participações e Investimentos S.A.,HAPV3,B3
+Acciones,Hypera S.A.,HYPE3,B3
+Acciones,Iguatemi S.A.,IGTI11,B3
+Acciones,Inter & Co Inc.,INBR32,B3
+Acciones,IRB-Brasil Resseguros S.A.,IRBR3,B3
+Acciones,ISA Energia Brasil S.A,ISAE4,B3
+Acciones,Itaúsa S.A.,ITSA4,B3
+Acciones,Itau Unibanco Holding S.A.,ITUB4,B3
+Acciones,Klabin S.A.,KLBN11,B3
+Acciones,Lojas Renner S.A.,LREN3,B3
+Acciones,Marfrig Global Foods S.A.,MBRF3,B3
+Acciones,Magazine Luiza S.A.,MGLU3,B3
+Acciones,Motiva Infraestrutura de Mobilidade,MOTV3,B3
+Acciones,MRV Engenharia e Participações S.A.,MRVE3,B3
+Acciones,Multiplan Empreendimentos Imobiliários S.A.,MULT3,B3
+Acciones,PagSeguro Digital Ltd.,PAGS34,B3
+Acciones,Petróleo Brasileiro S.A.,PETR4,B3
+Acciones,Prio S.A.,PRIO3,B3
+Acciones,Raia Drogasil S.A.,RADL3,B3
+Acciones,Rumo S.A.,RAIL3,B3
+Acciones,Rede D'Or São Luiz S.A.,RDOR3,B3
+Acciones,Petroreconcavo S.A.,RECV3,B3
+Acciones,Localiza Rent a Car S.A.,RENT3,B3
+Acciones,Nu Holdings Ltd.,ROXO34,B3
+Acciones,Banco Santander (Brasil) S.A.,SANB11,B3
+Acciones,Companhia de Saneamento do Paraná,SAPR11,B3
+Acciones,Companhia de Saneamento Básico do Estado de São Paulo - SABESP,SBSP3,B3
+Acciones,SLC Agrícola S.A.,SLCE3,B3
+Acciones,São Martinho S.A.,SMTO3,B3
+Acciones,Suzano S.A.,SUZB3,B3
+Acciones,Transmissora Aliança de Energia Elétrica S.A.,TAEE11,B3
+Acciones,Tim S.A.,TIMS3,B3
+Acciones,TOTVS S.A.,TOTS3,B3
+Acciones,Ultrapar Participacoes S.A.,UGPA3,B3
+Acciones,Usinas Siderúrgicas de Minas Gerais S.A.,USIM5,B3
+Acciones,Vale S.A.,VALE3,B3
+Acciones,"Vamos Locação de Caminhões, Máquinas e Equipamentos S.A.",VAMO3,B3
+Acciones,Vibra Energia S.A.,VBBR3,B3
+Acciones,Telefonica Brasil S.A.,VIVT3,B3
+Acciones,WEG S.A.,WEGE3,B3
+Acciones,XP Inc,XPBR31,B3
+Acciones,Yduqs Participações S.A.,YDUQ3,B3
+Acciones,Arca Continental,AC,BMV
+Acciones,Grupo Rotoplas,AGUA,BMV
+Acciones,Alpek,ALPEKA,BMV
+Acciones,Alsea,ALSEA,BMV
+Acciones,Banco del Bajio SA Institucion de Banca Multiple,BBAJIOO,BMV
+Acciones,Grupo Bimbo,BIMBOA,BMV
+Acciones,Bolsa Mexicana de Valores,BOLSAA,BMV
+Acciones,Grupo Comercial Chedraui,CHDRAUIB,BMV
+Acciones,Becle,CUERVO,BMV
+Acciones,Grupo Aeroportuario del Pacfico,GAPB,BMV
+Acciones,Grupo Carso,GCARSOA1,BMV
+Acciones,GCC,GCC,BMV
+Acciones,Gentera,GENTERA,BMV
+Acciones,Grupo Financiero Inbursa,GFINBURO,BMV
+Acciones,Grupo Financiero Banorte,GFNORTEO,BMV
+Acciones,Grupo Mexico,GMEXICOB,BMV
+Acciones,Gruma,GRUMAB,BMV
+Acciones,Kimberly-Clark de Mexico,KIMBERA,BMV
+Acciones,Coca-Cola FEMSA,KOFUBL,BMV
+Acciones,Genomma Lab Internacional,LABB,BMV
+Acciones,Megacable Holdings,MEGACPO,BMV
+Acciones,Orbia Advance Corporation,ORBIA,BMV
+Acciones,Industrias Penoles,PE&OLES,BMV
+Acciones,Promotora y Operadora de Infraestructura,PINFRA,BMV
+Acciones,Qualitas Controladora,Q,BMV
+Acciones,Regional,RA,BMV
+Acciones,Sigma Foods,SIGMAFA,BMV
+Acciones,Grupo Traxion,TRAXIONA,BMV
+Acciones,Corporacion Inmobiliaria Vesta,VESTA,BMV
+Acciones,Controladora Vuela Compania de Aviacion,VOLARA,BMV
+Acciones,Wal-Mart de México,WALMEX,BMV
+Acciones,Traton SE,8TRA,Cboe Europe
+Acciones,AIB Group plc,A5G,Cboe Europe
+Acciones,Aalberts NV,AALB,Cboe Europe
+Acciones,Anheuser-Busch InBev S.A./N.V.,ABI,Cboe Europe
+Acciones,ABN Amro Bank NV,ABN,Cboe Europe
+Acciones,Accor S.A.,AC,Cboe Europe
+Acciones,Credit Agricole SA,ACA,Cboe Europe
+Acciones,ACEA SpA,ACE,Cboe Europe
+Acciones,Actividades de Construcción y Servicios S.A.,ACS,Cboe Europe
+Acciones,Acerinox SA,ACX,Cboe Europe
+Acciones,Koninklijke Ahold Delhaize N.V.,AD,Cboe Europe
+Acciones,Aeroports de Paris SA,ADP,Cboe Europe
+Acciones,Adidas AG,ADS,Cboe Europe
+Acciones,Adyen NV,ADYEN,Cboe Europe
+Acciones,Aena SME S.A.,AENA,Cboe Europe
+Acciones,AIR France-KLM SA,AF,Cboe Europe
+Acciones,Carl Zeiss Meditec AG,AFX,Cboe Europe
+Acciones,AEGON N.V.,AGN,Cboe Europe
+Acciones,Ageas S.A./N.V.,AGS,Cboe Europe
+Acciones,Air Liquide S.A.,AI,Cboe Europe
+Acciones,Airbus SE,AIR,Cboe Europe
+Acciones,AIXTRON SE,AIXA,Cboe Europe
+Acciones,Arkema SA,AKE,Cboe Europe
+Acciones,Akzo Nobel N.V.,AKZA,Cboe Europe
+Acciones,Alstom S.A.,ALO,Cboe Europe
+Acciones,Allianz SE,ALV,Cboe Europe
+Acciones,Dassault Aviation SA,AM,Cboe Europe
+Acciones,Amplifon S.p.A.,AMP,Cboe Europe
+Acciones,Amadeus It Group SA,AMS,Cboe Europe
+Acciones,Amundi SA,AMUN,Cboe Europe
+Acciones,Acciona SA,ANA,Cboe Europe
+Acciones,Andritz AG,ANDR,Cboe Europe
+Acciones,Corporacion Acciona Energias Renovable SA,ANE,Cboe Europe
+Acciones,ATOSS Software AG,AOF,Cboe Europe
+Acciones,ARCADIS NV,ARCAD,Cboe Europe
+Acciones,ASM International NV,ASM,Cboe Europe
+Acciones,ASML Holding N.V.,ASML,Cboe Europe
+Acciones,ASR Nederland NV,ASRNL,Cboe Europe
+Acciones,Alten S.A.,ATE,Cboe Europe
+Acciones,Ayvens,AYV,Cboe Europe
+Acciones,Azimut Holding S.p.A.,AZM,Cboe Europe
+Acciones,Banco BPM S.p.A.,BAMI,Cboe Europe
+Acciones,BASF SE,BAS,Cboe Europe
+Acciones,Bayer AG,BAYN,Cboe Europe
+Acciones,Société BIC SA,BB,Cboe Europe
+Acciones,Bechtle AG,BC8,Cboe Europe
+Acciones,Banco Comercial Português SA,BCP,Cboe Europe
+Acciones,Brunello Cucinelli S.p.A.,BCU,Cboe Europe
+Acciones,Beiersdorf AG,BEI,Cboe Europe
+Acciones,N.V. Bekaert S.A.,BEKB,Cboe Europe
+Acciones,BE Semiconductor Industries NV,BESI,Cboe Europe
+Acciones,Basic Fit NV,BFIT,Cboe Europe
+Acciones,BAWAG Group AG,BG,Cboe Europe
+Acciones,BioMerieux SA,BIM,Cboe Europe
+Acciones,Bank of Ireland Group plc,BIRG,Cboe Europe
+Acciones,Bankinter SA,BKT,Cboe Europe
+Acciones,Banca Mediolanum SpA,BMED,Cboe Europe
+Acciones,Bayerische Motoren Werke AG,BMW,Cboe Europe
+Acciones,Danone S.A.,BN,Cboe Europe
+Acciones,BNP Paribas S.A.,BNP,Cboe Europe
+Acciones,Brenntag SE,BNR,Cboe Europe
+Acciones,Hugo Boss AG,BOSS,Cboe Europe
+Acciones,Bureau Veritas SA,BVI,Cboe Europe
+Acciones,Buzzi SpA,BZU,Cboe Europe
+Acciones,Carrefour S.A.,CA,Cboe Europe
+Acciones,CaixaBank SA,CABK,Cboe Europe
+Acciones,Capgemini SE,CAP,Cboe Europe
+Acciones,Commerzbank AG,CBK,Cboe Europe
+Acciones,Christian Dior SE,CDI,Cboe Europe
+Acciones,CIE Automotive SA,CIE,Cboe Europe
+Acciones,Cellnex Telecom SA,CLNX,Cboe Europe
+Acciones,Inmobiliaria Colonial SOCIMI SA,COL,Cboe Europe
+Acciones,Continental AG O.N.,CON,Cboe Europe
+Acciones,Davide Campari Milano NV,CPR,Cboe Europe
+Acciones,AXA S.A.,CS,Cboe Europe
+Acciones,Deutsche Boerse AG,DB1,Cboe Europe
+Acciones,Deutsche Bank AG,DBK,Cboe Europe
+Acciones,JC Decaux S.A.,DEC,Cboe Europe
+Acciones,Vinci S.A.,DG,Cboe Europe
+Acciones,Delivery Hero SE,DHER,Cboe Europe
+Acciones,DHL Group,DHL,Cboe Europe
+Acciones,DiaSorin S.p.A.,DIA,Cboe Europe
+Acciones,D'Ieteren Group SA,DIE,Cboe Europe
+Acciones,Dermapharm Holding SE,DMP,Cboe Europe
+Acciones,Dassault Systemes SE,DSY,Cboe Europe
+Acciones,Deutsche Telekom AG,DTE,Cboe Europe
+Acciones,Daimler Truck Holding AG,DTG,Cboe Europe
+Acciones,DWS Group GmbH & Co. KGaA,DWS,Cboe Europe
+Acciones,Erste Group Bank AG,EBS,Cboe Europe
+Acciones,Edenred SE,EDEN,Cboe Europe
+Acciones,EDP Renovaveis SA,EDPR,Cboe Europe
+Acciones,EssilorLuxottica S.A.,EL,Cboe Europe
+Acciones,Endesa S.A.,ELE,Cboe Europe
+Acciones,Elis SA,ELIS,Cboe Europe
+Acciones,Elisa Oyj,ELISA,Cboe Europe
+Acciones,Bouygues S.A.,EN,Cboe Europe
+Acciones,Enel S.p.A.,ENEL,Cboe Europe
+Acciones,Enagas SA,ENG,Cboe Europe
+Acciones,Engie SA,ENGI,Cboe Europe
+Acciones,Siemens Energy AG,ENR,Cboe Europe
+Acciones,Euronext NV,ENX,Cboe Europe
+Acciones,E ON SE,EOAN,Cboe Europe
+Acciones,Eurofins Scientific SE,ERF,Cboe Europe
+Acciones,ERG SpA,ERG,Cboe Europe
+Acciones,CTS Eventim AG & Co. KGaA,EVD,Cboe Europe
+Acciones,Evonik Industries AG,EVK,Cboe Europe
+Acciones,Evotec SE,EVT,Cboe Europe
+Acciones,Exor NV,EXO,Cboe Europe
+Acciones,FinecoBank Banca Fineco S.p.A.,FBK,Cboe Europe
+Acciones,FDJ United,FDJU,Cboe Europe
+Acciones,Fluidra S.A.,FDR,Cboe Europe
+Acciones,Ferrovial S.A.,FER,Cboe Europe
+Acciones,Eiffage SA,FGR,Cboe Europe
+Acciones,Fielmann AG,FIE,Cboe Europe
+Acciones,Fresenius Medical Care AG & Co. KGaA,FME,Cboe Europe
+Acciones,freenet AG,FNTN,Cboe Europe
+Acciones,Fortum Oyj,FORTUM,Cboe Europe
+Acciones,Valeo S.A.,FR,Cboe Europe
+Acciones,Fraport AG,FRA,Cboe Europe
+Acciones,Fresenius SE & Co. KGaA,FRE,Cboe Europe
+Acciones,Forvia SE,FRVIA,Cboe Europe
+Acciones,Assicurazioni Generali S.p.A.,G,Cboe Europe
+Acciones,GEA Group Aktiengesellschaft,G1A,Cboe Europe
+Acciones,Scout24 SE,G24,Cboe Europe
+Acciones,GALP Energia SGPS SA,GALP,Cboe Europe
+Acciones,Groupe Bruxelles Lambert SA,GBLB,Cboe Europe
+Acciones,Gestamp Automocion SA,GEST,Cboe Europe
+Acciones,Getlink SE,GET,Cboe Europe
+Acciones,Glanbia plc,GL9,Cboe Europe
+Acciones,Societe Generale S.A.,GLE,Cboe Europe
+Acciones,Grifols S.A.,GRF,Cboe Europe
+Acciones,Gerresheimer AG,GXI,Cboe Europe
+Acciones,Hensoldt AG,HAG,Cboe Europe
+Acciones,Heidelberg Materials AG,HEI,Cboe Europe
+Acciones,Heineken N.V.,HEIA,Cboe Europe
+Acciones,Henkel AG & Co. KGaA,HEN,Cboe Europe
+Acciones,HERA SpA,HER,Cboe Europe
+Acciones,Hellofresh SE,HFG,Cboe Europe
+Acciones,Hiab Oyj,HIAB,Cboe Europe
+Acciones,Hapag-Lloyd Aktiengesellschaft,HLAG,Cboe Europe
+Acciones,Hannover Rück SE,HNR1,Cboe Europe
+Acciones,Thales SA,HO,Cboe Europe
+Acciones,HOCHTIEF Aktiengesellschaft,HOT,Cboe Europe
+Acciones,Huhtamaki Oyj,HUH1V,Cboe Europe
+Acciones,International Consolidated Airlines Group S.A.,IAG,Cboe Europe
+Acciones,Iberdrola SA,IBE,Cboe Europe
+Acciones,Infineon Technologies AG,IFX,Cboe Europe
+Acciones,Italgas SpA,IG,Cboe Europe
+Acciones,Imcd NV,IMCD,Cboe Europe
+Acciones,InPost SA,INPST,Cboe Europe
+Acciones,Ipsen SA,IPN,Cboe Europe
+Acciones,Iren SpA,IRE,Cboe Europe
+Acciones,Intesa Sanpaolo S.p.A.,ISP,Cboe Europe
+Acciones,Industria de Diseno Textil S.A.,ITX,Cboe Europe
+Acciones,Iveco Group NV,IVG,Cboe Europe
+Acciones,Jeronimo Martins,JMT,Cboe Europe
+Acciones,Jungheinrich Aktiengesellschaft,JUN3,Cboe Europe
+Acciones,KBC Group S.A./N.V.,KBC,Cboe Europe
+Acciones,Knorr-Bremse AG,KBX,Cboe Europe
+Acciones,Konecranes Plc,KCR,Cboe Europe
+Acciones,Kering S.A.,KER,Cboe Europe
+Acciones,Kesko Oyj,KESKOB,Cboe Europe
+Acciones,KION GROUP AG,KGX,Cboe Europe
+Acciones,Kone Oyj,KNEBV,Cboe Europe
+Acciones,Koninklijke KPN N.V.,KPN,Cboe Europe
+Acciones,Krones AG,KRN,Cboe Europe
+Acciones,Kingspan Group plc,KRX,Cboe Europe
+Acciones,Kerry Group PLC,KRZ,Cboe Europe
+Acciones,Leonardo S.p.A.,LDO,Cboe Europe
+Acciones,Deutsche Lufthansa AG,LHA,Cboe Europe
+Acciones,Klepierre SA,LI,Cboe Europe
+Acciones,Signify NV,LIGHT,Cboe Europe
+Acciones,Lakefront Biotherapeutics NV,LKFT,Cboe Europe
+Acciones,Logista Integral S.A.,LOG,Cboe Europe
+Acciones,Legrand S.A.,LR,Cboe Europe
+Acciones,LANXESS Aktiengesellschaft,LXS,Cboe Europe
+Acciones,Mapfre SA,MAP,Cboe Europe
+Acciones,Mediobanca - Banca di Credito Finanziario S.p.A.,MB,Cboe Europe
+Acciones,Mercedes-Benz Group AG,MBG,Cboe Europe
+Acciones,LVMH Moet Hennessy Louis Vuitton SE,MC,Cboe Europe
+Acciones,Wendel,MF,Cboe Europe
+Acciones,Compagnie Générale des Établissements Michelin,ML,Cboe Europe
+Acciones,Moncler S.p.A.,MONC,Cboe Europe
+Acciones,Merck KGaA,MRK,Cboe Europe
+Acciones,MERLIN Properties SOCIMI SA,MRL,Cboe Europe
+Acciones,ArcelorMittal SA,MT,Cboe Europe
+Acciones,MTU Aero Engines AG,MTX,Cboe Europe
+Acciones,Munich Reinsurance Company,MUV2,Cboe Europe
+Acciones,Nordea Bank Abp,NDA,Cboe Europe
+Acciones,Aurubis AG,NDA,Cboe Europe
+Acciones,Nordex SE,NDX1,Cboe Europe
+Acciones,Nemetschek SE,NEM,Cboe Europe
+Acciones,Neste Oyj,NESTE,Cboe Europe
+Acciones,Nexans S.A.,NEX,Cboe Europe
+Acciones,Nexi SpA,NEXI,Cboe Europe
+Acciones,NN Group N.V.,NN,Cboe Europe
+Acciones,Naturgy Energy Group SA,NTGY,Cboe Europe
+Acciones,The Navigator Company SA,NVG,Cboe Europe
+Acciones,Oci NV,OCI,Cboe Europe
+Acciones,OMV Aktiengesellschaft,OMV,Cboe Europe
+Acciones,L'Oreal S.A.,OR,Cboe Europe
+Acciones,ORANGE S.A.,ORA,Cboe Europe
+Acciones,Orion Oyj,ORNBV,Cboe Europe
+Acciones,Porsche AG,P911,Cboe Europe
+Acciones,Pirelli & C. SpA,PIRC,Cboe Europe
+Acciones,Proximus S.A.,PROX,Cboe Europe
+Acciones,Prosus NV,PRX,Cboe Europe
+Acciones,Prysmian S.p.A.,PRY,Cboe Europe
+Acciones,Poste Italiane SPA,PST,Cboe Europe
+Acciones,Publicis Groupe S.A.,PUB,Cboe Europe
+Acciones,Puma SE,PUMD,Cboe Europe
+Acciones,RATIONAL Aktiengesellschaft,RAA,Cboe Europe
+Acciones,Ferrari N.V.,RACE,Cboe Europe
+Acciones,Randstad Holding N.V.,RAND,Cboe Europe
+Acciones,Raiffeisen Bank International AG,RBI,Cboe Europe
+Acciones,Remy Cointreau SA,RCO,Cboe Europe
+Acciones,Recordati Industria Chimica e Farmaceutica SpA,REC,Cboe Europe
+Acciones,Redeia Corporación S.A.,REE,Cboe Europe
+Acciones,Repsol SA,REP,Cboe Europe
+Acciones,Reply SpA,REY,Cboe Europe
+Acciones,Eurazeo SE,RF,Cboe Europe
+Acciones,Rheinmetall AG,RHM,Cboe Europe
+Acciones,Pernod Ricard S.A.,RI,Cboe Europe
+Acciones,Hermes International S.A.,RMS,Cboe Europe
+Acciones,Renault S.A.,RNO,Cboe Europe
+Acciones,RTL Group SA,RRTL,Cboe Europe
+Acciones,Rubis,RUI,Cboe Europe
+Acciones,RWE AG,RWE,Cboe Europe
+Acciones,Rexel SA,RXL,Cboe Europe
+Acciones,Ryanair Holdings plc,RYAAY,Cboe Europe
+Acciones,SMA Solar Technology AG,S92,Cboe Europe
+Acciones,Banco de Sabadell SA,SAB,Cboe Europe
+Acciones,Safran S.A.,SAF,Cboe Europe
+Acciones,Sampo Oyj,SAMPO,Cboe Europe
+Acciones,Banco Santander SA,SAN,Cboe Europe
+Acciones,Sanofi S.A.,SAN,Cboe Europe
+Acciones,SAP SE,SAP,Cboe Europe
+Acciones,SBM Offshore N.V.,SBMO,Cboe Europe
+Acciones,SCOR SE,SCR,Cboe Europe
+Acciones,SES SA,SESG,Cboe Europe
+Acciones,Salvatore Ferragamo S.p.A.,SFER,Cboe Europe
+Acciones,Compagnie de Saint-Gobain S.A.,SGO,Cboe Europe
+Acciones,Schaeffler AG,SHA,Cboe Europe
+Acciones,Shell PLC,SHEL,Cboe Europe
+Acciones,Siemens Healthineers AG,SHL,Cboe Europe
+Acciones,Siemens AG,SIE,Cboe Europe
+Acciones,Sixt SE,SIX2,Cboe Europe
+Acciones,SEB SA,SK,Cboe Europe
+Acciones,Sofina Société Anonyme,SOF,Cboe Europe
+Acciones,Soitec SA,SOI,Cboe Europe
+Acciones,Solvay S.A.,SOLB,Cboe Europe
+Acciones,Spie SA,SPIE,Cboe Europe
+Acciones,Snam S.p.A.,SRG,Cboe Europe
+Acciones,Sartorius AG,SRT3,Cboe Europe
+Acciones,Stora Enso OYJ,STERV,Cboe Europe
+Acciones,STMicroelectronics N.V.,STM,Cboe Europe
+Acciones,Schneider Electric SE,SU,Cboe Europe
+Acciones,Sodexo SA,SW,Cboe Europe
+Acciones,Symrise AG,SY1,Cboe Europe
+Acciones,Telefonica SA,TEF,Cboe Europe
+Acciones,Teleperformance SE,TEP,Cboe Europe
+Acciones,Tietoevry Oyj,TIETO,Cboe Europe
+Acciones,Telecom Italia S.p.A.,TIT,Cboe Europe
+Acciones,Thyssenkrupp AG,TKA,Cboe Europe
+Acciones,Talanx AG,TLX,Cboe Europe
+Acciones,TeamViewer SE,TMV,Cboe Europe
+Acciones,Technoprobe SpA,TPRO,Cboe Europe
+Acciones,Tecnicas Reunidas S.A.,TRE,Cboe Europe
+Acciones,Trigano S.A.,TRI,Cboe Europe
+Acciones,Terna Rete Elettrica Nazionale SpA,TRN,Cboe Europe
+Acciones,TotalEnergies SE,TTE,Cboe Europe
+Acciones,UBISOFT Entertainment S.A.,UBI,Cboe Europe
+Acciones,UCB S.A.,UCB,Cboe Europe
+Acciones,UniCredit S.p.A.,UCG,Cboe Europe
+Acciones,Universal Music Group NV,UMG,Cboe Europe
+Acciones,Umicore S.A.,UMI,Cboe Europe
+Acciones,Uniper SE,UN01,Cboe Europe
+Acciones,Unicaja Banco SA,UNI,Cboe Europe
+Acciones,UPM-Kymmene Corporation,UPM,Cboe Europe
+Acciones,UNIQA Insurance Group AG,UQA,Cboe Europe
+Acciones,Unibail-Rodamco-Westfield SE,URW,Cboe Europe
+Acciones,United Internet AG,UTDI,Cboe Europe
+Acciones,Valmet Corp,VALMT,Cboe Europe
+Acciones,VERBUND AG,VER,Cboe Europe
+Acciones,Vidrala SA,VID,Cboe Europe
+Acciones,Veolia Environnement S.A.,VIE,Cboe Europe
+Acciones,Vienna Insurance Group AG,VIG,Cboe Europe
+Acciones,Viscofan SA,VIS,Cboe Europe
+Acciones,Vivendi S.A.,VIV,Cboe Europe
+Acciones,Vonovia SE,VNA,Cboe Europe
+Acciones,Voestalpine AG,VOE,Cboe Europe
+Acciones,Volkswagen AG,VOW3,Cboe Europe
+Acciones,Koninklijke Vopak N.V.,VPK,Cboe Europe
+Acciones,Wacker Chemie AG,WCH,Cboe Europe
+Acciones,Wienerberger AG,WIE,Cboe Europe
+Acciones,Wolters Kluwer N.V.,WKL,Cboe Europe
+Acciones,Wartsila Oyj Abp,WRT1V,Cboe Europe
+Acciones,Zalando SE,ZAL,Cboe Europe
+Acciones,American Airlines Group Inc.,AAL,NASDAQ
+Acciones,Applied Optoelectronics Inc,AAOI,NASDAQ
+Acciones,Aaon Inc.,AAON,NASDAQ
+Acciones,Apple Inc.,AAPL,NASDAQ
+Acciones,Airbnb Inc.,ABNB,NASDAQ
+Acciones,ACADIA Pharmaceuticals Inc.,ACAD,NASDAQ
+Acciones,Arch Capital Group Ltd.,ACGL,NASDAQ
+Acciones,Acadia Healthcare Company Inc,ACHC,NASDAQ
+Acciones,Axcelis Technologies Inc.,ACLS,NASDAQ
+Acciones,Adobe Systems Inc.,ADBE,NASDAQ
+Acciones,Analog Devices Inc.,ADI,NASDAQ
+Acciones,ADMA Biologics Inc,ADMA,NASDAQ
+Acciones,Automatic Data Processing Inc.,ADP,NASDAQ
+Acciones,Autodesk Inc.,ADSK,NASDAQ
+Acciones,Addus Homecare Corporation,ADUS,NASDAQ
+Acciones,American Electric Power Inc.,AEP,NASDAQ
+Acciones,Affirm Holdings Inc,AFRM,NASDAQ
+Acciones,AGNC Investment Corp,AGNC,NASDAQ
+Acciones,Agilysys Inc,AGYS,NASDAQ
+Acciones,Adapthealth Corp.,AHCO,NASDAQ
+Acciones,Akamai Technologies Inc.,AKAM,NASDAQ
+Acciones,Astera Labs Inc,ALAB,NASDAQ
+Acciones,Allegro MicroSystems Inc,ALGM,NASDAQ
+Acciones,Align Technology Inc.,ALGN,NASDAQ
+Acciones,Allegiant Travel Company,ALGT,NASDAQ
+Acciones,Alkermes Plc,ALKS,NASDAQ
+Acciones,Alnylam Pharmaceuticals Inc.,ALNY,NASDAQ
+Acciones,AlarmCom Hldg Inc,ALRM,NASDAQ
+Acciones,Applied Materials Inc.,AMAT,NASDAQ
+Acciones,Ambarella Inc.,AMBA,NASDAQ
+Acciones,Advanced Micro Devices Inc.,AMD,NASDAQ
+Acciones,Amgen Inc.,AMGN,NASDAQ
+Acciones,Amkor Technology Inc.,AMKR,NASDAQ
+Acciones,Amazon.com Inc.,AMZN,NASDAQ
+Acciones,Andersons Inc.,ANDE,NASDAQ
+Acciones,APA Corp,APA,NASDAQ
+Acciones,Applovin Corp,APP,NASDAQ
+Acciones,AppFolio Inc,APPF,NASDAQ
+Acciones,Appian Corp.,APPN,NASDAQ
+Acciones,Ares Capital Corporation,ARCC,NASDAQ
+Acciones,argenx SE,ARGX,NASDAQ
+Acciones,Arm Holdings PLC,ARM,NASDAQ
+Acciones,Array Technologies Inc.,ARRY,NASDAQ
+Acciones,Arrowhead Pharmaceuticals Inc.,ARWR,NASDAQ
+Acciones,Ascendis Pharma A/S,ASND,NASDAQ
+Acciones,Academy Sports and Outdoors Inc,ASO,NASDAQ
+Acciones,AST SpaceMobile Inc,ASTS,NASDAQ
+Acciones,Atour Lifestyle Holdings Ltd,ATAT,NASDAQ
+Acciones,Aura Minerals Inc.,AUGO,NASDAQ
+Acciones,AeroVironment Inc.,AVAV,NASDAQ
+Acciones,Broadcom Inc,AVGO,NASDAQ
+Acciones,AvePoint Inc,AVPT,NASDAQ
+Acciones,Axon Enterprise Inc.,AXON,NASDAQ
+Acciones,Azenta Inc.,AZTA,NASDAQ
+Acciones,Banner Corporation,BANR,NASDAQ
+Acciones,Balchem Corp,BCPC,NASDAQ
+Acciones,Beam Therapeutics Inc.,BEAM,NASDAQ
+Acciones,Brighthouse Financial Inc.,BHF,NASDAQ
+Acciones,Baidu Inc.,BIDU,NASDAQ
+Acciones,Biogen Inc.,BIIB,NASDAQ
+Acciones,Bilibili Inc.,BILI,NASDAQ
+Acciones,Booking Holdings Inc.,BKNG,NASDAQ
+Acciones,Baker Hughes Co,BKR,NASDAQ
+Acciones,Blackline Inc.,BL,NASDAQ
+Acciones,Blackbaud Inc.,BLKB,NASDAQ
+Acciones,Bumble Inc.,BMBL,NASDAQ
+Acciones,Biomarin Pharmaceutical Inc.,BMRN,NASDAQ
+Acciones,BioNTech SE,BNTX,NASDAQ
+Acciones,BOK Financial Corp,BOKF,NASDAQ
+Acciones,Popular Inc.,BPOP,NASDAQ
+Acciones,Bruker Corporation,BRKR,NASDAQ
+Acciones,Bentley Systems Inc.,BSY,NASDAQ
+Acciones,Brightspring Health Services Inc,BTSG,NASDAQ
+Acciones,Kanzhun Ltd,BZ,NASDAQ
+Acciones,Credit Acceptance Corp.,CACC,NASDAQ
+Acciones,The Cheesecake Factory Incorporated,CAKE,NASDAQ
+Acciones,Cal-Maine Foods Inc.,CALM,NASDAQ
+Acciones,Avis Budget Group Inc,CAR,NASDAQ
+Acciones,CarGurus Inc.,CARG,NASDAQ
+Acciones,Instacart (Maplebear Inc.),CART,NASDAQ
+Acciones,Casey's General Stores Inc,CASY,NASDAQ
+Acciones,Cathay General Bancorp,CATY,NASDAQ
+Acciones,Cerebras Systems Inc.,CBRS,NASDAQ
+Acciones,Coca-Cola Europacific Partners PLC,CCEP,NASDAQ
+Acciones,Cogent Communications Holdings Inc.,CCOI,NASDAQ
+Acciones,Cadence Design Systems Inc.,CDNS,NASDAQ
+Acciones,CDW Corp,CDW,NASDAQ
+Acciones,Constellation Energy Corp.,CEG,NASDAQ
+Acciones,Celsius Holdings Inc.,CELH,NASDAQ
+Acciones,Century Aluminum Company,CENX,NASDAQ
+Acciones,Carlyle Group Inc.,CG,NASDAQ
+Acciones,Cognex Corporation,CGNX,NASDAQ
+Acciones,"Churchill Downs, Inc.",CHDN,NASDAQ
+Acciones,The Chefs' Warehouse Inc.,CHEF,NASDAQ
+Acciones,Check Point Software Technologies Ltd.,CHKP,NASDAQ
+Acciones,Chord Energy Corp,CHRD,NASDAQ
+Acciones,C.H.Robinson Worldwide Inc.,CHRW,NASDAQ
+Acciones,Charter Communications Inc.,CHTR,NASDAQ
+Acciones,Colliers International Group Inc,CIGI,NASDAQ
+Acciones,Cincinnati Financial Corporation,CINF,NASDAQ
+Acciones,Cellebrite DI Ltd.,CLBT,NASDAQ
+Acciones,CleanSpark Inc.,CLSK,NASDAQ
+Acciones,Comcast Corporation,CMCSA,NASDAQ
+Acciones,CME Group Inc.,CME,NASDAQ
+Acciones,Coinbase Global Inc.,COIN,NASDAQ
+Acciones,"Coca-Cola Consolidated, Inc.",COKE,NASDAQ
+Acciones,Columbia Sportswear Company,COLM,NASDAQ
+Acciones,Cooper Companies Inc.,COO,NASDAQ
+Acciones,Costco Wholesale Corp.,COST,NASDAQ
+Acciones,Campbell Soup Co,CPB,NASDAQ
+Acciones,Copart Inc.,CPRT,NASDAQ
+Acciones,Credo Technology Group Holding Ltd,CRDO,NASDAQ
+Acciones,"Cresud Sociedad Anónima, Comercial, Inmobiliaria, Financiera y Agropecuaria",CRESY,NASDAQ
+Acciones,Crocs Inc.,CROX,NASDAQ
+Acciones,Crispr Therapeutics AG,CRSP,NASDAQ
+Acciones,"Cirrus Logic, Inc.",CRUS,NASDAQ
+Acciones,Crowdstrike Holdings Inc.,CRWD,NASDAQ
+Acciones,"CoreWeave, Inc.",CRWV,NASDAQ
+Acciones,Cisco Systems Inc.,CSCO,NASDAQ
+Acciones,CoStar Group Inc.,CSGP,NASDAQ
+Acciones,CSX Corp.,CSX,NASDAQ
+Acciones,Cintas Corporation,CTAS,NASDAQ
+Acciones,Cognizant Technology Solutions Corp.,CTSH,NASDAQ
+Acciones,CVB Financial Corp.,CVBF,NASDAQ
+Acciones,CommVault Systems Inc.,CVLT,NASDAQ
+Acciones,Cytokinetics Inc.,CYTK,NASDAQ
+Acciones,Caesars Entertainment Inc.,CZR,NASDAQ
+Acciones,DoorDash Inc,DASH,NASDAQ
+Acciones,Dave Inc.,DAVE,NASDAQ
+Acciones,Drop Box,DBX,NASDAQ
+Acciones,Datadog Inc.,DDOG,NASDAQ
+Acciones,Definium Therapeutics Inc,DFTX,NASDAQ
+Acciones,Diodes Inc,DIOD,NASDAQ
+Acciones,DraftKings Inc.,DKNG,NASDAQ
+Acciones,Dlocal Ltd.,DLO,NASDAQ
+Acciones,Dollar Tree Inc.,DLTR,NASDAQ
+Acciones,Denali Therapeutics Inc,DNLI,NASDAQ
+Acciones,Krispy Kreme Inc.,DNUT,NASDAQ
+Acciones,DocuSign Inc.,DOCU,NASDAQ
+Acciones,BRP Inc.,DOO,NASDAQ
+Acciones,Dorman Products Inc,DORM,NASDAQ
+Acciones,Amdocs Limited,DOX,NASDAQ
+Acciones,Domino's Pizza Inc.,DPZ,NASDAQ
+Acciones,Driven Brands Holdings Inc.,DRVN,NASDAQ
+Acciones,Descartes Systems Group Inc,DSGX,NASDAQ
+Acciones,Duolingo Inc.,DUOL,NASDAQ
+Acciones,DexCom Inc.,DXCM,NASDAQ
+Acciones,Electronic Arts Inc.,EA,NASDAQ
+Acciones,eBay Inc.,EBAY,NASDAQ
+Acciones,Eastern Bankshares Inc.,EBC,NASDAQ
+Acciones,EchoStar Corp,ECHO,NASDAQ
+Acciones,Euronet Worldwide Inc,EEFT,NASDAQ
+Acciones,Enphase Energy Inc.,ENPH,NASDAQ
+Acciones,Ensign Group Inc.,ENSG,NASDAQ
+Acciones,Entegris Inc.,ENTG,NASDAQ
+Acciones,Enovix Corporation,ENVX,NASDAQ
+Acciones,Eos Energy Enterprises Inc,EOSE,NASDAQ
+Acciones,Equinix Inc,EQIX,NASDAQ
+Acciones,Telefonaktiebolaget LM Ericsson Class B,ERIC,NASDAQ
+Acciones,Elbit Systems Ltd,ESLT,NASDAQ
+Acciones,East West Bancorp Inc,EWBC,NASDAQ
+Acciones,Exelon Corp,EXC,NASDAQ
+Acciones,Exelixis Inc.,EXEL,NASDAQ
+Acciones,Exlservice Holdings Inc,EXLS,NASDAQ
+Acciones,Expedia Inc.,EXPE,NASDAQ
+Acciones,Exponent Inc.,EXPO,NASDAQ
+Acciones,Extreme Networks Inc,EXTR,NASDAQ
+Acciones,National Vision Holdings Inc.,EYE,NASDAQ
+Acciones,Diamondback Energy Inc,FANG,NASDAQ
+Acciones,Fastenal Company,FAST,NASDAQ
+Acciones,F5 Networks Inc.,FFIV,NASDAQ
+Acciones,First Hawaiian Inc.,FHB,NASDAQ
+Acciones,Fiserv Inc,FISV,NASDAQ
+Acciones,Five9 Inc.,FIVN,NASDAQ
+Acciones,National Beverage Corp.,FIZZ,NASDAQ
+Acciones,Flex Ltd,FLEX,NASDAQ
+Acciones,Firefly Aerospace Inc.,FLY,NASDAQ
+Acciones,Flywire Corp.,FLYW,NASDAQ
+Acciones,Fox Corporation,FOXA,NASDAQ
+Acciones,Fox Factory Holding Corp,FOXF,NASDAQ
+Acciones,Freedom Holding Corp.,FRHC,NASDAQ
+Acciones,JFrog Ltd.,FROG,NASDAQ
+Acciones,Freshpet Inc,FRPT,NASDAQ
+Acciones,Freshworks Inc.,FRSH,NASDAQ
+Acciones,First Solar Inc,FSLR,NASDAQ
+Acciones,Fortinet Inc.,FTNT,NASDAQ
+Acciones,Fulton Financial Corporation,FULT,NASDAQ
+Acciones,Futu Holdings Ltd,FUTU,NASDAQ
+Acciones,Formula One Group,FWONK,NASDAQ
+Acciones,Forward Air Corporation,FWRD,NASDAQ
+Acciones,GDS Holdings Ltd.,GDS,NASDAQ
+Acciones,GE HealthCare Technologies Inc.,GEHC,NASDAQ
+Acciones,Globalfoundries Inc.,GFS,NASDAQ
+Acciones,Grupo Financiero Galicia S.A.,GGAL,NASDAQ
+Acciones,Guardant Health Inc.,GH,NASDAQ
+Acciones,Gilead Sciences Inc.,GILD,NASDAQ
+Acciones,Global-E Online Ltd,GLBE,NASDAQ
+Acciones,Golar LNG Limited,GLNG,NASDAQ
+Acciones,Gaming and Leisure Properties Inc.,GLPI,NASDAQ
+Acciones,Gentex Corporation,GNTX,NASDAQ
+Acciones,Alphabet Inc.,GOOGL,NASDAQ
+Acciones,Grab Holdings Limited,GRAB,NASDAQ
+Acciones,Goodyear Tire & Rubber Co.,GT,NASDAQ
+Acciones,Gitlab Inc,GTLB,NASDAQ
+Acciones,ZoomInfo Technologies Inc.,GTM,NASDAQ
+Acciones,Garrett Motion Inc,GTX,NASDAQ
+Acciones,Halozyme Therapeutics Inc.,HALO,NASDAQ
+Acciones,Hasbro Inc.,HAS,NASDAQ
+Acciones,Huntington Bancshares Incorporated,HBAN,NASDAQ
+Acciones,Helen of Troy Limited,HELE,NASDAQ
+Acciones,"Himax Technologies, Inc.",HIMX,NASDAQ
+Acciones,Honeywell International Inc.,HON,NASDAQ
+Acciones,Robinhood Markets Inc.,HOOD,NASDAQ
+Acciones,Healthequity Inc.,HQY,NASDAQ
+Acciones,Harmony Biosciences Holdings Inc.,HRMY,NASDAQ
+Acciones,Hesai Group,HSAI,NASDAQ
+Acciones,Henry Schein Inc.,HSIC,NASDAQ
+Acciones,Host Hotels & Resorts Inc.,HST,NASDAQ
+Acciones,H World Group Ltd.,HTHT,NASDAQ
+Acciones,Hertz Global Holdings Inc,HTZ,NASDAQ
+Acciones,Hancock Whitney Corp,HWC,NASDAQ
+Acciones,Integra Lifesciences Holdings Corp,IART,NASDAQ
+Acciones,Interactive Brokers Group Inc.,IBKR,NASDAQ
+Acciones,International Bancshares Corp.,IBOC,NASDAQ
+Acciones,ICF International Inc,ICFI,NASDAQ
+Acciones,ICON PLC,ICLR,NASDAQ
+Acciones,ICU Medical Inc.,ICUI,NASDAQ
+Acciones,InterDigital Inc.,IDCC,NASDAQ
+Acciones,IDEXX Laboratories Inc.,IDXX,NASDAQ
+Acciones,Icahn Enterprises LP,IEP,NASDAQ
+Acciones,Illumina Inc.,ILMN,NASDAQ
+Acciones,Immunocore Holdings PLC,IMCR,NASDAQ
+Acciones,Incyte Corporation,INCY,NASDAQ
+Acciones,Independent Bank Corp (Massachusetts),INDB,NASDAQ
+Acciones,Inmode Ltd.,INMD,NASDAQ
+Acciones,Innodata Inc,INOD,NASDAQ
+Acciones,Intel Corp.,INTC,NASDAQ
+Acciones,Inter & Co Inc.,INTR,NASDAQ
+Acciones,Intuit Inc.,INTU,NASDAQ
+Acciones,Ionis Pharmaceuticals Inc.,IONS,NASDAQ
+Acciones,Innospec Inc.,IOSP,NASDAQ
+Acciones,"Inter Parfums, Inc.",IPAR,NASDAQ
+Acciones,IPG Photonics Corporation,IPGP,NASDAQ
+Acciones,Iridium Communications Inc,IRDM,NASDAQ
+Acciones,IREN Limited,IREN,NASDAQ
+Acciones,Intuitive Surgical Inc.,ISRG,NASDAQ
+Acciones,Jazz Pharmaceuticals,JAZZ,NASDAQ
+Acciones,J B Hunt Transport Services Inc,JBHT,NASDAQ
+Acciones,JetBlue Airways Corporation,JBLU,NASDAQ
+Acciones,JD.Com Inc.,JD,NASDAQ
+Acciones,J & J Snack Foods Corp.,JJSF,NASDAQ
+Acciones,Jack Henry & Associates Inc.,JKHY,NASDAQ
+Acciones,Kaiser Aluminum Corp.,KALU,NASDAQ
+Acciones,Keurig Dr Pepper Inc,KDP,NASDAQ
+Acciones,The Kraft Heinz Company,KHC,NASDAQ
+Acciones,KLA-Tencor Corp.,KLAC,NASDAQ
+Acciones,Kimberly-Clark Corp.,KMB,NASDAQ
+Acciones,Krystal Biotech Inc.,KRYS,NASDAQ
+Acciones,Kratos Defense & Security Solutions Inc.,KTOS,NASDAQ
+Acciones,Lamar Advertising Co,LAMR,NASDAQ
+Acciones,Liberty Global PLC,LBTYA,NASDAQ
+Acciones,Lucid Group Inc.,LCID,NASDAQ
+Acciones,Legend Biotech Corp,LEGN,NASDAQ
+Acciones,Littelfuse Inc,LFUS,NASDAQ
+Acciones,Ligand Pharmaceuticals Inc.,LGND,NASDAQ
+Acciones,Li Auto Inc.,LI,NASDAQ
+Acciones,Linde PLC,LIN,NASDAQ
+Acciones,"Lineage, Inc.",LINE,NASDAQ
+Acciones,Lumentum Holdings Inc.,LITE,NASDAQ
+Acciones,LivaNova PLC,LIVN,NASDAQ
+Acciones,Alliant Energy Corp.,LNT,NASDAQ
+Acciones,Lantheus Holdings Inc.,LNTH,NASDAQ
+Acciones,Logitech International S.A.,LOGI,NASDAQ
+Acciones,Grand Canyon Education Inc.,LOPE,NASDAQ
+Acciones,LPL Financial Holdings Inc,LPLA,NASDAQ
+Acciones,Lam Research Corp.,LRCX,NASDAQ
+Acciones,Lattice Semiconductor Corp.,LSCC,NASDAQ
+Acciones,Landstar System Inc.,LSTR,NASDAQ
+Acciones,Lululemon Athletica Inc.,LULU,NASDAQ
+Acciones,Intuitive Machines Inc,LUNR,NASDAQ
+Acciones,LYFT Inc.,LYFT,NASDAQ
+Acciones,Manhattan Associates Inc,MANH,NASDAQ
+Acciones,Marriott International Inc.,MAR,NASDAQ
+Acciones,Marathon Digital Holdings Inc.,MARA,NASDAQ
+Acciones,Mattel Inc.,MAT,NASDAQ
+Acciones,Mobileye Global Inc,MBLY,NASDAQ
+Acciones,Microchip Technology Inc.,MCHP,NASDAQ
+Acciones,Monarch Casino & Resort Inc,MCRI,NASDAQ
+Acciones,Mongodb Inc.,MDB,NASDAQ
+Acciones,Madrigal Pharmaceuticals Inc.,MDGL,NASDAQ
+Acciones,Medline Inc.,MDLN,NASDAQ
+Acciones,Mondelez International Inc.,MDLZ,NASDAQ
+Acciones,Medpace Holdings Inc,MEDP,NASDAQ
+Acciones,MercadoLibre Inc.,MELI,NASDAQ
+Acciones,Meta Platforms Inc.,META,NASDAQ
+Acciones,Magnite Inc,MGNI,NASDAQ
+Acciones,MGP Ingredients Inc.,MGPI,NASDAQ
+Acciones,The Middleby Corp.,MIDD,NASDAQ
+Acciones,MKS Instruments Inc.,MKSI,NASDAQ
+Acciones,Mesa Laboratories Inc.,MLAB,NASDAQ
+Acciones,Merit Medical Systems Inc,MMSI,NASDAQ
+Acciones,Monster Beverage Corp.,MNST,NASDAQ
+Acciones,Morningstar Inc.,MORN,NASDAQ
+Acciones,Monolithic Power Systems Inc.,MPWR,NASDAQ
+Acciones,Marqeta Inc.,MQ,NASDAQ
+Acciones,"Mercury Systems, Inc.",MRCY,NASDAQ
+Acciones,Moderna Inc.,MRNA,NASDAQ
+Acciones,Marvell Technology Group Ltd.,MRVL,NASDAQ
+Acciones,Marex Group PLC,MRX,NASDAQ
+Acciones,Microsoft Corp.,MSFT,NASDAQ
+Acciones,MicroStrategy Incorporated,MSTR,NASDAQ
+Acciones,Match Group Inc.,MTCH,NASDAQ
+Acciones,Micron Technology Inc.,MU,NASDAQ
+Acciones,Maxlinear Inc.,MXL,NASDAQ
+Acciones,Marzetti Co,MZTI,NASDAQ
+Acciones,Nebius Group N.V.,NBIS,NASDAQ
+Acciones,Neurocrine Biosciences Inc.,NBIX,NASDAQ
+Acciones,nCino Inc.,NCNO,NASDAQ
+Acciones,Nasdaq Inc.,NDAQ,NASDAQ
+Acciones,Nordson Corp.,NDSN,NASDAQ
+Acciones,"NeoGenomics, Inc.",NEO,NASDAQ
+Acciones,Neogen Corporation,NEOG,NASDAQ
+Acciones,New Fortress Energy Inc.,NFE,NASDAQ
+Acciones,Netflix Inc.,NFLX,NASDAQ
+Acciones,NICE Ltd.,NICE,NASDAQ
+Acciones,Nano Nuclear Energy Inc,NNE,NASDAQ
+Acciones,Novanta Inc,NOVT,NASDAQ
+Acciones,Nerdwallet Inc,NRDS,NASDAQ
+Acciones,Insight Enterprises Inc.,NSIT,NASDAQ
+Acciones,NetApp Inc.,NTAP,NASDAQ
+Acciones,NetEase Inc.,NTES,NASDAQ
+Acciones,Intellia Therapeutics Inc.,NTLA,NASDAQ
+Acciones,Nutanix Inc.,NTNX,NASDAQ
+Acciones,Natera Inc.,NTRA,NASDAQ
+Acciones,Northern Trust Corp.,NTRS,NASDAQ
+Acciones,Novavax Inc.,NVAX,NASDAQ
+Acciones,Novocure Ltd,NVCR,NASDAQ
+Acciones,NVIDIA Corp.,NVDA,NASDAQ
+Acciones,Navitas Semiconductor Corporation,NVTS,NASDAQ
+Acciones,NorthWestern Corp.,NWE,NASDAQ
+Acciones,Newell Brands Inc,NWL,NASDAQ
+Acciones,News Corp,NWSA,NASDAQ
+Acciones,NXP Semiconductors N.V.,NXPI,NASDAQ
+Acciones,Nexstar Media Group Inc.,NXST,NASDAQ
+Acciones,Nextpower Inc,NXT,NASDAQ
+Acciones,Old Dominion Freight Line Inc.,ODFL,NASDAQ
+Acciones,Okta Inc,OKTA,NASDAQ
+Acciones,Universal Display Corporation,OLED,NASDAQ
+Acciones,Ollie's Bargain Outlet Holdings Inc.,OLLI,NASDAQ
+Acciones,Grupo Aeroportuario del Centro Norte S.A.B. de C.V.,OMAB,NASDAQ
+Acciones,ON Semiconductor Corp,ON,NASDAQ
+Acciones,Old National Bancorp,ONB,NASDAQ
+Acciones,BeOne Medicines Ltd.,ONC,NASDAQ
+Acciones,Ondas Inc,ONDS,NASDAQ
+Acciones,Option Care Health Inc.,OPCH,NASDAQ
+Acciones,O'Reilly Automotive Inc.,ORLY,NASDAQ
+Acciones,Ouster Inc.,OUST,NASDAQ
+Acciones,"Plains All American Pipeline, L.P.",PAA,NASDAQ
+Acciones,Palo Alto Networks Inc,PANW,NASDAQ
+Acciones,Paychex Inc.,PAYX,NASDAQ
+Acciones,Paccar Inc.,PCAR,NASDAQ
+Acciones,Vaxcyte Inc.,PCVX,NASDAQ
+Acciones,PDD Holdings Inc.,PDD,NASDAQ
+Acciones,Phillips Edison & Co Inc.,PECO,NASDAQ
+Acciones,Pegasystems Inc.,PEGA,NASDAQ
+Acciones,Penguin Solutions Inc,PENG,NASDAQ
+Acciones,PENN Entertainment Inc.,PENN,NASDAQ
+Acciones,PepsiCo Inc.,PEP,NASDAQ
+Acciones,Principal Financial Group Inc.,PFG,NASDAQ
+Acciones,Progyny Inc,PGNY,NASDAQ
+Acciones,Impinj Inc.,PI,NASDAQ
+Acciones,PicS N.V.,PICS,NASDAQ
+Acciones,Photronics Inc.,PLAB,NASDAQ
+Acciones,Dave & Buster's Entertainment Inc.,PLAY,NASDAQ
+Acciones,Palantir Technologies Inc.,PLTR,NASDAQ
+Acciones,Plug Power Inc.,PLUG,NASDAQ
+Acciones,Plexus Corp.,PLXS,NASDAQ
+Acciones,Insulet Corporation,PODD,NASDAQ
+Acciones,Pool Corporation,POOL,NASDAQ
+Acciones,"Powell Industries, Inc.",POWL,NASDAQ
+Acciones,Pilgrim's Pride Corporation,PPC,NASDAQ
+Acciones,IAC Inc.,PPLI,NASDAQ
+Acciones,Power Solutions International Inc,PSIX,NASDAQ
+Acciones,Paramount Skydance Corp,PSKY,NASDAQ
+Acciones,PriceSmart Inc.,PSMT,NASDAQ
+Acciones,PTC Inc.,PTC,NASDAQ
+Acciones,Patterson-UTI Energy Inc.,PTEN,NASDAQ
+Acciones,Peloton Interactive Inc.,PTON,NASDAQ
+Acciones,PayPal Holdings Inc.,PYPL,NASDAQ
+Acciones,Papa John's International Inc.,PZZA,NASDAQ
+Acciones,Qualcomm Inc.,QCOM,NASDAQ
+Acciones,Qifu Technology Inc.,QFIN,NASDAQ
+Acciones,Qualys Inc,QLYS,NASDAQ
+Acciones,Qorvo Inc,QRVO,NASDAQ
+Acciones,Quantumscape Corp,QS,NASDAQ
+Acciones,Quantum Computing Inc,QUBT,NASDAQ
+Acciones,"Red Cat Holdings, Inc.",RCAT,NASDAQ
+Acciones,Regency Centers Corp.,REG,NASDAQ
+Acciones,Regeneron Pharmaceuticals Inc.,REGN,NASDAQ
+Acciones,Reynolds Consumer Products Inc,REYN,NASDAQ
+Acciones,Repligen Corporation,RGEN,NASDAQ
+Acciones,Royal Gold Inc,RGLD,NASDAQ
+Acciones,Rigetti Computing Inc,RGTI,NASDAQ
+Acciones,Riot Platforms Inc.,RIOT,NASDAQ
+Acciones,Rivian Automotive Inc.,RIVN,NASDAQ
+Acciones,Rocket Lab USA Inc.,RKLB,NASDAQ
+Acciones,Rambus Inc.,RMBS,NASDAQ
+Acciones,Gibraltar Industries Inc.,ROCK,NASDAQ
+Acciones,Roku Inc.,ROKU,NASDAQ
+Acciones,Roper Technologies Inc.,ROP,NASDAQ
+Acciones,Ross Stores Inc.,ROST,NASDAQ
+Acciones,Royalty Pharma plc.,RPRX,NASDAQ
+Acciones,RUM Group Inc.,RUM,NASDAQ
+Acciones,Sunrun Inc.,RUN,NASDAQ
+Acciones,Recursion Pharmaceuticals Inc,RXRX,NASDAQ
+Acciones,Science Applications International Corp,SAIC,NASDAQ
+Acciones,Sailpoint Inc,SAIL,NASDAQ
+Acciones,Sanmina Corp.,SANM,NASDAQ
+Acciones,SBA Communications Corporation,SBAC,NASDAQ
+Acciones,Starbucks Corp.,SBUX,NASDAQ
+Acciones,SolarEdge Technologies Inc.,SEDG,NASDAQ
+Acciones,Serve Robotics Inc.,SERV,NASDAQ
+Acciones,Sezzle Inc,SEZL,NASDAQ
+Acciones,Smithfield Foods Inc.,SFD,NASDAQ
+Acciones,Sprouts Farmers Market Inc.,SFM,NASDAQ
+Acciones,"Surgery Partners, Inc.",SGRY,NASDAQ
+Acciones,Shoals Technologies Group Inc.,SHLS,NASDAQ
+Acciones,Steven Madden Ltd.,SHOO,NASDAQ
+Acciones,Shopify Inc.,SHOP,NASDAQ
+Acciones,Selective Insurance Group Inc,SIGI,NASDAQ
+Acciones,Sirius XM Holdings Inc.,SIRI,NASDAQ
+Acciones,Silicon Laboratories Inc.,SLAB,NASDAQ
+Acciones,SLM Corp.,SLM,NASDAQ
+Acciones,Super Micro Computer Inc.,SMCI,NASDAQ
+Acciones,Simply Good Foods Co.,SMPL,NASDAQ
+Acciones,Semtech Corporation,SMTC,NASDAQ
+Acciones,SanDisk Corp,SNDK,NASDAQ
+Acciones,Stonex Group Inc.,SNEX,NASDAQ
+Acciones,Synopsys Inc.,SNPS,NASDAQ
+Acciones,SoFi Technologies Inc,SOFI,NASDAQ
+Acciones,"Solstice Advanced Materials, Inc.",SOLS,NASDAQ
+Acciones,Sonos Inc.,SONO,NASDAQ
+Acciones,"SoundHound AI, Inc.",SOUN,NASDAQ
+Acciones,Space Exploration Technologies Corp.,SPCX,NASDAQ
+Acciones,"SPS Commerce, Inc.",SPSC,NASDAQ
+Acciones,Sprout Social Inc.,SPT,NASDAQ
+Acciones,Sportradar Group AG,SRAD,NASDAQ
+Acciones,Sarepta Therapeutics Inc,SRPT,NASDAQ
+Acciones,STAAR Surgical Company,STAA,NASDAQ
+Acciones,Stepstone Group Inc.,STEP,NASDAQ
+Acciones,Steel Dynamics Inc.,STLD,NASDAQ
+Acciones,StoneCo Ltd.,STNE,NASDAQ
+Acciones,Sterling Infrastructure Inc,STRL,NASDAQ
+Acciones,Seagate Technology PLC,STX,NASDAQ
+Acciones,Skyworks Solutions Inc.,SWKS,NASDAQ
+Acciones,Symbotic Inc,SYM,NASDAQ
+Acciones,"Synaptics, Incorporated",SYNA,NASDAQ
+Acciones,Trip.com Group Ltd.,TCOM,NASDAQ
+Acciones,Atlassian Corporation PLC,TEAM,NASDAQ
+Acciones,BIO-TECHNE Corp.,TECH,NASDAQ
+Acciones,Tempus AI Inc.,TEM,NASDAQ
+Acciones,Tenable Holdings Inc,TENB,NASDAQ
+Acciones,Teradyne Inc.,TER,NASDAQ
+Acciones,TFS Financial Corporation,TFSL,NASDAQ
+Acciones,"TG Therapeutics, Inc.",TGTX,NASDAQ
+Acciones,Talen Energy Corp,TLN,NASDAQ
+Acciones,TransMedics Group Inc.,TMDX,NASDAQ
+Acciones,T-Mobile US Inc.,TMUS,NASDAQ
+Acciones,TPG Inc.,TPG,NASDAQ
+Acciones,Thomson Reuters Corp,TRI,NASDAQ
+Acciones,TripAdvisor Inc.,TRIP,NASDAQ
+Acciones,Trimble Inc.,TRMB,NASDAQ
+Acciones,T Rowe Price Group Inc.,TROW,NASDAQ
+Acciones,Trupanion Inc.,TRUP,NASDAQ
+Acciones,Tractor Supply Co,TSCO,NASDAQ
+Acciones,Tower Semiconductor Ltd.,TSEM,NASDAQ
+Acciones,Tesla Inc.,TSLA,NASDAQ
+Acciones,ServiceTitan Inc,TTAN,NASDAQ
+Acciones,Trade Desk Inc.,TTD,NASDAQ
+Acciones,Tetra Tech Inc.,TTEK,NASDAQ
+Acciones,Take-Two Interactive Software Inc.,TTWO,NASDAQ
+Acciones,Tradeweb Markets Inc.,TW,NASDAQ
+Acciones,Twist Bioscience Corp.,TWST,NASDAQ
+Acciones,10X Genomics Inc.,TXG,NASDAQ
+Acciones,Texas Instruments Inc.,TXN,NASDAQ
+Acciones,Texas Roadhouse Inc.,TXRH,NASDAQ
+Acciones,United Airlines Holdings Inc.,UAL,NASDAQ
+Acciones,UFP Industries Inc.,UFPI,NASDAQ
+Acciones,Frontier Group Holdings Inc.,ULCC,NASDAQ
+Acciones,Ulta Beauty Inc.,ULTA,NASDAQ
+Acciones,Upstart Holdings Inc.,UPST,NASDAQ
+Acciones,Upwork Inc,UPWK,NASDAQ
+Acciones,Urban Outfitters Inc.,URBN,NASDAQ
+Acciones,USA Rare Earth Inc,USAR,NASDAQ
+Acciones,United Therapeutics Corporation,UTHR,NASDAQ
+Acciones,Visteon Corp.,VC,NASDAQ
+Acciones,VinFast Auto ltd,VFS,NASDAQ
+Acciones,Viavi Solutions Inc.,VIAV,NASDAQ
+Acciones,Vicor Corp.,VICR,NASDAQ
+Acciones,Vir Biotechnology Inc.,VIR,NASDAQ
+Acciones,Viking Therapeutics Inc.,VKTX,NASDAQ
+Acciones,Valley National Bancorp,VLY,NASDAQ
+Acciones,Viper Energy Partners LP,VNOM,NASDAQ
+Acciones,Vodafone Group plc.,VOD,NASDAQ
+Acciones,Verisk Analytics Inc.,VRSK,NASDAQ
+Acciones,Verisign Inc.,VRSN,NASDAQ
+Acciones,Vertex Pharmaceuticals Incorporated,VRTX,NASDAQ
+Acciones,Viatris Inc.,VTRS,NASDAQ
+Acciones,Weibo Corp.,WB,NASDAQ
+Acciones,Warner Bros. Discovery Inc.,WBD,NASDAQ
+Acciones,Workday Inc.,WDAY,NASDAQ
+Acciones,Western Digital Corp,WDC,NASDAQ
+Acciones,WD-40 Company,WDFC,NASDAQ
+Acciones,Wendys Co.,WEN,NASDAQ
+Acciones,Werner Enterprises Inc.,WERN,NASDAQ
+Acciones,Weatherford International PLC,WFRD,NASDAQ
+Acciones,Wingstop Inc,WING,NASDAQ
+Acciones,Wix.com Ltd.,WIX,NASDAQ
+Acciones,Warner Music Group Corp.,WMG,NASDAQ
+Acciones,Walmart Inc.,WMT,NASDAQ
+Acciones,Petco Health and Wellness Company Inc.,WOOF,NASDAQ
+Acciones,WeRide Inc - ADR,WRD,NASDAQ
+Acciones,WillScot Holdings Corporation,WSC,NASDAQ
+Acciones,WSFS Financial Corporation,WSFS,NASDAQ
+Acciones,Wintrust Financial Corp.,WTFC,NASDAQ
+Acciones,Willis Towers Watson PLC,WTW,NASDAQ
+Acciones,Terawulf Inc,WULF,NASDAQ
+Acciones,Woodward Inc,WWD,NASDAQ
+Acciones,Wynn Resorts Ltd.,WYNN,NASDAQ
+Acciones,XP Inc,XP,NASDAQ
+Acciones,Xpel Inc,XPEL,NASDAQ
+Acciones,Dentsply Sirona Inc.,XRAY,NASDAQ
+Acciones,Xerox Corp.,XRX,NASDAQ
+Acciones,Zebra Technologies Corp.,ZBRA,NASDAQ
+Acciones,Ziff Davis Inc.,ZD,NASDAQ
+Acciones,Zillow Group Inc.,ZG,NASDAQ
+Acciones,Zions Bancorp,ZION,NASDAQ
+Acciones,Zai Lab Ltd.,ZLAB,NASDAQ
+Acciones,Zoom Video Communications Inc.,ZM,NASDAQ
+Acciones,Zscaler Inc.,ZS,NASDAQ
+Acciones,Agilent Technologies Inc.,A,NYSE
+Acciones,Alcoa Corp,AA,NYSE
+Acciones,Advance Auto Parts Inc.,AAP,NYSE
+Acciones,AllianceBernstein Holding LP,AB,NYSE
+Acciones,AbbVie Inc.,ABBV,NYSE
+Acciones,Ameris Bancorp,ABCB,NYSE
+Acciones,Ambev SA,ABEV,NYSE
+Acciones,Asbury Automotive Group Inc.,ABG,NYSE
+Acciones,ABM Industries Inc.,ABM,NYSE
+Acciones,Abbott Laboratories,ABT,NYSE
+Acciones,Arcosa Inc.,ACA,NYSE
+Acciones,Archer Aviation Inc.,ACHR,NYSE
+Acciones,Albertsons Companies Inc.,ACI,NYSE
+Acciones,AECOM,ACM,NYSE
+Acciones,Accenture PLC,ACN,NYSE
+Acciones,ACV Auctions Inc.,ACVA,NYSE
+Acciones,Archer Daniels Midland Company,ADM,NYSE
+Acciones,Adient PLC,ADNT,NYSE
+Acciones,ADT Inc.,ADT,NYSE
+Acciones,Ameren Corp.,AEE,NYSE
+Acciones,American Eagle Outfitters Inc,AEO,NYSE
+Acciones,AerCap Holdings N.V.,AER,NYSE
+Acciones,AES Corp.,AES,NYSE
+Acciones,American Financial Group Inc.,AFG,NYSE
+Acciones,AFLAC Incorporated,AFL,NYSE
+Acciones,Alamos Gold Inc.,AGI,NYSE
+Acciones,Agilon Health Inc.,AGL,NYSE
+Acciones,C3.ai Inc.,AI,NYSE
+Acciones,American International Group Inc.,AIG,NYSE
+Acciones,Albany International Corp.,AIN,NYSE
+Acciones,Applied Industrial Technologies Inc,AIT,NYSE
+Acciones,Assurant Inc.,AIZ,NYSE
+Acciones,Arthur J. Gallagher & Co.,AJG,NYSE
+Acciones,Albemarle Corp.,ALB,NYSE
+Acciones,Alcon AG,ALC,NYSE
+Acciones,Alamo Group Inc.,ALG,NYSE
+Acciones,Alight Inc,ALIT,NYSE
+Acciones,Alaska Air Group Inc.,ALK,NYSE
+Acciones,Allstate Corp.,ALL,NYSE
+Acciones,Allegion PLC,ALLE,NYSE
+Acciones,Ally Financial Inc.,ALLY,NYSE
+Acciones,Allison Transmission Holdings Inc,ALSN,NYSE
+Acciones,Antero Midstream Corp.,AM,NYSE
+Acciones,Amcor PLC,AMCR,NYSE
+Acciones,AMETEK Inc.,AME,NYSE
+Acciones,Affiliated Managers Group Inc.,AMG,NYSE
+Acciones,American Homes 4 Rent,AMH,NYSE
+Acciones,"AMN Healthcare Services, Inc.",AMN,NYSE
+Acciones,"Ameriprise Financial, Inc.",AMP,NYSE
+Acciones,Amprius Technologies Inc,AMPX,NYSE
+Acciones,Alpha Metallurgical Resources Inc.,AMR,NYSE
+Acciones,Ameresco Inc.,AMRC,NYSE
+Acciones,American Tower Corp.,AMT,NYSE
+Acciones,"America Movil, S.A.B. de C.V.",AMX,NYSE
+Acciones,AutoNation Inc,AN,NYSE
+Acciones,Arista Networks Inc.,ANET,NYSE
+Acciones,Abercrombie & Fitch Co.,ANF,NYSE
+Acciones,Aon PLC,AON,NYSE
+Acciones,A O Smith Corp.,AOS,NYSE
+Acciones,Air Products & Chemicals Inc.,APD,NYSE
+Acciones,APi Group Corp,APG,NYSE
+Acciones,Amphenol Corporation,APH,NYSE
+Acciones,Apollo Global Management Inc.,APO,NYSE
+Acciones,Antero Resources Corp.,AR,NYSE
+Acciones,Alexandria Real Estate Equities Inc,ARE,NYSE
+Acciones,Ares Management Corp,ARES,NYSE
+Acciones,Aramark,ARMK,NYSE
+Acciones,Arrow Electronics Inc.,ARW,NYSE
+Acciones,Accelerant Holdings,ARX,NYSE
+Acciones,Asana Inc.,ASAN,NYSE
+Acciones,Associated Banc-Corp.,ASB,NYSE
+Acciones,Ashland Inc,ASH,NYSE
+Acciones,"Grupo Aeroportuario del Sureste, S.A.B. de C.V.",ASR,NYSE
+Acciones,Autohome Inc.,ATHM,NYSE
+Acciones,ATI Inc.,ATI,NYSE
+Acciones,Atkore Inc,ATKR,NYSE
+Acciones,Atmos Energy Corporation,ATO,NYSE
+Acciones,AptarGroup Inc.,ATR,NYSE
+Acciones,AngloGold Ashanti Limited,AU,NYSE
+Acciones,Avista Corp.,AVA,NYSE
+Acciones,AvalonBay Communities Inc.,AVB,NYSE
+Acciones,Avient Corp.,AVNT,NYSE
+Acciones,Avantor Inc,AVTR,NYSE
+Acciones,Avery Dennison Corp.,AVY,NYSE
+Acciones,American Water Works Co Inc.,AWK,NYSE
+Acciones,American States Water Co,AWR,NYSE
+Acciones,Axia Energia,AXIA,NYSE
+Acciones,American Express Co,AXP,NYSE
+Acciones,Axalta Coating Systems Ltd.,AXTA,NYSE
+Acciones,Acuity Brands Inc.,AYI,NYSE
+Acciones,AstraZeneca PLC,AZN,NYSE
+Acciones,Autozone Inc,AZO,NYSE
+Acciones,AZZ Inc.,AZZ,NYSE
+Acciones,Barrick Mining Corporation,B,NYSE
+Acciones,Boeing Co,BA,NYSE
+Acciones,Alibaba Group Holdings Ltd.,BABA,NYSE
+Acciones,Bank of America Corp.,BAC,NYSE
+Acciones,Booz Allen Hamilton Holding Corp.,BAH,NYSE
+Acciones,Braskem SA,BAK,NYSE
+Acciones,Ball Corp.,BALL,NYSE
+Acciones,Brookfield Asset Management Ltd.,BAM,NYSE
+Acciones,Credicorp Ltd.,BAP,NYSE
+Acciones,Baxter International Inc.,BAX,NYSE
+Acciones,BlackBerry Limited,BB,NYSE
+Acciones,BigBear.ai Holdings Inc.,BBAI,NYSE
+Acciones,Banco BBVA Argentina S.A.,BBAR,NYSE
+Acciones,Banco Bradesco SA,BBD,NYSE
+Acciones,Banco Bilbao Vizcaya Argentaria SA,BBVA,NYSE
+Acciones,Bath & Body Works Inc,BBWI,NYSE
+Acciones,Best Buy Co Inc.,BBY,NYSE
+Acciones,Boise Cascade Co.,BCC,NYSE
+Acciones,Banco de Chile,BCH,NYSE
+Acciones,Brink's Company,BCO,NYSE
+Acciones,Barclays PLC,BCS,NYSE
+Acciones,Belden Inc.,BDC,NYSE
+Acciones,Becton Dickinson & Co.,BDX,NYSE
+Acciones,Bloom Energy Corp.,BE,NYSE
+Acciones,KE Holdings Inc.,BEKE,NYSE
+Acciones,Franklin Resources Inc.,BEN,NYSE
+Acciones,Brown-Forman Corp.,BF,NYSE
+Acciones,Bright Horizons Family Solutions Inc,BFAM,NYSE
+Acciones,Bread Financial Holdings Inc.,BFH,NYSE
+Acciones,Bunge Global SA,BG,NYSE
+Acciones,Bausch Health Companies Inc,BHC,NYSE
+Acciones,"Benchmark Electronics, Inc.",BHE,NYSE
+Acciones,BHP Group Ltd.,BHP,NYSE
+Acciones,Bill.com Holdings Inc.,BILL,NYSE
+Acciones,Bio-Rad Laboratories Inc.,BIO,NYSE
+Acciones,BJ's Wholesale Club Holdings Inc.,BJ,NYSE
+Acciones,The Buckle Inc.,BKE,NYSE
+Acciones,Black Hills Corp,BKH,NYSE
+Acciones,BankUnited Inc.,BKU,NYSE
+Acciones,Bausch + Lomb Corp.,BLCO,NYSE
+Acciones,Builders FirstSource Inc.,BLDR,NYSE
+Acciones,BlackRock Inc.,BLK,NYSE
+Acciones,Banco Macro SA,BMA,NYSE
+Acciones,Badger Meter Inc.,BMI,NYSE
+Acciones,Bristol-Myers Squibb Co,BMY,NYSE
+Acciones,Brookfield Corporation,BN,NYSE
+Acciones,Broadstone Net Lease Inc.,BNL,NYSE
+Acciones,Bank of New York Mellon Corp.,BNY,NYSE
+Acciones,Bank of Hawaii Corp.,BOH,NYSE
+Acciones,Box Inc.,BOX,NYSE
+Acciones,BP PLC,BP,NYSE
+Acciones,"Broadridge Financial Solutions, Inc.",BR,NYSE
+Acciones,Bellring Brands Inc.,BRBR,NYSE
+Acciones,Berkshire Hathaway Inc.,BRK,NYSE
+Acciones,"Brown & Brown, Inc.",BRO,NYSE
+Acciones,Dutch Bros Inc,BROS,NYSE
+Acciones,Brightstar Lottery PLC,BRSL,NYSE
+Acciones,Banco Santander-Chile,BSAC,NYSE
+Acciones,Banco Santander Brasil SA,BSBR,NYSE
+Acciones,Boston Scientific Corp.,BSX,NYSE
+Acciones,British American Tobacco PLC,BTI,NYSE
+Acciones,Peabody Energy Corporation,BTU,NYSE
+Acciones,Burlington Stores Inc.,BURL,NYSE
+Acciones,BorgWarner Inc,BWA,NYSE
+Acciones,BWX Technologies Inc,BWXT,NYSE
+Acciones,Blackstone Inc,BX,NYSE
+Acciones,Boston Properties Inc.,BXP,NYSE
+Acciones,Boyd Gaming Corporation,BYD,NYSE
+Acciones,Citigroup Inc.,C,NYSE
+Acciones,Cable One Inc.,CABO,NYSE
+Acciones,CACI International Inc,CACI,NYSE
+Acciones,Cae Inc,CAE,NYSE
+Acciones,ConAgra Foods Inc.,CAG,NYSE
+Acciones,Cardinal Health Inc.,CAH,NYSE
+Acciones,Calix Inc,CALX,NYSE
+Acciones,Callway Golf Company,CALY,NYSE
+Acciones,Carrier Global Corp.,CARR,NYSE
+Acciones,Caterpillar Inc.,CAT,NYSE
+Acciones,CAVA Group Inc,CAVA,NYSE
+Acciones,Chubb Limited,CB,NYSE
+Acciones,CBRE Group Inc.,CBRE,NYSE
+Acciones,Cabot Corp.,CBT,NYSE
+Acciones,Community Bank System Inc.,CBU,NYSE
+Acciones,Chemours Co.,CC,NYSE
+Acciones,Crown Castle Inc,CCI,NYSE
+Acciones,Cameco Corp.,CCJ,NYSE
+Acciones,"Crown Holdings, Inc.",CCK,NYSE
+Acciones,Carnival Corporation Ltd.,CCL,NYSE
+Acciones,Coeur Mining Inc.,CDE,NYSE
+Acciones,COPT Defense Properties,CDP,NYSE
+Acciones,Celanese Corporation,CE,NYSE
+Acciones,Central Puerto S.A.,CEPU,NYSE
+Acciones,CF Industries Holdings Inc.,CF,NYSE
+Acciones,Citizens Financial Group Inc.,CFG,NYSE
+Acciones,"Cullen/Frost Bankers, Inc.",CFR,NYSE
+Acciones,Church & Dwight Co. Inc.,CHD,NYSE
+Acciones,Chemed Corporation,CHE,NYSE
+Acciones,Choice Hotels International Inc,CHH,NYSE
+Acciones,Chunghwa Telecom Co. Ltd,CHT,NYSE
+Acciones,Chewy Inc.,CHWY,NYSE
+Acciones,Cigna Corp.,CI,NYSE
+Acciones,Grupo Cibest S.A.,CIB,NYSE
+Acciones,Ciena Corporation,CIEN,NYSE
+Acciones,Companhia Energética de Minas Gerais SA,CIG,NYSE
+Acciones,Colgate-Palmolive Co,CL,NYSE
+Acciones,Cleveland-Cliffs Inc.,CLF,NYSE
+Acciones,Clean Harbors Inc,CLH,NYSE
+Acciones,Celestica Inc.,CLS,NYSE
+Acciones,Clarivate PLC,CLVT,NYSE
+Acciones,Clorox Co,CLX,NYSE
+Acciones,CMB.TECH NV,CMBT,NYSE
+Acciones,Commercial Metals Company,CMC,NYSE
+Acciones,Chipotle Mexican Grill Inc.,CMG,NYSE
+Acciones,Cummins Inc.,CMI,NYSE
+Acciones,CMS Energy Corp.,CMS,NYSE
+Acciones,CNA Financial Corp.,CNA,NYSE
+Acciones,Centene Corp.,CNC,NYSE
+Acciones,Core & Main Inc.,CNM,NYSE
+Acciones,Centerpoint Energy Inc.,CNP,NYSE
+Acciones,"Cohen & Steers, Inc.",CNS,NYSE
+Acciones,Capital One Financial Corp.,COF,NYSE
+Acciones,Coherent Corp,COHR,NYSE
+Acciones,Concentra Group Holdings Parent Inc,CON,NYSE
+Acciones,ConocoPhillips,COP,NYSE
+Acciones,Cencora Inc,COR,NYSE
+Acciones,Coty Inc,COTY,NYSE
+Acciones,Canadian Pacific Kansas City Ltd,CP,NYSE
+Acciones,Corpay Inc.,CPAY,NYSE
+Acciones,Coupang Inc,CPNG,NYSE
+Acciones,Capri Holdings Ltd,CPRI,NYSE
+Acciones,Cheniere Energy Partners LP,CQP,NYSE
+Acciones,Crane Company,CR,NYSE
+Acciones,California Resources Corporation,CRC,NYSE
+Acciones,Circle Internet Group,CRCL,NYSE
+Acciones,CRH PLC,CRH,NYSE
+Acciones,"Carter's, Inc.",CRI,NYSE
+Acciones,Comstock Resources Inc.,CRK,NYSE
+Acciones,Charles River Laboratories Intl. Inc.,CRL,NYSE
+Acciones,Salesforce.com Inc.,CRM,NYSE
+Acciones,Carpenter Technology Corp,CRS,NYSE
+Acciones,Cosan SA,CSAN,NYSE
+Acciones,Carlisle Companies Inc.,CSL,NYSE
+Acciones,Corteva Inc.,CTVA,NYSE
+Acciones,CubeSmart,CUBE,NYSE
+Acciones,Cousins Properties Inc,CUZ,NYSE
+Acciones,CVR Energy Inc.,CVI,NYSE
+Acciones,Carvana Co,CVNA,NYSE
+Acciones,CVS Health Corp.,CVS,NYSE
+Acciones,Covista Inc,CVSA,NYSE
+Acciones,Chevron Corporation,CVX,NYSE
+Acciones,Curtiss-Wright Corp.,CW,NYSE
+Acciones,Clearway Energy Inc,CWEN,NYSE
+Acciones,California Water Service Group,CWT,NYSE
+Acciones,Sprinklr Inc.,CXM,NYSE
+Acciones,Corecivic Inc.,CXW,NYSE
+Acciones,Dominion Energy Inc.,D,NYSE
+Acciones,Danaos Corporation,DAC,NYSE
+Acciones,Delta Air Lines Inc.,DAL,NYSE
+Acciones,Darling Ingredients Inc.,DAR,NYSE
+Acciones,Endava PLC - ADR,DAVA,NYSE
+Acciones,Donaldson Company Inc,DCI,NYSE
+Acciones,DuPont de Nemours Inc.,DD,NYSE
+Acciones,Dillard's Inc,DDS,NYSE
+Acciones,Deere & Co,DE,NYSE
+Acciones,Deckers Outdoor Corp,DECK,NYSE
+Acciones,Douglas Emmett Inc.,DEI,NYSE
+Acciones,Dell Technologies Inc.,DELL,NYSE
+Acciones,Diageo PLC,DEO,NYSE
+Acciones,Dollar General Corporation,DG,NYSE
+Acciones,Quest Diagnostics Inc.,DGX,NYSE
+Acciones,D R Horton Inc,DHI,NYSE
+Acciones,Danaher Corp.,DHR,NYSE
+Acciones,HF Sinclair Corp.,DINO,NYSE
+Acciones,Walt Disney Company,DIS,NYSE
+Acciones,DICK'S Sporting Goods Inc,DKS,NYSE
+Acciones,Dolby Laboratories Inc,DLB,NYSE
+Acciones,Digital Realty Trust Inc.,DLR,NYSE
+Acciones,Del Monte Corp.,DMC,NYSE
+Acciones,DigitalOcean Holdings Inc,DOCN,NYSE
+Acciones,Doximity Inc,DOCS,NYSE
+Acciones,Dover Corp.,DOV,NYSE
+Acciones,Dow Inc,DOW,NYSE
+Acciones,"Darden Restaurants, Inc.",DRI,NYSE
+Acciones,DTE Energy Co,DTE,NYSE
+Acciones,DT Midstream Inc,DTM,NYSE
+Acciones,Duke Energy Corp.,DUK,NYSE
+Acciones,DoubleVerify Holdings Inc.,DV,NYSE
+Acciones,Davita Inc.,DVA,NYSE
+Acciones,Devon Energy Corp.,DVN,NYSE
+Acciones,Dycom Industries Inc.,DY,NYSE
+Acciones,Eni SpA,E,NYSE
+Acciones,Brinker International Inc,EAT,NYSE
+Acciones,Ecopetrol S.A.,EC,NYSE
+Acciones,Ecolab Inc.,ECL,NYSE
+Acciones,Consolidated Edison Inc.,ED,NYSE
+Acciones,New Oriental Education & Technology Group Inc.,EDU,NYSE
+Acciones,Excelerate Energy Inc.,EE,NYSE
+Acciones,Equifax Inc.,EFX,NYSE
+Acciones,Everest Group Ltd.,EG,NYSE
+Acciones,Eastgroup Properties Inc,EGP,NYSE
+Acciones,Encompass Health Corp,EHC,NYSE
+Acciones,Edison International,EIX,NYSE
+Acciones,Estee Lauder Companies Inc.,EL,NYSE
+Acciones,Elanco Animal Health Inc,ELAN,NYSE
+Acciones,e.l.f. Beauty Inc.,ELF,NYSE
+Acciones,Equity LifeStyle Properties Inc.,ELS,NYSE
+Acciones,Elevance Health Inc.,ELV,NYSE
+Acciones,Embraer SA,EMBJ,NYSE
+Acciones,Emcor Group Inc,EME,NYSE
+Acciones,Eastman Chemical Co.,EMN,NYSE
+Acciones,Emerson Electric Co,EMR,NYSE
+Acciones,Enbridge Inc.,ENB,NYSE
+Acciones,Enovis Corp.,ENOV,NYSE
+Acciones,EnerSys,ENS,NYSE
+Acciones,EOG Resources Inc.,EOG,NYSE
+Acciones,EPAM Systems Inc.,EPAM,NYSE
+Acciones,Enterprise Products Partners LP,EPD,NYSE
+Acciones,Equinor ASA,EQNR,NYSE
+Acciones,Equity Residential,EQR,NYSE
+Acciones,EQT Corporation,EQT,NYSE
+Acciones,Eversource Energy,ES,NYSE
+Acciones,Element Solutions Inc.,ESI,NYSE
+Acciones,Essent Group Ltd,ESNT,NYSE
+Acciones,Elastic NV,ESTC,NYSE
+Acciones,Energy Transfer LP,ET,NYSE
+Acciones,Eaton Corporation PLC,ETN,NYSE
+Acciones,Etsy Inc.,ETSY,NYSE
+Acciones,Evercore Inc.,EVR,NYSE
+Acciones,Edwards Lifesciences Corp.,EW,NYSE
+Acciones,Eagle Materials Inc.,EXP,NYSE
+Acciones,Expeditors International of Washington,EXPD,NYSE
+Acciones,Extra Space Storage Inc.,EXR,NYSE
+Acciones,Ford Motor Co,F,NYSE
+Acciones,First American Financial Corp,FAF,NYSE
+Acciones,First Bancorp,FBP,NYSE
+Acciones,FTI Consulting Inc.,FCN,NYSE
+Acciones,Freeport-McMoRan Inc,FCX,NYSE
+Acciones,FactSet Research Systems Inc.,FDS,NYSE
+Acciones,Fedex Corp.,FDX,NYSE
+Acciones,FedEx Freight Holding Company Inc.,FDXF,NYSE
+Acciones,Ferguson PLC,FERG,NYSE
+Acciones,Federated Hermes Inc.,FHI,NYSE
+Acciones,First Horizon Corp.,FHN,NYSE
+Acciones,Fair Isaac Corp.,FICO,NYSE
+Acciones,"Figma, Inc.",FIG,NYSE
+Acciones,Fidelity National Information Servcs Inc.,FIS,NYSE
+Acciones,Fifth Third Bancorp,FITB,NYSE
+Acciones,"Comfort Systems USA, Inc.",FIX,NYSE
+Acciones,Flagstar Financial Inc.,FLG,NYSE
+Acciones,Flowers Foods Inc.,FLO,NYSE
+Acciones,Fluor Corp.,FLR,NYSE
+Acciones,Flowserve Corp.,FLS,NYSE
+Acciones,Flutter Entertainment PLC,FLUT,NYSE
+Acciones,FMC Corp.,FMC,NYSE
+Acciones,Fomento Economico Mexicano,FMX,NYSE
+Acciones,Fabrinet,FN,NYSE
+Acciones,FNB Corp,FNB,NYSE
+Acciones,Floor & Decor Holdings Inc,FND,NYSE
+Acciones,Fidelity National Financial Inc.,FNF,NYSE
+Acciones,Franco Nevada Corp,FNV,NYSE
+Acciones,Shift4 Payments Inc.,FOUR,NYSE
+Acciones,First Industrial Realty Trust Inc.,FR,NYSE
+Acciones,Frontline Ltd.,FRO,NYSE
+Acciones,FS KKR Capital Corp,FSK,NYSE
+Acciones,Federal Signal Corporation,FSS,NYSE
+Acciones,TechnipFMC PLC,FTI,NYSE
+Acciones,Fortis Inc.,FTS,NYSE
+Acciones,Fortive Corp.,FTV,NYSE
+Acciones,H.B. Fuller Company,FUL,NYSE
+Acciones,Six Flags Entertainment Corp,FUN,NYSE
+Acciones,Fiverr International Ltd.,FVRR,NYSE
+Acciones,Genpact Ltd,G,NYSE
+Acciones,Gap Inc.,GAP,NYSE
+Acciones,GATX Corporation,GATX,NYSE
+Acciones,Glacier Bancorp Inc.,GBCI,NYSE
+Acciones,General Dynamics Corp.,GD,NYSE
+Acciones,GoDaddy Inc.,GDDY,NYSE
+Acciones,GE Aerospace,GE,NYSE
+Acciones,Greif Inc.,GEF,NYSE
+Acciones,The GEO Group Inc.,GEO,NYSE
+Acciones,GE Vernova Inc.,GEV,NYSE
+Acciones,Gold Fields Limited,GFI,NYSE
+Acciones,Gerdau SA,GGB,NYSE
+Acciones,Graco Inc.,GGG,NYSE
+Acciones,Graham Holdings Co,GHC,NYSE
+Acciones,CGI Group Inc.,GIB,NYSE
+Acciones,Gildan Activewear Inc.,GIL,NYSE
+Acciones,General Mills Inc.,GIS,NYSE
+Acciones,Globe Life Inc.,GL,NYSE
+Acciones,Globant S.A.,GLOB,NYSE
+Acciones,Corning Inc.,GLW,NYSE
+Acciones,General Motors Co,GM,NYSE
+Acciones,Globus Medical Inc,GMED,NYSE
+Acciones,Generac Holdings Inc.,GNRC,NYSE
+Acciones,Acushnet Holdings Corp.,GOLF,NYSE
+Acciones,Genuine Parts Company,GPC,NYSE
+Acciones,Group 1 Automotive Inc.,GPI,NYSE
+Acciones,Graphic Packaging Holding Company,GPK,NYSE
+Acciones,Global Payments Inc.,GPN,NYSE
+Acciones,Gulfport Energy Corp,GPOR,NYSE
+Acciones,Garmin Ltd.,GRMN,NYSE
+Acciones,Grindr Inc.,GRND,NYSE
+Acciones,Goldman Sachs Group Inc.,GS,NYSE
+Acciones,GSK PLC,GSK,NYSE
+Acciones,Gates Industrial Corp PLC,GTES,NYSE
+Acciones,Chart Industries Inc.,GTLS,NYSE
+Acciones,Guidewire Software Inc,GWRE,NYSE
+Acciones,WW Grainger Inc,GWW,NYSE
+Acciones,GXO Logistics Inc.,GXO,NYSE
+Acciones,Hyatt Hotels Corporation,H,NYSE
+Acciones,Haemonetics Corporation,HAE,NYSE
+Acciones,Halliburton Company,HAL,NYSE
+Acciones,HCA Healthcare Inc.,HCA,NYSE
+Acciones,The Home Depot Inc.,HD,NYSE
+Acciones,HDFC Bank Ltd. ADR,HDB,NYSE
+Acciones,"Hawaiian Electric Industries, Inc.",HE,NYSE
+Acciones,Heico Corp.,HEI,NYSE
+Acciones,Hess Midstream LP,HESM,NYSE
+Acciones,Hilton Grand Vacations Inc.,HGV,NYSE
+Acciones,Howard Hughes Holdings Inc.,HHH,NYSE
+Acciones,Hartford Financial Services Group Inc,HIG,NYSE
+Acciones,Huntington Ingalls Industries Inc.,HII,NYSE
+Acciones,"Hims & Hers Health, Inc.",HIMS,NYSE
+Acciones,AMTD Digital Inc.,HKD,NYSE
+Acciones,Houlihan Lokey Inc,HLI,NYSE
+Acciones,Helios Technologies Inc.,HLIO,NYSE
+Acciones,HALEON PLC,HLN,NYSE
+Acciones,Hilton Worldwide Holdings Inc.,HLT,NYSE
+Acciones,Honda Motor Co Ltd.,HMC,NYSE
+Acciones,Harley-Davidson Inc.,HOG,NYSE
+Acciones,Home Bancshares Inc.,HOMB,NYSE
+Acciones,Helmerich & Payne Inc.,HP,NYSE
+Acciones,Hewlett Packard Enterprise Company,HPE,NYSE
+Acciones,HP Inc.,HPQ,NYSE
+Acciones,H & R Block Inc.,HRB,NYSE
+Acciones,Hormel Foods Corp.,HRL,NYSE
+Acciones,The Hershey Co,HSY,NYSE
+Acciones,Hubbell Incorporated,HUBB,NYSE
+Acciones,HubSpot Inc.,HUBS,NYSE
+Acciones,Humana Inc.,HUM,NYSE
+Acciones,Huntsman Corporation,HUN,NYSE
+Acciones,Howmet Aerospace Inc,HWM,NYSE
+Acciones,Hexcel Corporation,HXL,NYSE
+Acciones,International Business Machines Corp.,IBM,NYSE
+Acciones,ICICI Bank Limited,IBN,NYSE
+Acciones,Intercontinental Exchange Inc,ICE,NYSE
+Acciones,Icl Group Ltd.,ICL,NYSE
+Acciones,IDACORP Inc.,IDA,NYSE
+Acciones,International Flavors & Fragrances Inc,IFF,NYSE
+Acciones,InterContinental Hotels Group PLC,IHG,NYSE
+Acciones,Imax Corp,IMAX,NYSE
+Acciones,Infosys Ltd.,INFY,NYSE
+Acciones,ING Groep NV,ING,NYSE
+Acciones,Ingram Micro Holding Corporation,INGM,NYSE
+Acciones,Ingredion Inc,INGR,NYSE
+Acciones,Inspire Medical Systems Inc,INSP,NYSE
+Acciones,Invitation Homes Inc.,INVH,NYSE
+Acciones,IonQ Inc.,IONQ,NYSE
+Acciones,Samsara Inc.,IOT,NYSE
+Acciones,International Paper Co,IP,NYSE
+Acciones,Iqvia Holdings Inc.,IQV,NYSE
+Acciones,Iron Mountain Inc.,IRM,NYSE
+Acciones,IRSA Inversiones y Representaciones Sociedad Anónima,IRS,NYSE
+Acciones,Gartner Inc,IT,NYSE
+Acciones,ITT Inc,ITT,NYSE
+Acciones,Itau Unibanco Holding SA,ITUB,NYSE
+Acciones,Illinois Tool Works Inc.,ITW,NYSE
+Acciones,Invesco Ltd.,IVZ,NYSE
+Acciones,ORIX Corporation,IX,NYSE
+Acciones,Jacobs Solutions Inc.,J,NYSE
+Acciones,Jabil Inc,JBL,NYSE
+Acciones,JBS N.V.,JBS,NYSE
+Acciones,Johnson Controls International PLC,JCI,NYSE
+Acciones,Jefferies Financial Group Inc.,JEF,NYSE
+Acciones,James Hardie Industries plc.,JHX,NYSE
+Acciones,Jones Lang Lasalle Inc.,JLL,NYSE
+Acciones,Jumia Technologies AG,JMIA,NYSE
+Acciones,Johnson & Johnson,JNJ,NYSE
+Acciones,Joby Aviation Inc,JOBY,NYSE
+Acciones,JPMorgan Chase & Co,JPM,NYSE
+Acciones,Jackson Financial Inc.,JXN,NYSE
+Acciones,KB Home,KBH,NYSE
+Acciones,KBR Inc.,KBR,NYSE
+Acciones,Kyndryl Holdings Inc.,KD,NYSE
+Acciones,Korea Electric Power Corporation,KEP,NYSE
+Acciones,Kirby Corporation,KEX,NYSE
+Acciones,KeyCorp,KEY,NYSE
+Acciones,Keysight Technologies Inc.,KEYS,NYSE
+Acciones,Korn/Ferry International,KFY,NYSE
+Acciones,KKR & Co LP,KKR,NYSE
+Acciones,Klarna Group PLC,KLAR,NYSE
+Acciones,Kinder Morgan Inc.,KMI,NYSE
+Acciones,Kemper Corp.,KMPR,NYSE
+Acciones,Kennametal Inc.,KMT,NYSE
+Acciones,CarMax Inc.,KMX,NYSE
+Acciones,Kinsale Capital Group Inc,KNSL,NYSE
+Acciones,Knight-Swift Transportation Holdings Inc.,KNX,NYSE
+Acciones,Coca-Cola Co,KO,NYSE
+Acciones,Kroger Company,KR,NYSE
+Acciones,Kilroy Realty Corp.,KRC,NYSE
+Acciones,Kohl's Corp.,KSS,NYSE
+Acciones,KT Corp,KT,NYSE
+Acciones,Kenvue Inc,KVUE,NYSE
+Acciones,Klaviyo Inc,KVYO,NYSE
+Acciones,Quaker Chemical Corp.,KWR,NYSE
+Acciones,Loews Corp.,L,NYSE
+Acciones,Lithia Motors Inc,LAD,NYSE
+Acciones,Lazard Ltd.,LAZ,NYSE
+Acciones,LandBridge Company LLC,LB,NYSE
+Acciones,Liberty Energy Inc,LBRT,NYSE
+Acciones,Leidos Holdings Inc.,LDOS,NYSE
+Acciones,Lear Corp,LEA,NYSE
+Acciones,Leggett & Platt Inc,LEG,NYSE
+Acciones,Lennar Corporation,LEN,NYSE
+Acciones,Centrus Energy Corp.,LEU,NYSE
+Acciones,Levi Strauss & Co,LEVI,NYSE
+Acciones,Laboratory Corp. of America Holdings,LH,NYSE
+Acciones,L3Harris Technologies Inc,LHX,NYSE
+Acciones,Lennox International Inc,LII,NYSE
+Acciones,Eli Lilly & Co,LLY,NYSE
+Acciones,Lemonade Inc.,LMND,NYSE
+Acciones,Lockheed Martin Corp.,LMT,NYSE
+Acciones,Lincoln National Corp.,LNC,NYSE
+Acciones,Cheniere Energy Inc.,LNG,NYSE
+Acciones,Lindsay Corp.,LNN,NYSE
+Acciones,Loar Holdings Inc,LOAR,NYSE
+Acciones,Loma Negra Compañía Industrial Argentina Sociedad Anónima,LOMA,NYSE
+Acciones,Lowe's Companies Inc.,LOW,NYSE
+Acciones,Dorian LPG Ltd.,LPG,NYSE
+Acciones,Louisiana-Pacific Corp,LPX,NYSE
+Acciones,Stride Inc.,LRN,NYSE
+Acciones,Life Time Group Holdings Inc.,LTH,NYSE
+Acciones,LATAM Airlines Group S.A.,LTM,NYSE
+Acciones,Lumen Technologies Inc.,LUMN,NYSE
+Acciones,Southwest Airlines Co,LUV,NYSE
+Acciones,Las Vegas Sands Corp.,LVS,NYSE
+Acciones,Lamb Weston Holdings Inc,LW,NYSE
+Acciones,Lyondellbasell Industries N.V.,LYB,NYSE
+Acciones,Lloyds Banking Group PLC,LYG,NYSE
+Acciones,Live Nation Entertainment Inc.,LYV,NYSE
+Acciones,La-Z-Boy Inc.,LZB,NYSE
+Acciones,Macy's Inc,M,NYSE
+Acciones,MasterCard Inc.,MA,NYSE
+Acciones,Mid-America Apartment Communities Inc.,MAA,NYSE
+Acciones,Macerich Co.,MAC,NYSE
+Acciones,Main Street Capital Corp,MAIN,NYSE
+Acciones,ManpowerGroup Inc.,MAN,NYSE
+Acciones,Manchester United PLC,MANU,NYSE
+Acciones,Masco Corp.,MAS,NYSE
+Acciones,Moelis & Co,MC,NYSE
+Acciones,McDonald's Corp.,MCD,NYSE
+Acciones,McKesson Corp.,MCK,NYSE
+Acciones,Moody's Corp.,MCO,NYSE
+Acciones,Medtronic PLC,MDT,NYSE
+Acciones,Metlife Inc.,MET,NYSE
+Acciones,Magna International Inc.,MGA,NYSE
+Acciones,MGM Resorts International,MGM,NYSE
+Acciones,Magnolia Oil & Gas Corp,MGY,NYSE
+Acciones,Mohawk Industries Inc.,MHK,NYSE
+Acciones,McCormick & Co Inc.,MKC,NYSE
+Acciones,Markel Corp.,MKL,NYSE
+Acciones,"Mueller Industries, Inc.",MLI,NYSE
+Acciones,3M Co,MMM,NYSE
+Acciones,Maximus Inc,MMS,NYSE
+Acciones,MINISO Group Holding Limited,MNSO,NYSE
+Acciones,Altria Group Inc.,MO,NYSE
+Acciones,Molina Healthcare Inc.,MOH,NYSE
+Acciones,The Mosaic Co.,MOS,NYSE
+Acciones,MP Materials Corp.,MP,NYSE
+Acciones,Marathon Petroleum Corp.,MPC,NYSE
+Acciones,MPLX LP,MPLX,NYSE
+Acciones,Medical Properties Trust Inc,MPT,NYSE
+Acciones,Merck & Co Inc.,MRK,NYSE
+Acciones,Millrose Properties Inc,MRP,NYSE
+Acciones,Marsh & McLennan Companies Inc.,MRSH,NYSE
+Acciones,Morgan Stanley,MS,NYSE
+Acciones,MSA Safety Inc.,MSA,NYSE
+Acciones,Msci Inc.,MSCI,NYSE
+Acciones,Madison Square Garden Sports Corp.,MSGS,NYSE
+Acciones,Motorola Solutions Inc.,MSI,NYSE
+Acciones,MSC Industrial Direct Co Inc.,MSM,NYSE
+Acciones,M&t Bank Corp,MTB,NYSE
+Acciones,Mettler-Toledo International Inc.,MTD,NYSE
+Acciones,Matador Resources Co,MTDR,NYSE
+Acciones,Meritage Homes Corp.,MTH,NYSE
+Acciones,Vail Resorts Inc.,MTN,NYSE
+Acciones,MasTec Inc,MTZ,NYSE
+Acciones,Mitsubishi UFJ Financial Group Inc,MUFG,NYSE
+Acciones,Murphy Oil Corp,MUR,NYSE
+Acciones,Murphy USA Inc,MUSA,NYSE
+Acciones,N-Able Inc.,NABL,NYSE
+Acciones,Norwegian Cruise Line Holdings Ltd,NCLH,NYSE
+Acciones,Noble Corporation PLC,NE,NYSE
+Acciones,NextEra Energy Inc.,NEE,NYSE
+Acciones,Newmont Corporation,NEM,NYSE
+Acciones,Cloudflare Inc.,NET,NYSE
+Acciones,NewMarket Corporation,NEU,NYSE
+Acciones,National Fuel Gas Co.,NFG,NYSE
+Acciones,National Grid PLC,NGG,NYSE
+Acciones,Ingevity Corp.,NGVT,NYSE
+Acciones,NiSource Inc.,NI,NYSE
+Acciones,Nio Inc.,NIO,NYSE
+Acciones,Nike Inc.,NKE,NYSE
+Acciones,"Annaly Capital Management, Inc.",NLY,NYSE
+Acciones,Nelnet Inc.,NNI,NYSE
+Acciones,National Retail Properties Inc.,NNN,NYSE
+Acciones,Northrop Grumman Corp.,NOC,NYSE
+Acciones,Nokia Oyj,NOK,NYSE
+Acciones,Nomad Foods Ltd,NOMD,NYSE
+Acciones,Nov Inc.,NOV,NYSE
+Acciones,ServiceNow Inc.,NOW,NYSE
+Acciones,NRG Energy Inc.,NRG,NYSE
+Acciones,Norfolk Southern Corp.,NSC,NYSE
+Acciones,Insperity Inc.,NSP,NYSE
+Acciones,Nutrien Ltd,NTR,NYSE
+Acciones,Nu Holdings Ltd.,NU,NYSE
+Acciones,Nucor Corporation,NUE,NYSE
+Acciones,Novo Nordisk A/S,NVO,NYSE
+Acciones,Novartis AG,NVS,NYSE
+Acciones,nVent Electric PLC,NVT,NYSE
+Acciones,NatWest Group plc,NWG,NYSE
+Acciones,NexGen Energy Ltd,NXE,NYSE
+Acciones,The New York Times Company,NYT,NYSE
+Acciones,Realty Income Corp.,O,NYSE
+Acciones,Owens Corning,OC,NYSE
+Acciones,OGE Energy Corp.,OGE,NYSE
+Acciones,Organon & Co,OGN,NYSE
+Acciones,ONE Gas Inc,OGS,NYSE
+Acciones,Omega Healthcare Investors Inc.,OHI,NYSE
+Acciones,O-I Glass Inc,OI,NYSE
+Acciones,"ONEOK, Inc.",OKE,NYSE
+Acciones,Oklo Inc.,OKLO,NYSE
+Acciones,Olin Corporation,OLN,NYSE
+Acciones,Omnicom Group Inc.,OMC,NYSE
+Acciones,On Holding AG,ONON,NYSE
+Acciones,Onto Innovation Inc,ONTO,NYSE
+Acciones,Openlane Inc.,OPLN,NYSE
+Acciones,Ormat Technologies Inc.,ORA,NYSE
+Acciones,Oracle Corp.,ORCL,NYSE
+Acciones,Old Republic International Corporation,ORI,NYSE
+Acciones,Oscar Health Inc,OSCR,NYSE
+Acciones,Oshkosh Corp,OSK,NYSE
+Acciones,Otis Worldwide Corp.,OTIS,NYSE
+Acciones,Outfront Media Inc.,OUT,NYSE
+Acciones,Ovintiv Inc.,OVV,NYSE
+Acciones,Blue Owl Capital Inc.,OWL,NYSE
+Acciones,Oxford Industries Inc.,OXM,NYSE
+Acciones,Occidental Petroleum Corp,OXY,NYSE
+Acciones,Everpure Inc.,P,NYSE
+Acciones,Pan American Silver Corp.,PAAS,NYSE
+Acciones,"Grupo Aeroportuario del Pacífico, S.A.B. de C.V.",PAC,NYSE
+Acciones,"Penske Automotive Group, Inc.",PAG,NYSE
+Acciones,PagSeguro Digital Ltd.,PAGS,NYSE
+Acciones,Pampa Energia SA,PAM,NYSE
+Acciones,UiPath Inc,PATH,NYSE
+Acciones,Paymentus Holdings Inc,PAY,NYSE
+Acciones,Paycom Software Inc.,PAYC,NYSE
+Acciones,Prosperity Bancshares Inc.,PB,NYSE
+Acciones,PBF Energy Inc,PBF,NYSE
+Acciones,Prestige Consumer Healthcare Inc.,PBH,NYSE
+Acciones,Petróleo Brasileiro S.A.,PBR,NYSE
+Acciones,PG&E Corporation,PCG,NYSE
+Acciones,Procore Technologies Inc.,PCOR,NYSE
+Acciones,Pagerduty Inc.,PD,NYSE
+Acciones,Public Service Enterprise Group Inc.,PEG,NYSE
+Acciones,Penumbra Inc,PEN,NYSE
+Acciones,Pfizer Inc.,PFE,NYSE
+Acciones,Performance Food Group Company,PFGC,NYSE
+Acciones,Procter & Gamble Co,PG,NYSE
+Acciones,Progressive Corp.,PGR,NYSE
+Acciones,Parker-Hannifin Corp.,PH,NYSE
+Acciones,Koninklijke Philips N.V.,PHG,NYSE
+Acciones,PLDT Inc,PHI,NYSE
+Acciones,PulteGroup Inc.,PHM,NYSE
+Acciones,Phreesia Inc.,PHR,NYSE
+Acciones,Polaris Inc,PII,NYSE
+Acciones,Pinterest Inc.,PINS,NYSE
+Acciones,Piper Sandler Companies,PIPR,NYSE
+Acciones,Park Hotels & Resorts Inc.,PK,NYSE
+Acciones,Packaging Corp Of America,PKG,NYSE
+Acciones,Posco Holdings Inc.,PKX,NYSE
+Acciones,Planet Labs PBC,PL,NYSE
+Acciones,Prologis Inc.,PLD,NYSE
+Acciones,Planet Fitness Inc.,PLNT,NYSE
+Acciones,Philip Morris International Inc.,PM,NYSE
+Acciones,PNC Financial Services Group Inc.,PNC,NYSE
+Acciones,Pinnacle Financial Partners Inc,PNFP,NYSE
+Acciones,Pentair PLC,PNR,NYSE
+Acciones,Portland General Electric Company,POR,NYSE
+Acciones,Post Holdings Inc.,POST,NYSE
+Acciones,PPG Industries Inc.,PPG,NYSE
+Acciones,PPL Corp.,PPL,NYSE
+Acciones,Permian Resources Corp.,PR,NYSE
+Acciones,Perrigo Company PLC,PRGO,NYSE
+Acciones,"Primerica, Inc.",PRI,NYSE
+Acciones,United Parks & Resorts Inc.,PRKS,NYSE
+Acciones,Primo Brands Corporation,PRMB,NYSE
+Acciones,Prudential Financial Inc.,PRU,NYSE
+Acciones,Public Storage,PSA,NYSE
+Acciones,Pearson PLC,PSO,NYSE
+Acciones,Phillips 66,PSX,NYSE
+Acciones,Prudential PLC,PUK,NYSE
+Acciones,PVH Corp.,PVH,NYSE
+Acciones,Quanta Services Inc.,PWR,NYSE
+Acciones,D-Wave Quantum Inc,QBTS,NYSE
+Acciones,Qiagen NV,QGEN,NYSE
+Acciones,Restaurant Brands International Inc.,QSR,NYSE
+Acciones,"QXO, Inc.",QXO,NYSE
+Acciones,"Ryder System, Inc.",R,NYSE
+Acciones,Ralliant Corporation,RAL,NYSE
+Acciones,RB Global Inc,RBA,NYSE
+Acciones,RBC Bearings Inc,RBC,NYSE
+Acciones,Roblox Corp.,RBLX,NYSE
+Acciones,Rubrik Inc,RBRK,NYSE
+Acciones,Royal Caribbean Cruises Ltd.,RCL,NYSE
+Acciones,Reddit Inc,RDDT,NYSE
+Acciones,Radian Group Inc,RDN,NYSE
+Acciones,Redwire Corporation,RDW,NYSE
+Acciones,Dr Reddy's Laboratories Ltd,RDY,NYSE
+Acciones,Relx PLC,RELX,NYSE
+Acciones,RPC Inc.,RES,NYSE
+Acciones,Regions Financial Corp,RF,NYSE
+Acciones,Reinsurance Group of America Inc,RGA,NYSE
+Acciones,Sturm Ruger & Company Inc.,RGR,NYSE
+Acciones,RH,RH,NYSE
+Acciones,Robert Half International Inc.,RHI,NYSE
+Acciones,Ryman Hospitality Properties Inc.,RHP,NYSE
+Acciones,Transocean Ltd.,RIG,NYSE
+Acciones,Rio Tinto PLC,RIO,NYSE
+Acciones,Raymond James Financial Inc,RJF,NYSE
+Acciones,Rocket Companies Inc.,RKT,NYSE
+Acciones,Ralph Lauren Corp.,RL,NYSE
+Acciones,RLI Corp,RLI,NYSE
+Acciones,Resmed Inc.,RMD,NYSE
+Acciones,RingCentral Inc.,RNG,NYSE
+Acciones,RenaissanceRe Holdings Ltd.,RNR,NYSE
+Acciones,Rockwell Automation Inc,ROK,NYSE
+Acciones,"Rollins, Inc.",ROL,NYSE
+Acciones,RPM International Inc.,RPM,NYSE
+Acciones,Range Resources Corp.,RRC,NYSE
+Acciones,Regal Rexnord Corp.,RRX,NYSE
+Acciones,"Republic Services, Inc.",RSG,NYSE
+Acciones,Rentokil Initial PLC,RTO,NYSE
+Acciones,RTX Corporation,RTX,NYSE
+Acciones,"Revvity, Inc.",RVTY,NYSE
+Acciones,Rayonier Inc.,RYN,NYSE
+Acciones,SentinelOne Inc.,S,NYSE
+Acciones,Sonic Automotive Inc.,SAH,NYSE
+Acciones,Boston Beer Company Inc.,SAM,NYSE
+Acciones,"StandardAero, Inc.",SARO,NYSE
+Acciones,Companhia de Saneamento Básico do Estado de São Paulo - SABESP,SBS,NYSE
+Acciones,Sibanye Stillwater Ltd,SBSW,NYSE
+Acciones,Southern Copper Corp.,SCCO,NYSE
+Acciones,Charles Schwab Corp.,SCHW,NYSE
+Acciones,Service Corporation International,SCI,NYSE
+Acciones,Sea Ltd.,SE,NYSE
+Acciones,Stifel Financial Corp,SF,NYSE
+Acciones,Somnigroup International Inc.,SGI,NYSE
+Acciones,Shake Shack Inc.,SHAK,NYSE
+Acciones,Sunstone Hotel Investors Inc.,SHO,NYSE
+Acciones,Sherwin-Williams Co,SHW,NYSE
+Acciones,Companhia Siderurgica Nacional SA,SID,NYSE
+Acciones,Site Centers Corp.,SITC,NYSE
+Acciones,SiteOne Landscape Supply Inc,SITE,NYSE
+Acciones,J M Smucker Co.,SJM,NYSE
+Acciones,SK Telecom Co Ltd,SKM,NYSE
+Acciones,Skyline Champion Corp.,SKY,NYSE
+Acciones,Schlumberger N.V.,SLB,NYSE
+Acciones,Silgan Holdings Inc.,SLGN,NYSE
+Acciones,Sylvamo Corp.,SLVM,NYSE
+Acciones,SM Energy Co.,SM,NYSE
+Acciones,Sumitomo Mitsui Financial Group Inc.,SMFG,NYSE
+Acciones,Scotts Miracle-Gro Co,SMG,NYSE
+Acciones,NuScale Power Corporation,SMR,NYSE
+Acciones,Sharkninja Inc,SN,NYSE
+Acciones,Snap-on Incorporated,SNA,NYSE
+Acciones,Snap Inc.,SNAP,NYSE
+Acciones,Schneider National Inc.,SNDR,NYSE
+Acciones,Smith & Nephew PLC,SNN,NYSE
+Acciones,Snowflake Inc.,SNOW,NYSE
+Acciones,TD Synnex Corp,SNX,NYSE
+Acciones,Southern Co,SO,NYSE
+Acciones,Sonoco Products Co,SON,NYSE
+Acciones,Sony Corp.,SONY,NYSE
+Acciones,Simon Property Group Inc,SPG,NYSE
+Acciones,S&P Global Inc,SPGI,NYSE
+Acciones,Sphere Entertainment Co,SPHR,NYSE
+Acciones,Spotify,SPOT,NYSE
+Acciones,SPX Technologies Inc.,SPXC,NYSE
+Acciones,Sociedad Quimica y Minera de Chile,SQM,NYSE
+Acciones,Spire Inc.,SR,NYSE
+Acciones,Sempra Energy,SRE,NYSE
+Acciones,SouthState Corp.,SSB,NYSE
+Acciones,"Simpson Manufacturing Co, Inc.",SSD,NYSE
+Acciones,Shutterstock Inc,SSTK,NYSE
+Acciones,Sensata Technologies Holding PLC,ST,NYSE
+Acciones,Stag Industrial Inc,STAG,NYSE
+Acciones,Steris PLC.,STE,NYSE
+Acciones,Stellantis N.V.,STLA,NYSE
+Acciones,Stantec Inc.,STN,NYSE
+Acciones,State Street Corp.,STT,NYSE
+Acciones,Stevanato Group SpA,STVN,NYSE
+Acciones,"Starwood Property Trust, Inc.",STWD,NYSE
+Acciones,Constellation Brands Inc.,STZ,NYSE
+Acciones,Grupo Supervielle SA,SUPV,NYSE
+Acciones,Suzano SA,SUZ,NYSE
+Acciones,Smurfit WestRock PLC,SW,NYSE
+Acciones,Stanley Black & Decker Inc.,SWK,NYSE
+Acciones,Southwest Gas Holdings Inc.,SWX,NYSE
+Acciones,Sensient Technologies Corporation,SXT,NYSE
+Acciones,Synchrony Financial,SYF,NYSE
+Acciones,Stryker Corp.,SYK,NYSE
+Acciones,Sysco Corporation,SYY,NYSE
+Acciones,AT&T Inc.,T,NYSE
+Acciones,Takeda Pharmaceutical Co. Ltd.,TAK,NYSE
+Acciones,TAL Education Group,TAL,NYSE
+Acciones,Molson Coors Brewing Co,TAP,NYSE
+Acciones,Teradata Corporation,TDC,NYSE
+Acciones,TransDigm Group Incorporated,TDG,NYSE
+Acciones,Teladoc Health Inc,TDOC,NYSE
+Acciones,Teledyne Technologies Incorporated,TDY,NYSE
+Acciones,TE Connectivity Ltd.,TEL,NYSE
+Acciones,Telecom Argentina SA,TEO,NYSE
+Acciones,Teva Pharmaceutical Industries Ltd.,TEVA,NYSE
+Acciones,Terex Corporation,TEX,NYSE
+Acciones,Truist Financial Corp,TFC,NYSE
+Acciones,TFI International Inc.,TFII,NYSE
+Acciones,Triumph Financial Inc,TFIN,NYSE
+Acciones,Teleflex Incorporated,TFX,NYSE
+Acciones,Transportadora de Gas del Sur SA,TGS,NYSE
+Acciones,Target Corp.,TGT,NYSE
+Acciones,Tenet Healthcare Corp.,THC,NYSE
+Acciones,Hanover Insurance Group Inc.,THG,NYSE
+Acciones,"THOR Industries, Inc.",THO,NYSE
+Acciones,Tim SA,TIMB,NYSE
+Acciones,TJX Companies Inc.,TJX,NYSE
+Acciones,TKO Group Holdings Inc.,TKO,NYSE
+Acciones,Timken Co.,TKR,NYSE
+Acciones,Telkom Indonesia,TLK,NYSE
+Acciones,Toyota Motor Corporation,TM,NYSE
+Acciones,Tencent Music Entertainment Group,TME,NYSE
+Acciones,Thermo Fisher Scientific Inc.,TMO,NYSE
+Acciones,TriNet Group Inc.,TNET,NYSE
+Acciones,Travel + Leisure Co.,TNL,NYSE
+Acciones,Toll Brothers Inc.,TOL,NYSE
+Acciones,Toast Inc,TOST,NYSE
+Acciones,Texas Pacific Land Corporation,TPL,NYSE
+Acciones,Tapestry Inc.,TPR,NYSE
+Acciones,Tootsie Roll Industries Inc.,TR,NYSE
+Acciones,Trex Company Inc.,TREX,NYSE
+Acciones,Targa Resources Corp.,TRGP,NYSE
+Acciones,TransUnion,TRU,NYSE
+Acciones,Travelers Companies Inc.,TRV,NYSE
+Acciones,Tenaris SA,TS,NYSE
+Acciones,Taiwan Semiconductor Manufacturing,TSM,NYSE
+Acciones,Tyson Foods Inc.,TSN,NYSE
+Acciones,Trane Technologies PLC,TT,NYSE
+Acciones,Toro Co.,TTC,NYSE
+Acciones,Twilio Inc.,TWLO,NYSE
+Acciones,Ternium SA,TX,NYSE
+Acciones,TXNM Energy Inc,TXNM,NYSE
+Acciones,Textron Inc.,TXT,NYSE
+Acciones,Tyler Technologies Inc.,TYL,NYSE
+Acciones,Unity Software Inc.,U,NYSE
+Acciones,Under Armour Inc.,UAA,NYSE
+Acciones,Uber Technologies Inc.,UBER,NYSE
+Acciones,UBS Group AG,UBS,NYSE
+Acciones,Uranium Energy Corp.,UEC,NYSE
+Acciones,UGI Corp.,UGI,NYSE
+Acciones,Ultrapar Participacoes SA,UGP,NYSE
+Acciones,U-Haul Holding Company,UHAL,NYSE
+Acciones,Universal Health Services Inc.,UHS,NYSE
+Acciones,Ubiquiti Inc.,UI,NYSE
+Acciones,Unilever PLC,UL,NYSE
+Acciones,UL Solutions Inc.,ULS,NYSE
+Acciones,United Microelectronics Corp.,UMC,NYSE
+Acciones,UniFirst Corp.,UNF,NYSE
+Acciones,United Natural Foods Inc.,UNFI,NYSE
+Acciones,UnitedHealth Group Inc.,UNH,NYSE
+Acciones,Unum Group,UNM,NYSE
+Acciones,Union Pacific Corp.,UNP,NYSE
+Acciones,United Parcel Service Inc.,UPS,NYSE
+Acciones,United Rentals Inc.,URI,NYSE
+Acciones,US Bancorp,USB,NYSE
+Acciones,US Foods Holding Corp,USFD,NYSE
+Acciones,Universal Corp.,UVV,NYSE
+Acciones,Visa Inc.,V,NYSE
+Acciones,Marriott Vacations Worldwide Corp,VAC,NYSE
+Acciones,Valaris Ltd.,VAL,NYSE
+Acciones,Vale SA,VALE,NYSE
+Acciones,Veeva Systems Inc,VEEV,NYSE
+Acciones,VF Corp,VFC,NYSE
+Acciones,Venture Global Inc,VG,NYSE
+Acciones,VICI Properties Inc,VICI,NYSE
+Acciones,Viking Holdings Ltd,VIK,NYSE
+Acciones,Vipshop Holdings Limited,VIPS,NYSE
+Acciones,Virtu Financial Inc.,VIRT,NYSE
+Acciones,"Vista Energy, S.A.B. de C.V.",VIST,NYSE
+Acciones,Telefonica Brasil SA,VIV,NYSE
+Acciones,Valero Energy Corporation,VLO,NYSE
+Acciones,Vulcan Materials Company,VMC,NYSE
+Acciones,Valmont Industries Inc.,VMI,NYSE
+Acciones,Vontier Corp,VNT,NYSE
+Acciones,Voya Financial Inc.,VOYA,NYSE
+Acciones,Vertiv Holdings Co,VRT,NYSE
+Acciones,Virtus Investment Partners Inc.,VRTS,NYSE
+Acciones,Vishay Intertechnology Inc.,VSH,NYSE
+Acciones,Vistra Corp.,VST,NYSE
+Acciones,Victoria's Secret & Co.,VSXY,NYSE
+Acciones,Ventas Inc.,VTR,NYSE
+Acciones,Verizon Communications Inc.,VZ,NYSE
+Acciones,Wayfair Inc.,W,NYSE
+Acciones,Westinghouse Air Brake Technologies Corp.,WAB,NYSE
+Acciones,Waters Corporation,WAT,NYSE
+Acciones,Webster Financial Corporation,WBS,NYSE
+Acciones,WESCO International Inc.,WCC,NYSE
+Acciones,Waste Connections Inc.,WCN,NYSE
+Acciones,"Walker & Dunlop, Inc.",WD,NYSE
+Acciones,Woodside Energy Group Ltd.,WDS,NYSE
+Acciones,WEC Energy Group Inc.,WEC,NYSE
+Acciones,Welltower Inc.,WELL,NYSE
+Acciones,WEX Inc,WEX,NYSE
+Acciones,Woori Financial Group Inc,WF,NYSE
+Acciones,Wells Fargo & Co,WFC,NYSE
+Acciones,Wyndham Hotels & Resorts Inc.,WH,NYSE
+Acciones,Cactus Inc.,WHD,NYSE
+Acciones,Whirlpool Corp.,WHR,NYSE
+Acciones,Wipro Limited,WIT,NYSE
+Acciones,Workiva Inc.,WK,NYSE
+Acciones,Westlake Corp.,WLK,NYSE
+Acciones,Waste Management Inc.,WM,NYSE
+Acciones,Williams Companies Inc,WMB,NYSE
+Acciones,Advanced Drainage Systems Inc,WMS,NYSE
+Acciones,WP Carey Inc.,WPC,NYSE
+Acciones,Wheaton Precious Metals Corp.,WPM,NYSE
+Acciones,WPP PLC,WPP,NYSE
+Acciones,W R Berkley Corp.,WRB,NYSE
+Acciones,Warby Parker Inc.,WRBY,NYSE
+Acciones,"Williams-Sonoma, Inc.",WSM,NYSE
+Acciones,Watsco Inc.,WSO,NYSE
+Acciones,West Pharmaceutical Services Inc.,WST,NYSE
+Acciones,Essential Utilities Inc.,WTRG,NYSE
+Acciones,The Western Union Company,WU,NYSE
+Acciones,Weyerhaeuser Co,WY,NYSE
+Acciones,XPLR Infrastructure LP,XIFR,NYSE
+Acciones,Exxon Mobil Corp.,XOM,NYSE
+Acciones,Xpeng Inc.,XPEV,NYSE
+Acciones,Xylem Inc,XYL,NYSE
+Acciones,Block Inc.,XYZ,NYSE
+Acciones,Yelp Inc.,YELP,NYSE
+Acciones,Yeti Holdings Inc,YETI,NYSE
+Acciones,Full Truck Alliance Co Ltd,YMM,NYSE
+Acciones,Clear Secure Inc.,YOU,NYSE
+Acciones,YPF SA,YPF,NYSE
+Acciones,Yum Brands Inc.,YUM,NYSE
+Acciones,Yum China Holdings Inc.,YUMC,NYSE
+Acciones,Zimmer Biomet Holdings Inc,ZBH,NYSE
+Acciones,Ermenegildo Zegna N.V.,ZGN,NYSE
+Acciones,ZIM Integrated Shipping Services Ltd.,ZIM,NYSE
+Acciones,ZTO Express Cayman Inc.,ZTO,NYSE
+Acciones,Zoetis Inc,ZTS,NYSE
+Acciones,Zurn Elkay Water Solutions Corp.,ZWS,NYSE
+Criptomonedas,AAVE/USDT,AAVE/USDT,Binance
+Criptomonedas,ADA/USDT,ADA/USDT,Binance
+Criptomonedas,APT/USDT,APT/USDT,Binance
+Criptomonedas,ARB/USDT,ARB/USDT,Binance
+Criptomonedas,ATOM/USDT,ATOM/USDT,Binance
+Criptomonedas,AVAX/USDT,AVAX/USDT,Binance
+Criptomonedas,BCH/USDT,BCH/USDT,Binance
+Criptomonedas,BTC/USDT,BTC/USDT,Binance
+Criptomonedas,DOGE/USDT,DOGE/USDT,Binance
+Criptomonedas,DOT/USDT,DOT/USDT,Binance
+Criptomonedas,ETC/USDT,ETC/USDT,Binance
+Criptomonedas,ETH/USDT,ETH/USDT,Binance
+Criptomonedas,FIL/USDT,FIL/USDT,Binance
+Criptomonedas,FTM/USDT,FTM/USDT,Binance
+Criptomonedas,HBAR/USDT,HBAR/USDT,Binance
+Criptomonedas,HYPE/USDT,HYPE/USDT,Binance
+Criptomonedas,INJ/USDT,INJ/USDT,Binance
+Criptomonedas,LINK/USDT,LINK/USDT,Binance
+Criptomonedas,LTC/USDT,LTC/USDT,Binance
+Criptomonedas,MANA/USDT,MANA/USDT,Binance
+Criptomonedas,POL/USDT,POL/USDT,Binance
+Criptomonedas,NEAR/USDT,NEAR/USDT,Binance
+Criptomonedas,NEO/USDT,NEO/USDT,Binance
+Criptomonedas,ONDO/USDT,ONDO/USDT,Binance
+Criptomonedas,OP/USDT,OP/USDT,Binance
+Criptomonedas,RUNE/USDT,RUNE/USDT,Binance
+Criptomonedas,SAND/USDT,SAND/USDT,Binance
+Criptomonedas,SUI/USDT,SUI/USDT,Binance
+Criptomonedas,SOL/USDT,SOL/USDT,Binance
+Criptomonedas,TAO/USDT,TAO/USDT,Binance
+Criptomonedas,GRAM/USDT,GRAM/USDT,Binance
+Criptomonedas,THETA/USDT,THETA/USDT,Binance
+Criptomonedas,UNI/USDT,UNI/USDT,Binance
+Criptomonedas,VIRTUAL/USDT,VIRTUAL/USDT,Binance
+Criptomonedas,XLM/USDT,XLM/USDT,Binance
+Criptomonedas,XRP/USDT,XRP/USDT,Binance
+Criptomonedas,ZEC/USDT,ZEC/USDT,Binance
+Criptomonedas,BTC/BRL,BTC/BRL,Binance
+Criptomonedas,AAVE/USD,AAVE/USD,Coinbase
+Criptomonedas,ADA/USD,ADA/USD,Coinbase
+Criptomonedas,ATOM/USD,ATOM/USD,Coinbase
+Criptomonedas,AVAX/USD,AVAX/USD,Coinbase
+Criptomonedas,BCH/USD,BCH/USD,Coinbase
+Criptomonedas,BTC/USD,BTC/USD,Coinbase
+Criptomonedas,DOT/USD,DOT/USD,Coinbase
+Criptomonedas,DOGE/USD,DOGE/USD,Coinbase
+Criptomonedas,ETC/USD,ETC/USD,Coinbase
+Criptomonedas,ETH/USD,ETH/USD,Coinbase
+Criptomonedas,FIL/USD,FIL/USD,Coinbase
+Criptomonedas,HBAR/USD,HBAR/USD,Coinbase
+Criptomonedas,HYPE/USD,HYPE/USD,Coinbase
+Criptomonedas,LINK/USD,LINK/USD,Coinbase
+Criptomonedas,LTC/USD,LTC/USD,Coinbase
+Criptomonedas,SOL/USD,SOL/USD,Coinbase
+Criptomonedas,UNI/USD,UNI/USD,Coinbase
+Criptomonedas,XRP/USD,XRP/USD,Coinbase
+Criptomonedas,ZEC/USD,ZEC/USD,Coinbase
+Futuros,Silver,,COMEX
+Futuros,Copper,,COMEX
+Futuros,Gold,,COMEX
+Futuros,Platinum,,NYMEX
+Futuros,Palladium,,NYMEX
+Futuros,WTI Crude Oil,,NYMEX
+Futuros,Natural Gas,,NYMEX
+Futuros,RBOB Gasoline,,NYMEX
+Futuros,Heating Oil,,NYMEX
+Futuros,CBOE Volatility Index (VIX),,CBOE
+Futuros,Corn,,CBOT
+Futuros,Chicago SRW Wheat,,CBOT
+Futuros,Soybeans,,CBOT
+Futuros,S&P 500 E-mini,,CME
+Futuros,NASDAQ 100 E-mini,,CME
+Futuros,Nikkei/Yen,,CME
+Futuros,Dow E-mini,,CME
+Futuros,Russell 2000 E-mini,,CME
+Futuros,Bitcoin,,CME
+Futuros,10-yr T-Note,,CME
+Futuros,Dax Futures,,EUREX
+Futuros,CAC 40 Futures,,EURONEXT
+Futuros,Bovespa Futures,,B3
+Futuros,Brent Crude,,ICE
+Futuros,US Dollar Index,,ICE
+Futuros,Coffee C,,ICE
+Futuros,Sugar No. 11,,ICE
