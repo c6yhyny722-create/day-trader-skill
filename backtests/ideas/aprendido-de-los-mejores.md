@@ -13,8 +13,8 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
 ## Lo que funciona o promete
 - ⭐ Filtro de calma (volatilidad de cada moneda): candidata principal (cola 02/12).
 - ⭐ Entrada en el retesteo del nivel roto, 6-12 velas (algoritmos-pro-2026-12-25).
-- 👀 Ruptura tras un retroceso corto (la moneda más débil de los últimos 3 días): hipótesis nueva
-  (mejores-traders-2026-12-26).
+- 👀 Ruptura tras un retroceso corto (moneda débil de su grupo): no pasó la apuesta del 26/12; la
+  versión de 5 días sí cumple todo y queda en observación (retroceso-2026-12-26).
 - 👀 Cierre fuerte de la vela de ruptura y Chaikin Money Flow a favor: mejoran las 5 monedas, no las
   nuevas (patrón repetido: probablemente ajuste a esas 5).
 - 🟡 No entrar con el impulso corto en contra (Squeeze Momentum o pendiente de la Hull 55): mejora
