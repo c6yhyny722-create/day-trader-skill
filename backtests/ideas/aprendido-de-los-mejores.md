@@ -13,13 +13,14 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
   (37 % al doble de costes). Lección: desconfiar de lo que solo gana en las 5 monedas.
 
 ## Lo que funciona o promete
-- ⭐ Filtro de calma (volatilidad de cada moneda): candidata principal (cola 02/12).
+- ⭐ Filtro de calma (volatilidad de cada moneda): candidata principal (cola 02/12). Única que aguanta
+  en 2020-2023, años nunca usados (candidatas-2020-2023-2026-12-26).
 - 👀 Ruptura tras un retroceso corto (moneda débil de su grupo): no pasó la apuesta del 26/12; la
   versión de 5 días sí cumple todo y queda en observación (retroceso-2026-12-26).
 - 👀 Cierre fuerte de la vela de ruptura y Chaikin Money Flow a favor: mejoran las 5 monedas, no las
   nuevas (patrón repetido: probablemente ajuste a esas 5).
-- 🟡 No entrar con el impulso corto en contra (Squeeze Momentum o pendiente de la Hull 55): mejora
-  poco pero en los 3 grupos (indicadores-tv-2-2026-12-26).
+- 👀 Hull 55 con pendiente a favor: mejora muy poco, también en 2020-2023. El Squeeze falla en
+  2020-2023 ❌ (candidatas-2020-2023-2026-12-26).
 - El objetivo fijo 2R gana a los trailing, al Gann, al chandelier y a las salidas parciales.
 
 ## Lo que NO funciona en nuestra cripto (no volver a probar sin una razón nueva)
