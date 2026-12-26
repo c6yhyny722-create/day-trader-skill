@@ -60,7 +60,8 @@ def simular(v1, s, at, modo, coste, p=None):
             b = v1[k]
             if (b["l"] <= stop) if largo else (b["h"] >= stop):
                 return None
-            if (b["l"] <= nivel) if largo else (b["h"] >= nivel):
+            mg = p.get("margen", 0.0)   # el precio debe pasar el nivel este tanto por uno para llenar
+            if (b["l"] <= nivel * (1 - mg)) if largo else (b["h"] >= nivel * (1 + mg)):
                 e0, desde = (min(b["o"], nivel) if largo else max(b["o"], nivel)), k
                 break
         if e0 is None:
