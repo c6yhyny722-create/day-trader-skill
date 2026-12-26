@@ -15,6 +15,7 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
 ## Lo que funciona o promete
 - ⭐ Filtro de calma (volatilidad de cada moneda): candidata principal (cola 02/12). Única que aguanta
   en 2020-2023, años nunca usados (candidatas-2020-2023-2026-12-26).
+  Robusta a sus ajustes: la actual y sus vecinas mejoran en todo (calma-variantes-2026-12-26).
 - 👀 Ruptura tras un retroceso corto (moneda débil de su grupo): no pasó la apuesta del 26/12; la
   versión de 5 días sí cumple todo y queda en observación (retroceso-2026-12-26).
 - 👀 Cierre fuerte de la vela de ruptura y Chaikin Money Flow a favor: mejoran las 5 monedas, no las
