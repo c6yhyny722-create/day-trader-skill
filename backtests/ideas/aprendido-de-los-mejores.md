@@ -15,10 +15,18 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
 - ⭐ Entrada en el retesteo del nivel roto, 6-12 velas (algoritmos-pro-2026-12-25).
 - 👀 Ruptura tras un retroceso corto (la moneda más débil de los últimos 3 días): hipótesis nueva
   (mejores-traders-2026-12-26).
-- 👀 Cierre fuerte de la vela de ruptura: mejora las 5 monedas, no las nuevas.
+- 👀 Cierre fuerte de la vela de ruptura y Chaikin Money Flow a favor: mejoran las 5 monedas, no las
+  nuevas (patrón repetido: probablemente ajuste a esas 5).
 - El objetivo fijo 2R gana a los trailing, al Gann, al chandelier y a las salidas parciales.
 
 ## Lo que NO funciona en nuestra cripto (no volver a probar sin una razón nueva)
 - Stop de tiempo; dejar correr con chandelier; piramidar; metaetiquetado con modelo logístico.
 - Fuerza relativa entre monedas; tendencia diaria a favor; compresión antes de la ruptura (falla en
-  las nuevas); banda semanal BMSB; VIDYA; Pro Scalper; Vortex; Supertrend; RSI; noticias.
+  las nuevas); banda semanal BMSB; Choppiness, OBV, Keltner, MFI, Ichimoku 4h;
+  stops en Parabolic SAR y Supertrend (indicadores-tv-2026-12-26); VIDYA; Pro Scalper; Vortex; Supertrend; RSI; noticias.
+
+## Indicadores de TradingView
+- Rodrigo tiene un paquete de TradingView y autoriza usar sus indicadores (26/12/2026). Si una tarea
+  no tiene el conector, se programan en Python y se comprueban contra TradingView con unas pocas
+  velas (como en indicadores-tv-2026-12-26). Pendientes de probar: VWAP anclado, Squeeze Momentum,
+  Elder Ray, Klinger, Hull MA, Williams %R.
