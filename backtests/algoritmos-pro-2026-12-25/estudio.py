@@ -106,6 +106,8 @@ def simular(v1, s, at, modo, coste, p=None):
                 salida, k = obj, idx
                 break
         mejor = max(mejor, b["h"]) if largo else min(mejor, b["l"])
+        if modo == "empate" and ((mejor - e) if largo else (e - mejor)) >= R:
+            st = max(st, e) if largo else min(st, e)   # tras +1R, stop a la entrada (desde la vela siguiente)
         if corriendo:
             ch = mejor - 3 * at[idx] if largo else mejor + 3 * at[idx]
             st = max(st, ch) if largo else min(st, ch)
@@ -133,7 +135,7 @@ def operar(v1, sen, at, modo, coste, p=None):
         r = simular(v1, s, at, modo, coste, p)
         if r is None:
             continue
-        filas.append({"t": r[2], "R": r[0], "s": s})
+        filas.append({"t": r[2], "R": r[0], "s": s, "k": r[1]})
         libre = r[1]
     return filas
 
