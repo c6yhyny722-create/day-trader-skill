@@ -13,6 +13,8 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
   (37 % al doble de costes). Lección: desconfiar de lo que solo gana en las 5 monedas.
 
 ## Lo que funciona o promete
+- ⭐ Acciones: ruptura diaria de 50 días sobre la media de 200, stop 2 ATR, objetivo 2R; pasa en 27
+  acciones grandes 2017-2026 (acciones-diario-2026-12-29). En acciones, la regla de 1h no sirve.
 - ⭐ Filtro de calma (volatilidad de cada moneda): candidata principal (cola 02/12). Única que aguanta
   en 2020-2023, años nunca usados (candidatas-2020-2023-2026-12-26).
   Robusta a sus ajustes: la actual y sus vecinas mejoran en todo (calma-variantes-2026-12-26).
