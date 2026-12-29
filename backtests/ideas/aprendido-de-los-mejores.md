@@ -31,6 +31,7 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
 
 ## Lo que NO funciona en nuestra cripto (no volver a probar sin una razón nueva)
 - ADX en 1h y 4h, volumen de la ruptura, evitar el fin de semana, Tortugas 55/20 (expertos-2026-12-29).
+- RSI(2) en 1h: los costes se comen el movimiento (rsi2-1h-2026-12-29). En diario, en observación.
 - Entrada en el retesteo: falla en 2020-2023 y con llenado realista (retesteo-datos-nuevos-2026-12-26).
 - Stop de tiempo; dejar correr con chandelier; piramidar; metaetiquetado con modelo logístico.
 - Fuerza relativa entre monedas; tendencia diaria a favor; compresión antes de la ruptura (falla en
