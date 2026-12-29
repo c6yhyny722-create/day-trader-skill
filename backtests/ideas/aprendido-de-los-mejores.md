@@ -16,6 +16,9 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
 - ⭐ Filtro de calma (volatilidad de cada moneda): candidata principal (cola 02/12). Única que aguanta
   en 2020-2023, años nunca usados (candidatas-2020-2023-2026-12-26).
   Robusta a sus ajustes: la actual y sus vecinas mejoran en todo (calma-variantes-2026-12-26).
+- ⭐ Riesgo según la volatilidad (Moreira y Muir, 2017): más R total y menos caída en las 6 casillas,
+  también en 2020-2023 (expertos-2026-12-29). Misma idea que la calma, aplicada al tamaño.
+- 👀 Momento a 30 días, funding no saturado y RSI(2) de Connors: casi pasan (expertos-2026-12-29).
 - 👀 Ruptura tras un retroceso corto (moneda débil de su grupo): no pasó la apuesta del 26/12; la
   versión de 5 días sí cumple todo y queda en observación (retroceso-2026-12-26).
 - 👀 Cierre fuerte de la vela de ruptura y Chaikin Money Flow a favor: mejoran las 5 monedas, no las
@@ -25,6 +28,7 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
 - El objetivo fijo 2R gana a los trailing, al Gann, al chandelier y a las salidas parciales.
 
 ## Lo que NO funciona en nuestra cripto (no volver a probar sin una razón nueva)
+- ADX en 1h y 4h, volumen de la ruptura, evitar el fin de semana, Tortugas 55/20 (expertos-2026-12-29).
 - Entrada en el retesteo: falla en 2020-2023 y con llenado realista (retesteo-datos-nuevos-2026-12-26).
 - Stop de tiempo; dejar correr con chandelier; piramidar; metaetiquetado con modelo logístico.
 - Fuerza relativa entre monedas; tendencia diaria a favor; compresión antes de la ruptura (falla en
