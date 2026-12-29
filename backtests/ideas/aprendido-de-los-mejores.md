@@ -21,6 +21,7 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
 - ⭐ Mezcla de calma y riesgo según volatilidad (máximo 2 %): la mejor de las tres formas en
   ganancia por caída (calma-vs-riesgo-2026-12-29).
 - 👀 Momento a 30 días, funding no saturado y RSI(2) de Connors: casi pasan (expertos-2026-12-29).
+- 👀 BTC manda (altcoins solo a favor de BTC en 4h): casi pasa (mas-estrategias-2026-12-29).
 - 👀 Ruptura tras un retroceso corto (moneda débil de su grupo): no pasó la apuesta del 26/12; la
   versión de 5 días sí cumple todo y queda en observación (retroceso-2026-12-26).
 - 👀 Cierre fuerte de la vela de ruptura y Chaikin Money Flow a favor: mejoran las 5 monedas, no las
@@ -32,6 +33,7 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
 ## Lo que NO funciona en nuestra cripto (no volver a probar sin una razón nueva)
 - ADX en 1h y 4h, volumen de la ruptura, evitar el fin de semana, Tortugas 55/20 (expertos-2026-12-29).
 - RSI(2) en 1h: los costes se comen el movimiento (rsi2-1h-2026-12-29). En diario, en observación.
+- Stop a la entrada tras +1R, límite de 3 operaciones abiertas y saltar la noche (mas-estrategias-2026-12-29).
 - Entrada en el retesteo: falla en 2020-2023 y con llenado realista (retesteo-datos-nuevos-2026-12-26).
 - Stop de tiempo; dejar correr con chandelier; piramidar; metaetiquetado con modelo logístico.
 - Fuerza relativa entre monedas; tendencia diaria a favor; compresión antes de la ruptura (falla en
