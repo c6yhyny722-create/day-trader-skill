@@ -36,6 +36,38 @@ Se compara con la regla con calma al 1 % y con TSMOM solo: ganancia, caída con 
 Sharpe y cociente. La combinación se confirma si su Sharpe y su cociente superan a los de las dos
 patas por separado en 2027. Si no, no concluyente.
 
+## Precisiones del 30/12/2026, antes de empezar (pedidas por la revisión externa)
+
+| Punto | Definición |
+|---|---|
+| Momento de cada señal | Se guarda la hora UTC del cierre de la vela de señal, la última vela usada y el primer momento ejecutable (apertura de la vela siguiente). El script corre una vez al día y reconstruye las velas de 1h ya cerradas: las entradas son simuladas a la apertura siguiente, no ejecuciones reales. Comprobado: repetir el 29/12/2026 hora a hora con solo las velas cerradas da las mismas señales (173 vistas, 0 diferencias; `apuntar.py --comprobar-dia`). |
+| Calma | Velas diarias cerradas. Volatilidad = desviación típica de los 10 últimos rendimientos logarítmicos diarios. Umbral = percentil 70 (interpolación lineal de numpy) de las 365 volatilidades anteriores, sin la actual. Igual al umbral = se opera. Se mira el día anterior al de la señal. Solo bloquea entradas nuevas; una operación abierta sigue con su stop y su objetivo. |
+| TSMOM: orden del tamaño | Por moneda: peso = signo × mín(10 % / volatilidad de 60 días, 4) (el 4 es por moneda); cartera = media de las 5; se multiplica por la escala 3,6469; en mitad y mitad, por 0,5. La escala se calculó con datos de antes de 2027, con costes y tope incluidos. |
+| Riesgo | El 0,5 % (o 1 %, o hasta 2 % en la mezcla) es sobre el capital total. Sin límite conjunto de operaciones abiertas. Las dos patas usan el mismo capital. |
+| Costes TSMOM | 0,10 % del cambio de posición (en unidades de capital) cada día que cambia, incluida la entrada del primer día. No se cuenta la financiación de los cortos (no evaluable; en perpetuos, del orden de +0,01 R a favor de las ventas). |
+| Stop y objetivo en la misma vela | Cuenta el stop. |
+| Medición | Curva diaria en UTC. La regla se apunta el día en que se cierra cada operación; las abiertas se informan aparte valoradas a mercado (R latente) y, a 31/12/2027, se valoran al último cierre. Se empieza el 01/01/2027 sin posiciones. |
+| Sharpe | Media / desviación de los rendimientos diarios × raíz de 365, igual en todas las versiones. |
+| Intervalos | Remuestreo con los mismos bloques de fechas para todas las versiones; se recalcula la diferencia que decide (Sharpe y cociente) en cada remuestreo. Principal: bloques de 14 días; comprobación: 7 y 28. |
+
+### Cómo se lee el resultado de 2027
+- Calma frente a regla: mejora del cociente ganancia/caída **y** ganancia neta positiva. Se publica por
+  separado cuánto cambia la ganancia y cuánto la caída.
+- Mitad y mitad: las cuatro diferencias (Sharpe y cociente frente a cada pata) positivas.
+- Etiquetas: «evidencia favorable en 2027» (cumple y los intervalos quedan por encima de cero);
+  «favorable, no concluyente» (cumple, pero algún intervalo incluye el cero); «no cumple el
+  criterio de 2027»; «no evaluable» (faltan datos o la métrica no está definida).
+- 2027 se publica entero. Si sale no concluyente, se añade otro tramo con el mismo protocolo.
+
+### Vigilancia durante el año (no cambia las reglas)
+Cada ejecución apunta: señales que quitó la calma y su R, R latente de las abiertas, correlación
+diaria de cada pata con BTC y resultado en los 5 peores días de BTC. Las incidencias de datos se
+anotan aparte sin tocar lo apuntado.
+
+### Fuera de 2027
+La prueba paralela de TSMOM en futuros (oro, bonos, índices) no entra: sus datos de Yahoo no están
+ajustados por cambio de contrato. Se hará aparte cuando haya datos ajustados.
+
 ## Qué se compara al final de 2027
 1. Regla sin filtro, calma 1 % y mezcla hasta 2 %: ganancia y caída con interés compuesto, y el
    cociente.
