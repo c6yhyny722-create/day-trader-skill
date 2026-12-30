@@ -1,0 +1,10 @@
+{
+  "tipo_libre_riesgo_diario": 0.0,
+  "costes_1h": {
+    "btc": {"diferencial": 0.0008, "deslizamiento": 0.0002},
+    "eth": {"diferencial": 0.0008, "deslizamiento": 0.0002},
+    "sol": {"diferencial": 0.0008, "deslizamiento": 0.0002},
+    "doge": {"diferencial": 0.0008, "deslizamiento": 0.0002},
+    "xlm": {"diferencial": 0.0008, "deslizamiento": 0.0002}
+  }
+}
