@@ -63,6 +63,20 @@ patas por separado en 2027. Si no, no concluyente.
 | Exposición BTC | Beta de cada moneda frente a BTC con los 90 últimos rendimientos diarios cerrados. Equivalente BTC = suma de peso con signo x beta, por pata y conjunta. |
 | Dinero real | No se usa en 2027 con este protocolo: falta límite conjunto de riesgo, medir ejecución, financiación y margen. |
 
+### Precisiones del 30/12/2026 (tercera revisión externa)
+
+| Punto | Definición |
+|---|---|
+| Huecos de datos | Cada ejecución vuelve a bajar todas las velas desde Bitstamp y recalcula desde el principio (sin duplicados; solo horas UTC exactas). Si falta una vela y la fuente la da más tarde, se recupera sola y se recalcula desde el hueco; lo ya apuntado (entrada, stop, objetivo, calma, hora de apuntado) no cambia y la diferencia queda en el historial del repositorio. Día incompleto = menos de 24 horas UTC distintas o sin vela diaria. Si un tramo sigue sin reconstruir al cierre y afecta a una versión, esa versión queda «no evaluable». |
+| Arranque | Se cuentan señales cuya vela de señal empieza el 01/01/2027 00:00 UTC o después. Una señal de la vela de las 23:00 UTC del 31/12/2026 no cuenta. La primera entrada posible es a las 01:00 UTC del 01/01/2027 (apertura de la vela siguiente a la de las 00:00). |
+| Día de cada cambio | El cambio de valor de una vela se asigna al día UTC en que CIERRA. La vela de las 23:00 del día d cierra a las 00:00 del d+1 y cuenta en el día d. |
+| TSMOM, ejemplo | La vela diaria del 31/12/2026 (00:00 del 31/12 a 00:00 del 01/01) da el peso con su cierre. Ese peso gana o pierde el rendimiento de la vela del 01/01/2027. El 01/01/2027 se paga la entrada entera (se parte sin posiciones). |
+| Cierre | Solo velas que cierran hasta el 01/01/2028 00:00 UTC. Las operaciones abiertas se valoran al cierre de la vela de 1h de las 23:00 UTC del 31/12/2027. |
+| Patrimonio | Curva en dinero, empezando en 1. Cada operación arriesga su porcentaje del patrimonio al cierre del día anterior a su entrada; su cambio de cada día = cambio de R x ese importe. El TSMOM usa el patrimonio del día anterior. Las dos patas comparten patrimonio. Comprobado en diciembre de 2026: suma de las partes = cambio del patrimonio (diferencia 2e-16; ejemplo 03/12/2026 con 9 operaciones). |
+| Exposición a BTC | Cada día se guarda, al cierre del día y por pata, el equivalente BTC con las betas de 90 días disponibles ese día. Al día siguiente se compara la estimación (equivalente x rendimiento de BTC) con el resultado observado, junto con la mayor subida intradía de BTC y los stops perdedores de ese día. |
+
+Nota: el equivalente BTC de la regla del 30/12/2026 (-0,34) incluye DOS ventas abiertas, BTC (-0,080 x 1,00) y XLM (-0,405 x 0,64 = -0,259); el texto enviado decía por error que solo había una en XLM.
+
 ### Cómo se lee el resultado de 2027
 - Calma frente a regla: mejora del cociente ganancia/caída **y** ganancia neta positiva. Se publica por
   separado cuánto cambia la ganancia y cuánto la caída.

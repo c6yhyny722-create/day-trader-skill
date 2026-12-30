@@ -29,6 +29,7 @@ cripto = pro.cripto
 
 MONEDAS = ["BTC", "ETH", "SOL", "DOGE", "XLM"]
 INICIO = "2027-01-01"
+FIN = "2028-01-01"   # 00:00 UTC: última vela de 1h usada = la de las 23:00 UTC del 31/12/2027
 ESCALA = 3.6469   # desviación diaria pata 1 (1 %) / pata 2 en dic 2023-dic 2026, fijada el 30/12/2026
 COSTE_TSMOM = 0.001
 MADRID = None
@@ -106,7 +107,7 @@ def pata2(series, desde):
     dias = sorted(set().union(*[set(s) for s in series.values()]))
     dias = [d for d in dias if d >= desde // 86400]
     tot, n = {d: 0.0 for d in dias}, {d: 0 for d in dias}
-    hoy = {}
+    hoy, wdia = {}, {}
     for m, s in series.items():
         k = sorted(s); c = np.array([s[d] for d in k])
         r = np.concatenate([[0.0], np.diff(c) / c[:-1]])
@@ -119,11 +120,37 @@ def pata2(series, desde):
                 # el primer día del tramo se paga la entrada entera (se empieza sin posiciones)
                 prev = 0.0 if (np.isnan(w[i - 2]) or k[i - 1] < desde // 86400) else w[i - 2]
                 tot[k[i]] += w[i - 1] * r[i] - abs(w[i - 1] - prev) * COSTE_TSMOM; n[k[i]] += 1
+        wdia[m] = {k[i]: float(w[i]) for i in range(len(k)) if not np.isnan(w[i])}
         if not np.isnan(w[-1]):
             hoy[m] = {"w": float(w[-1]), "posicion": "COMPRA" if w[-1] > 0 else "VENTA", "peso": round(float(abs(w[-1])), 3),
                       "cierre_dia": madrid((k[-1] + 1) * 86400)}
     g = [tot[d] / n[d] for d in dias if n[d]]
-    return [d for d in dias if n[d]], g, hoy
+    return [d for d in dias if n[d]], g, hoy, wdia
+
+
+def curva(sen, dias, g2, peso_regla, frac_regla, frac_tsmom):
+    """Patrimonio en dinero (empieza en 1). Cada operación arriesga frac_regla x peso x patrimonio al
+    cierre del día anterior a su entrada; su cambio de cada día = cambio de R x ese importe. El TSMOM
+    gana frac_tsmom x rendimiento x patrimonio del día anterior. Devuelve rendimientos diarios y detalle."""
+    pos = {d: i for i, d in enumerate(dias)}; eq = [1.0]; imp = {}; det = []
+    for i, d in enumerate(dias):
+        e0 = eq[-1]; pnl_ops = 0.0; nab = 0
+        for n_, f in enumerate(sen):
+            w = peso_regla(f)
+            if not w or not f.get("R_dias"):
+                continue
+            ini = min(int(x) for x in f["R_dias"])
+            if ini == d:
+                imp[n_] = frac_regla * w * e0
+            x = f["R_dias"].get(str(d))
+            if x is not None and n_ in imp:
+                pnl_ops += x * imp[n_]; nab += 1
+        pnl_t = frac_tsmom * g2[i] * e0
+        eq.append(e0 + pnl_ops + pnl_t)
+        det.append({"dia": utc(d * 86400)[:10], "operaciones": nab, "dinero_regla": pnl_ops, "dinero_tsmom": pnl_t,
+                    "cambio_patrimonio": eq[-1] - e0})
+    eq = np.array(eq)
+    return eq[1:] / eq[:-1] - 1, det
 
 
 def medir(g, anio=365):
@@ -144,6 +171,7 @@ def main():
     if a.comprobar_dia:
         return comprobar(a.comprobar_dia)
     desde = int(datetime.strptime(a.desde, "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp())
+    fin = int(datetime.strptime(FIN, "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp())
     horas = int((time.time() - desde) / 3600) + 24 * 40     # margen para la EMA 50 de 4h
     os.makedirs(a.salida, exist_ok=True)
     ruta = os.path.join(a.salida, "cuaderno.json")
@@ -152,14 +180,18 @@ def main():
     for m in MONEDAS:
         v1 = bajar(m, 3600, max(horas, 1000)); time.sleep(2)
         dd = bajar(m, 86400, int((time.time() - desde) / 86400) + 460); time.sleep(2)
-        v1 = [b for b in v1 if b["t"] + 3600 <= time.time()]          # solo velas cerradas
-        dd = [b for b in dd if b["t"] + 86400 <= time.time()]
+        lim = min(time.time(), fin)                                    # solo velas cerradas y hasta FIN
+        v1 = sorted({b["t"]: b for b in v1 if b["t"] + 3600 <= lim}.values(), key=lambda b: b["t"])   # sin duplicados
+        dd = sorted({b["t"]: b for b in dd if b["t"] + 86400 <= lim}.values(), key=lambda b: b["t"])
         p1 += pata1(m, v1, dd, desde)
         series[m] = {b["t"] // 86400: b["c"] for b in dd if b["c"] > 0}
         hd = {}
         for b in v1:
-            hd[b["t"] // 86400] = hd.get(b["t"] // 86400, 0) + 1
+            if b["t"] % 3600 == 0:                                     # horas UTC exactas y distintas
+                hd[b["t"] // 86400] = hd.get(b["t"] // 86400, 0) + 1
         horas_dia[m] = hd
+        if m == "BTC":
+            v1_btc = v1
     ahora = madrid(time.time())
     for f in p1:                                   # lo apuntado no se cambia: solo el estado
         clave = "%s|%s|%d" % (f["moneda"], f["lado"], f["t"])
@@ -173,7 +205,7 @@ def main():
             f["apuntada"] = ahora
         viejo["senales"][clave] = f
     sen = sorted(viejo["senales"].values(), key=lambda f: f["t"])
-    dias, g2, hoy = pata2(series, desde)
+    dias, g2, hoy, wdia = pata2(series, desde)
     pos = {d: i for i, d in enumerate(dias)}
     # curva diaria con las abiertas valoradas a mercado: cada operación suma su cambio de R de cada día
     r1 = {"sin": np.zeros(len(dias)), "calma": np.zeros(len(dias)), "mezcla": np.zeros(len(dias))}
@@ -189,7 +221,16 @@ def main():
         if f.get("estado") == "cerrada" and f.get("R_dias"):
             cuadre = max(cuadre, abs(sum(f["R_dias"].values()) - f["R"]))
     g2 = np.array(g2) * ESCALA
-    mix = 0.5 * r1["calma"] + 0.5 * g2
+    # curvas en dinero con el importe arriesgado al abrir (sustituyen a la suma de R por día)
+    con_calma = lambda f: 1.0 if f.get("calma") else 0.0
+    r1["sin"], _ = curva(sen, dias, g2, lambda f: 1.0 if f.get("calma") is not None else 0.0, 0.01, 0.0)
+    r1["calma"], _ = curva(sen, dias, g2, con_calma, 0.01, 0.0)
+    r1["mezcla"], _ = curva(sen, dias, g2, lambda f: con_calma(f) * float(np.clip(f.get("w_vol") or 1.0, 0.5, 2.0)), 0.01, 0.0)
+    mix, det_mix = curva(sen, dias, g2, con_calma, 0.005, 0.5)
+    g2 = curva(sen, dias, g2, con_calma, 0.0, 1.0)[0]
+    varias = [x for x in det_mix if x["operaciones"] >= 2]
+    concilia = max([abs(x["dinero_regla"] + x["dinero_tsmom"] - x["cambio_patrimonio"]) for x in det_mix] or [0.0])
+    ejemplo = max(varias, key=lambda x: x["operaciones"]) if varias else None
     res = {"regla sin filtro (1 %)": medir(r1["sin"]), "regla con calma (1 %)": medir(r1["calma"]),
            "mezcla hasta 2 %": medir(r1["mezcla"]), "TSMOM solo (mismo riesgo)": medir(g2), "mitad y mitad": medir(mix)}
     # vigilancia: lo que quita la calma y cómo se mueven las patas con BTC
@@ -225,7 +266,41 @@ def main():
     # incidencias: días UTC con menos de 24 velas de 1h o sin vela diaria en alguna moneda
     inc = sorted({"%s %s" % (m, utc(d * 86400)[:10]) for m, hd in horas_dia.items() for d in dias
                   if hd.get(d, 0) < 24 or d not in series[m]})
-    vig = {"cuadre_R_max": round(cuadre, 6), "exposicion_hoy": expo, "incidencias_datos": inc,
+    # exposición al final de cada día UTC (la que había ANTES del día siguiente) y lectura de BTC
+    def beta_en(m, d):
+        s_, b_ = series[m], series["BTC"]; ds = [x for x in sorted(set(s_) & set(b_)) if x <= d][-91:]
+        x = np.diff([b_[q] for q in ds]) / np.array([b_[q] for q in ds[:-1]])
+        y = np.diff([s_[q] for q in ds]) / np.array([s_[q] for q in ds[:-1]])
+        return float(np.cov(y, x)[0, 1] / np.var(x, ddof=1)) if len(x) > 2 and np.var(x) > 0 else 0.0
+    hist = []
+    for i, d in enumerate(dias):
+        bt = {m: beta_en(m, d) for m in MONEDAS}
+        nm_ = max(sum(1 for m in MONEDAS if d in wdia.get(m, {})), 1)
+        eqt = sum(wdia[m][d] / nm_ * ESCALA * bt[m] for m in MONEDAS if d in wdia.get(m, {}))
+        eqr = 0.0
+        for f in sen:
+            if not f.get("calma") or not f.get("R_dias") or not f.get("entrada"):
+                continue
+            dd_ = sorted(int(x) for x in f["R_dias"])
+            if dd_[0] <= d and (dd_[-1] > d or f.get("estado") == "abierta"):
+                sg = 1 if f["lado"] == "COMPRA" else -1
+                eqr += sg * 0.01 * f["entrada"] / abs(f["entrada"] - f["stop"]) * bt[f["moneda"]]
+        hb = [b for b in v1_btc if (b["t"]) // 86400 == d + 1] if i + 1 < len(dias) else []
+        sube = (max(b["h"] for b in hb) / hb[0]["o"] - 1) * 100 if hb else None
+        stops = sum(1 for f in sen if f.get("estado") == "cerrada" and f.get("cierre_t") and (f["cierre_t"] - 1) // 86400 == d + 1
+                    and f.get("R", 0) < 0) if i + 1 < len(dias) else None
+        fila = {"dia": utc(d * 86400)[:10], "eq_regla": round(eqr, 3), "eq_tsmom": round(eqt, 3),
+                "eq_mitad": round(0.5 * eqr + 0.5 * eqt, 3)}
+        if i + 1 < len(dias):
+            fila.update(btc_dia_sig_pct=round(float(rb[i + 1] * 100), 2),
+                        estimado_mitad_pct=round(float((0.5 * eqr + 0.5 * eqt) * rb[i + 1] * 100), 2),
+                        observado_mitad_pct=round(float(mix[i + 1] * 100), 2),
+                        btc_subida_max_intradia_pct=None if sube is None else round(sube, 2), stops_perdedores=stops)
+        hist.append(fila)
+    vig = {"conciliacion_patrimonio": {"diferencia_max": concilia, "dias_con_2_o_mas_operaciones": len(varias),
+                                       "ejemplo": ejemplo},
+           "exposicion_diaria": hist,
+           "cuadre_R_max": round(cuadre, 6), "exposicion_hoy": expo, "incidencias_datos": inc,
            "calma_quito": {"n": len(quit), "R": round(sum(f["R"] for f in quit), 2)},
            "abiertas_R_latente": round(sum(f.get("R_latente", 0) for f in sen if f.get("estado") == "abierta"), 2),
            "correlacion_con_BTC": {"regla con calma": corr(r1["calma"]), "TSMOM": corr(g2), "mitad y mitad": corr(mix)},
@@ -252,6 +327,17 @@ def main():
           "- Comprobación contable (suma diaria = R final de cada cerrada): diferencia máxima %s R." % vig["cuadre_R_max"],
           "- Correlación diaria con BTC: %s." % ", ".join("%s %s" % kv for kv in vig["correlacion_con_BTC"].items()),
           "- 5 peores días de BTC (suma, %%): %s." % ", ".join("%s %s" % kv for kv in vig["5_peores_dias_BTC_%"].items())]
+    L += ["", "## Exposición a BTC día a día (al cierre del día, para leer el día siguiente)", "",
+          "| Día | Eq. BTC regla | Eq. BTC TSMOM | Eq. BTC mitad | BTC día sig. % | Estimado % | Observado % | BTC subida máx. % | Stops |",
+          "|---|---|---|---|---|---|---|---|---|"]
+    for h in hist[-31:]:
+        L.append("| %s | %s | %s | %s | %s | %s | %s | %s | %s |" % (h["dia"], h["eq_regla"], h["eq_tsmom"], h["eq_mitad"],
+                 h.get("btc_dia_sig_pct", "-"), h.get("estimado_mitad_pct", "-"), h.get("observado_mitad_pct", "-"),
+                 h.get("btc_subida_max_intradia_pct", "-"), h.get("stops_perdedores", "-")))
+    if ejemplo:
+        L += ["", "Conciliación del patrimonio (mitad y mitad): diferencia máxima %.2e. Ejemplo %s con %d operaciones: "
+              "regla %+.6f + TSMOM %+.6f = cambio %+.6f." % (concilia, ejemplo["dia"], ejemplo["operaciones"],
+                                                             ejemplo["dinero_regla"], ejemplo["dinero_tsmom"], ejemplo["cambio_patrimonio"])]
     L += ["", "## Pata 2: TSMOM, posición para hoy", "", "| Moneda | Posición | Peso | Según el cierre de |", "|---|---|---|---|"]
     for m, v in hoy.items():
         L.append("| %s | %s %s | %s | %s |" % (m, "🟢" if v["posicion"] == "COMPRA" else "🔴", v["posicion"], v["peso"], v["cierre_dia"]))
