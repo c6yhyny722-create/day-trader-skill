@@ -55,3 +55,10 @@ Lectura honesta:
 - Pero el intervalo solo excluye el cero en una casilla. Por casilla, **la ventaja en R total no es
   concluyente**; lo que mejora con claridad es la caída (más pequeña en las 6 casillas).
 - Por eso el tramo de 2027, registrado antes de empezar, es la prueba que decide.
+
+## Conciliación pedida por la revisión externa (5 monedas 2020-2023)
+
+La salida por invalidación cambia el total en -62,4 R; el ahorro (+112) y el recorte (-143) solo
+cubren las 338 operaciones comunes (-30,3 R). El resto viene de que salir antes cambia qué señales
+se operan: 141 operaciones que solo estaban en la regla (+5,9 R que se pierden) y 792 nuevas que solo
+existen con la salida anticipada (-26,1 R). -30,3 - 5,9 - 26,1 = -62,3 R.
