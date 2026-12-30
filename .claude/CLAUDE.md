@@ -23,3 +23,8 @@ Respuestas en español, cortas y claras. Sin repetir lo ya dicho.
 ## Al responder
 - Tabla o pasos numerados; nada de explicar lo que no se pregunta.
 - Si la tarea es simple, hacerla sin plan previo.
+
+## Registro de 2027 (congelado)
+- `backtests/cuaderno-2027/` (con `congelado/`), `backtests/bot-2027/` y `backtests/bot-otra-ia-2027/` siguen las reglas de `REGISTRO-2027.md`: no cambiar señales, stops, costes ni tamaño hasta 2028.
+- Las mejoras que no cambian señales sí se pueden instalar. Las que cambian señales van como candidatas (ver `backtests/bot-2027/MEJORAS.md`).
+- Tras tocar algo de eso: `python3 backtests/bot-otra-ia-2027/comparar.py` debe decir COINCIDEN.

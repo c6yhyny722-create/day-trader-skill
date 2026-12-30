@@ -21,10 +21,11 @@ from datetime import datetime, timezone
 import numpy as np
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(AQUI, "..", "algoritmos-pro-2026-12-25"))
-import estudio as pro  # noqa: E402
-_s = importlib.util.spec_from_file_location("ex", os.path.join(AQUI, "..", "expertos-2026-12-29", "estudio.py"))
-ex = importlib.util.module_from_spec(_s); _s.loader.exec_module(ex)
+# Código congelado el 30/12/2026 (copia de trader-cripto/cripto.py y de los estudios usados): los
+# cambios que se hagan en trader-cripto no alteran el registro de 2027.
+sys.path.insert(0, os.path.join(AQUI, "congelado"))
+import pro  # noqa: E402
+import expertos as ex  # noqa: E402
 cripto = pro.cripto
 
 MONEDAS = ["BTC", "ETH", "SOL", "DOGE", "XLM"]
