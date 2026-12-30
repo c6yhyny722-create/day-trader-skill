@@ -38,6 +38,8 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
 - RSI(2) en 1h: los costes se comen el movimiento (rsi2-1h-2026-12-29). En diario, en observación.
 - Stop a la entrada tras +1R, límite de 3 operaciones abiertas y saltar la noche (mas-estrategias-2026-12-29).
 - Sopa de tortuga, ruptura de volatilidad de L. Williams y cambiar la anchura del stop (libros-2026-12-29).
+- Dos cierres fuera del canal, EMA de 4h avanzando, stop en el último giro y distancia mínima del stop
+  (propuestas de otra IA, otra-ia-2026-12-30).
   Tabla de los 50 libros y lo medido de cada uno: `backtests/ideas/libros-50.md`.
 - Entrada en el retesteo: falla en 2020-2023 y con llenado realista (retesteo-datos-nuevos-2026-12-26).
 - Stop de tiempo; dejar correr con chandelier; piramidar; metaetiquetado con modelo logístico.
