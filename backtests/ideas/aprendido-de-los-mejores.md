@@ -40,6 +40,8 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
 - Sopa de tortuga, ruptura de volatilidad de L. Williams y cambiar la anchura del stop (libros-2026-12-29).
 - Dos cierres fuera del canal, EMA de 4h avanzando, stop en el último giro y distancia mínima del stop
   (propuestas de otra IA, otra-ia-2026-12-30).
+- Canal con pendiente, ruptura frente a BTC y límite del 2 % de riesgo abierto (otra-ia-2-2026-12-30).
+  En perpetuos, la financiación cuesta 0,02-0,04 R por compra y da unos 0,01 R por venta.
   Tabla de los 50 libros y lo medido de cada uno: `backtests/ideas/libros-50.md`.
 - Entrada en el retesteo: falla en 2020-2023 y con llenado realista (retesteo-datos-nuevos-2026-12-26).
 - Stop de tiempo; dejar correr con chandelier; piramidar; metaetiquetado con modelo logístico.
