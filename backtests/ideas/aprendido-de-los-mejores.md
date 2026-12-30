@@ -42,6 +42,8 @@ dónde está el estudio. Solo se cambia la regla con las garantías del domingo.
   (propuestas de otra IA, otra-ia-2026-12-30).
 - Canal con pendiente, ruptura frente a BTC y límite del 2 % de riesgo abierto (otra-ia-2-2026-12-30).
   En perpetuos, la financiación cuesta 0,02-0,04 R por compra y da unos 0,01 R por venta.
+- Salir si la ruptura queda invalidada (2 cierres al otro lado del nivel): quita más de lo que
+  ahorra (otra-ia-3-2026-12-30). Reglas congeladas para 2027 en `backtests/otra-ia-3-2026-12-30/REGISTRO-2027.md`.
   Tabla de los 50 libros y lo medido de cada uno: `backtests/ideas/libros-50.md`.
 - Entrada en el retesteo: falla en 2020-2023 y con llenado realista (retesteo-datos-nuevos-2026-12-26).
 - Stop de tiempo; dejar correr con chandelier; piramidar; metaetiquetado con modelo logístico.
