@@ -70,6 +70,7 @@ def pata1(m, v1, dd, desde):
                 "t": v1[s["j"]]["t"], "nivel": s["nivel"], "stop": s["stop"],
                 "senal_utc": utc(v1[s["j"]]["t"] + 3600), "ultima_vela_usada_utc": utc(v1[s["j"]]["t"]),
                 "ejecutable_desde_utc": utc(v1[s["j"]]["t"] + 3600),
+                "zona": [round(s["zona"][0], 8), round(s["zona"][1], 8)],
                 "calma": None if vv is None else bool(vv[2]),
                 "w_vol": None if vv is None or vv[1] is None else round(float(vv[1] / vv[0]), 4)}
         if s["j"] + 1 >= len(v1):
