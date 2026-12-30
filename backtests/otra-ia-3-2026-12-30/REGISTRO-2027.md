@@ -77,6 +77,15 @@ patas por separado en 2027. Si no, no concluyente.
 
 Nota: el equivalente BTC de la regla del 30/12/2026 (-0,34) incluye DOS ventas abiertas, BTC (-0,080 x 1,00) y XLM (-0,405 x 0,64 = -0,259); el texto enviado decía por error que solo había una en XLM.
 
+### Detalles del código que ya se aplicaban (escritos el 30/12/2026 a petición de la revisión externa)
+
+| Punto | Cómo lo hace el código (`trader-cripto/cripto.py` y `backtests/algoritmos-pro-2026-12-25/estudio.py`) |
+|---|---|
+| Costes por moneda | Iguales para BTC, ETH, SOL, DOGE y XLM: diferencial 0,08 % del precio de entrada, cobrado una vez por operación (se resta 0,08 % x entrada / R); deslizamiento 0,02 % en la entrada y 0,02 % en la salida por stop o cierre forzoso; sin comisión ni financiación. La salida por objetivo no lleva deslizamiento. |
+| Zona de entrada | R de la señal = distancia entre el cierre de la vela de señal y el stop. Compra: de nivel roto a nivel + 0,5 R. Venta: de nivel - 0,5 R a nivel roto. |
+| Stop saltado | Si la vela abre más allá del stop, la salida es la apertura (peor que el stop) con el 0,02 % de deslizamiento. |
+| Plazo máximo | Una operación que no toca stop ni objetivo en 720 velas (30 días) se cierra al cierre de esa vela, con deslizamiento. |
+
 ### Cómo se lee el resultado de 2027
 - Calma frente a regla: mejora del cociente ganancia/caída **y** ganancia neta positiva. Se publica por
   separado cuánto cambia la ganancia y cuánto la caída.
