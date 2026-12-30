@@ -79,9 +79,20 @@ def pata1(m, v1, dd, desde):
         e = e0 * (1 + co["desliz"]) if largo else e0 * (1 - co["desliz"]); R = abs(e - s["stop"])
         fila.update(entrada=round(e, 8), objetivo=round(e + 2 * R if largo else e - 2 * R, 8))
         r = pro.simular(v1, s, at, "base", co)
+        sg = 1 if largo else -1
+        # valoración a mercado al final de cada día UTC (incluye el coste de salida estimado)
+        k1 = len(v1) - 1 if r is None else r[1]; marca, dia_prev = {}, None
+        for k in range(s["j"] + 1, k1 + 1):
+            d = (v1[k]["t"] + 3600 - 1) // 86400
+            marca[d] = sg * (v1[k]["c"] - e) / R - co["spread"] / 100.0 * e / R
+        if r is not None:
+            marca[(v1[r[1]]["t"] + 3600 - 1) // 86400] = r[0]
+        acum, inc = 0.0, {}
+        for d in sorted(marca):
+            inc[str(d)] = round(marca[d] - acum, 6); acum = marca[d]
+        fila["R_dias"] = inc
         if r is None:
-            sg = 1 if largo else -1
-            lat = sg * (v1[-1]["c"] - e) / R - co["spread"] / 100.0 * e / R
+            lat = marca[max(marca)]
             fila.update(estado="abierta", R_latente=round(lat, 4), latente_a_utc=utc(v1[-1]["t"] + 3600)); libre = len(v1)
         else:
             fila.update(estado="cerrada", R=round(r[0], 4), cierre_madrid=madrid(v1[r[1]]["t"] + 3600),
@@ -109,7 +120,7 @@ def pata2(series, desde):
                 prev = 0.0 if (np.isnan(w[i - 2]) or k[i - 1] < desde // 86400) else w[i - 2]
                 tot[k[i]] += w[i - 1] * r[i] - abs(w[i - 1] - prev) * COSTE_TSMOM; n[k[i]] += 1
         if not np.isnan(w[-1]):
-            hoy[m] = {"posicion": "COMPRA" if w[-1] > 0 else "VENTA", "peso": round(float(abs(w[-1])), 3),
+            hoy[m] = {"w": float(w[-1]), "posicion": "COMPRA" if w[-1] > 0 else "VENTA", "peso": round(float(abs(w[-1])), 3),
                       "cierre_dia": madrid((k[-1] + 1) * 86400)}
     g = [tot[d] / n[d] for d in dias if n[d]]
     return [d for d in dias if n[d]], g, hoy
@@ -137,7 +148,7 @@ def main():
     os.makedirs(a.salida, exist_ok=True)
     ruta = os.path.join(a.salida, "cuaderno.json")
     viejo = json.load(open(ruta)) if os.path.exists(ruta) else {"senales": {}}
-    p1, series = [], {}
+    p1, series, horas_dia = [], {}, {}
     for m in MONEDAS:
         v1 = bajar(m, 3600, max(horas, 1000)); time.sleep(2)
         dd = bajar(m, 86400, int((time.time() - desde) / 86400) + 460); time.sleep(2)
@@ -145,6 +156,10 @@ def main():
         dd = [b for b in dd if b["t"] + 86400 <= time.time()]
         p1 += pata1(m, v1, dd, desde)
         series[m] = {b["t"] // 86400: b["c"] for b in dd if b["c"] > 0}
+        hd = {}
+        for b in v1:
+            hd[b["t"] // 86400] = hd.get(b["t"] // 86400, 0) + 1
+        horas_dia[m] = hd
     ahora = madrid(time.time())
     for f in p1:                                   # lo apuntado no se cambia: solo el estado
         clave = "%s|%s|%d" % (f["moneda"], f["lado"], f["t"])
@@ -160,15 +175,19 @@ def main():
     sen = sorted(viejo["senales"].values(), key=lambda f: f["t"])
     dias, g2, hoy = pata2(series, desde)
     pos = {d: i for i, d in enumerate(dias)}
+    # curva diaria con las abiertas valoradas a mercado: cada operación suma su cambio de R de cada día
     r1 = {"sin": np.zeros(len(dias)), "calma": np.zeros(len(dias)), "mezcla": np.zeros(len(dias))}
+    cuadre = 0.0
     for f in sen:
-        if f.get("estado") == "cerrada" and f.get("cierre_t"):
-            d = (f["cierre_t"] - 1) // 86400          # día UTC en que se cierra
+        for ds, x in (f.get("R_dias") or {}).items():
+            d = int(ds)
             if d in pos:
-                r1["sin"][pos[d]] += f["R"] * 0.01
+                r1["sin"][pos[d]] += x * 0.01
                 if f.get("calma"):
-                    r1["calma"][pos[d]] += f["R"] * 0.01
-                    r1["mezcla"][pos[d]] += f["R"] * 0.01 * float(np.clip(f.get("w_vol") or 1.0, 0.5, 2.0))
+                    r1["calma"][pos[d]] += x * 0.01
+                    r1["mezcla"][pos[d]] += x * 0.01 * float(np.clip(f.get("w_vol") or 1.0, 0.5, 2.0))
+        if f.get("estado") == "cerrada" and f.get("R_dias"):
+            cuadre = max(cuadre, abs(sum(f["R_dias"].values()) - f["R"]))
     g2 = np.array(g2) * ESCALA
     mix = 0.5 * r1["calma"] + 0.5 * g2
     res = {"regla sin filtro (1 %)": medir(r1["sin"]), "regla con calma (1 %)": medir(r1["calma"]),
@@ -179,7 +198,35 @@ def main():
     peores = np.argsort(rb)[:5] if len(rb) >= 5 else np.arange(len(rb))
     def corr(x):
         return round(float(np.corrcoef(x, rb)[0, 1]), 2) if len(rb) > 2 and np.std(x) > 0 and np.std(rb) > 0 else None
-    vig = {"calma_quito": {"n": len(quit), "R": round(sum(f["R"] for f in quit), 2)},
+    # exposición de hoy (fracción del capital; + compra, - venta) y equivalente BTC con beta de 90 días
+    def beta(m):
+        s_, b_ = series[m], series["BTC"]; ds = sorted(set(s_) & set(b_))[-91:]
+        x = np.diff([b_[d] for d in ds]) / np.array([b_[d] for d in ds[:-1]])
+        y = np.diff([s_[d] for d in ds]) / np.array([s_[d] for d in ds[:-1]])
+        return float(np.cov(y, x)[0, 1] / np.var(x, ddof=1)) if len(x) > 2 and np.var(x) > 0 else None
+    betas = {m: beta(m) for m in MONEDAS}
+    nm = max(len(hoy), 1)
+    e2 = {m: v["w"] / nm * ESCALA for m, v in hoy.items()}          # TSMOM solo, tras la escala
+    e1 = {}
+    for f in sen:
+        if f.get("estado") == "abierta" and f.get("calma") and f.get("entrada"):
+            sg = 1 if f["lado"] == "COMPRA" else -1
+            e1[f["moneda"]] = e1.get(f["moneda"], 0) + sg * 0.01 * f["entrada"] / abs(f["entrada"] - f["stop"])
+    def eq(e):
+        return round(sum(v * (betas.get(m) or 0) for m, v in e.items()), 3)
+    expo = {"betas_90d": {m: (round(b, 2) if b is not None else None) for m, b in betas.items()},
+            "TSMOM solo": {"bruta": round(sum(abs(v) for v in e2.values()), 3), "neta": round(sum(e2.values()), 3),
+                           "equivalente_BTC": eq(e2), "maximo_teorico_bruto": round(4 * ESCALA, 4)},
+            "regla con calma 1 %": {"bruta": round(sum(abs(v) for v in e1.values()), 3), "neta": round(sum(e1.values()), 3),
+                                    "equivalente_BTC": eq(e1)},
+            "mitad y mitad": {"bruta": round(0.5 * sum(abs(v) for v in e1.values()) + 0.5 * sum(abs(v) for v in e2.values()), 3),
+                              "equivalente_BTC": round(0.5 * eq(e1) + 0.5 * eq(e2), 3),
+                              "maximo_teorico_TSMOM": round(2 * ESCALA, 4)}}
+    # incidencias: días UTC con menos de 24 velas de 1h o sin vela diaria en alguna moneda
+    inc = sorted({"%s %s" % (m, utc(d * 86400)[:10]) for m, hd in horas_dia.items() for d in dias
+                  if hd.get(d, 0) < 24 or d not in series[m]})
+    vig = {"cuadre_R_max": round(cuadre, 6), "exposicion_hoy": expo, "incidencias_datos": inc,
+           "calma_quito": {"n": len(quit), "R": round(sum(f["R"] for f in quit), 2)},
            "abiertas_R_latente": round(sum(f.get("R_latente", 0) for f in sen if f.get("estado") == "abierta"), 2),
            "correlacion_con_BTC": {"regla con calma": corr(r1["calma"]), "TSMOM": corr(g2), "mitad y mitad": corr(mix)},
            "5_peores_dias_BTC_%": {"BTC": round(float(rb[peores].sum() * 100), 2),
@@ -193,7 +240,16 @@ def main():
         L.append("| %s | %s | %s | %s | %s |" % (k, v.get("dias"), v.get("ganancia_%", "-"), v.get("caida_%", "-"), v.get("sharpe", "-")))
     L += ["", "## Vigilancia (no cambia las reglas)", "",
           "- Señales que quitó la calma: %d, que habrían dado %+.2f R." % (vig["calma_quito"]["n"], vig["calma_quito"]["R"]),
-          "- Operaciones abiertas valoradas a mercado: %+.2f R." % vig["abiertas_R_latente"],
+          "- Operaciones abiertas valoradas a mercado: %+.2f R (ya incluidas en la curva diaria)." % vig["abiertas_R_latente"],
+          "- Exposición de hoy (veces el capital; + compra, - venta): TSMOM solo bruta %s, neta %s, equivalente BTC %s "
+          "(máximo teórico bruto %s); regla con calma neta %s, equivalente BTC %s; mitad y mitad bruta %s, "
+          "equivalente BTC %s." % (expo["TSMOM solo"]["bruta"], expo["TSMOM solo"]["neta"], expo["TSMOM solo"]["equivalente_BTC"],
+                                   expo["TSMOM solo"]["maximo_teorico_bruto"], expo["regla con calma 1 %"]["neta"],
+                                   expo["regla con calma 1 %"]["equivalente_BTC"], expo["mitad y mitad"]["bruta"],
+                                   expo["mitad y mitad"]["equivalente_BTC"]),
+          "- Betas de 90 días frente a BTC: %s." % ", ".join("%s %s" % kv for kv in expo["betas_90d"].items()),
+          "- Incidencias de datos: %s." % (", ".join(inc) if inc else "ninguna"),
+          "- Comprobación contable (suma diaria = R final de cada cerrada): diferencia máxima %s R." % vig["cuadre_R_max"],
           "- Correlación diaria con BTC: %s." % ", ".join("%s %s" % kv for kv in vig["correlacion_con_BTC"].items()),
           "- 5 peores días de BTC (suma, %%): %s." % ", ".join("%s %s" % kv for kv in vig["5_peores_dias_BTC_%"].items())]
     L += ["", "## Pata 2: TSMOM, posición para hoy", "", "| Moneda | Posición | Peso | Según el cierre de |", "|---|---|---|---|"]
