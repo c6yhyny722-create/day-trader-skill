@@ -19,6 +19,23 @@ Nada de esto se cambia durante el año. Lo que se mide se apunta desde el primer
 | Operaciones | Una a la vez por moneda, sin límite conjunto |
 | Costes | Diferencial y deslizamiento de `cripto.fugas_de` (y el doble como prueba) |
 
+## Variante añadida el 30/12/2026 (antes de empezar): combinación mitad y mitad
+
+Origen: `backtests/bots-publicados-2026-12-30/` (TSMOM) y medida de la combinación el 30/12/2026
+(correlación diaria 0,05 con la regla; medida después de mirar, por eso 2027 decide).
+
+| Pieza | Regla |
+|---|---|
+| Pata 1 | La regla de arriba con calma, riesgo **0,5 %** por operación |
+| Pata 2 | TSMOM diario en las mismas 5 monedas: posición = signo del rendimiento de los últimos 365 días, decidida con el cierre diario de Bitstamp (00:00 UTC) y mantenida hasta el cierre siguiente |
+| Tamaño pata 2 | Por moneda, volatilidad objetivo del 10 % anual (volatilidad de 60 días, tope 4 veces); cartera de pesos iguales, escalada para que su riesgo diario sea la mitad del total. Escala fijada aquí: la de la pata 1 en 2023-2026 (desviación diaria de la pata 1 / de la pata 2 en ese tramo) |
+| Costes pata 2 | 0,10 % por unidad movida |
+| Ventas | Compras y ventas en las dos patas (las ventas, solo en simulación) |
+
+Se compara con la regla con calma al 1 % y con TSMOM solo: ganancia, caída con interés compuesto,
+Sharpe y cociente. La combinación se confirma si su Sharpe y su cociente superan a los de las dos
+patas por separado en 2027. Si no, no concluyente.
+
 ## Qué se compara al final de 2027
 1. Regla sin filtro, calma 1 % y mezcla hasta 2 %: ganancia y caída con interés compuesto, y el
    cociente.
