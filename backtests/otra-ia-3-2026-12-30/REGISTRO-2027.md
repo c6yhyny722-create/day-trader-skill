@@ -50,6 +50,19 @@ patas por separado en 2027. Si no, no concluyente.
 | Sharpe | Media / desviación de los rendimientos diarios × raíz de 365, igual en todas las versiones. |
 | Intervalos | Remuestreo con los mismos bloques de fechas para todas las versiones; se recalcula la diferencia que decide (Sharpe y cociente) en cada remuestreo. Principal: bloques de 14 días; comprobación: 7 y 28. |
 
+### Precisiones del 30/12/2026 (segunda revisión externa)
+
+| Punto | Definición |
+|---|---|
+| Curva diaria | Cada operación de la regla, abierta o cerrada, suma cada día UTC su cambio de valor en R, valorada al cierre de la última vela de 1h del día e incluido el coste de salida estimado. El día de cierre suma lo que falta hasta su R final (comprobado: diferencia máxima 0,00005 R). Sharpe y caída salen de esta curva. El tamaño se fija sobre el patrimonio total; la curva se capitaliza día a día. |
+| Tope 4x | Es un tope por moneda ANTES de la escala. Máximo teórico bruto del TSMOM: 14,5876x solo y 7,2938x en mitad y mitad, más la regla de 1h. La exposición final se apunta cada día (bruta, neta y equivalente BTC). A 30/12/2026: TSMOM solo bruta 0,51x. |
+| Rebalanceo TSMOM | Señal y volatilidad con el cierre diario de Bitstamp de las 00:00 UTC del día d (365 días y 60 rendimientos simples; anualizada con raíz de 365). La nueva posición gana o pierde desde ese cierre (rendimiento del día d+1). El 0,10 % se cobra sobre el cambio del peso objetivo; el cambio de peso por movimiento de precios no se cobra (simplificación). |
+| Entradas de 1h | Solo a la apertura de la vela siguiente; no hay órdenes pendientes. Si esa apertura queda fuera de la zona de 0,5R o más allá del stop, no hay entrada y la señal se descarta. La calma se decide el día de la señal, así que nada cruza a un día bloqueado. Un salto más allá del stop con la operación abierta se cierra al precio de la vela según la simulación del estudio (cuenta el stop). |
+| Financiación | El TSMOM y la mezcla son resultados simulados con comisión de negociación y SIN financiación. Su efecto en 2027 es no evaluable. |
+| Incidencias | Día incompleto = alguna moneda con menos de 24 velas de 1h o sin vela diaria. Se apunta en la vigilancia. Si al cierre de 2027 faltan datos de un día en alguna moneda, esa versión se marca «no evaluable» para ese día y se dice. |
+| Exposición BTC | Beta de cada moneda frente a BTC con los 90 últimos rendimientos diarios cerrados. Equivalente BTC = suma de peso con signo x beta, por pata y conjunta. |
+| Dinero real | No se usa en 2027 con este protocolo: falta límite conjunto de riesgo, medir ejecución, financiación y margen. |
+
 ### Cómo se lee el resultado de 2027
 - Calma frente a regla: mejora del cociente ganancia/caída **y** ganancia neta positiva. Se publica por
   separado cuánto cambia la ganancia y cuánto la caída.
