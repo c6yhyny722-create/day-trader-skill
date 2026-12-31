@@ -22,8 +22,14 @@ decir COINCIDEN.
 3. Tipo A: se instalan. Tipo B: se prueban como candidatas en la sombra.
 4. Se apunta aquí abajo cada mejora y el texto para pasársela a la otra IA.
 
+Autorización permanente del usuario (31/12/2026): las mejoras de tipo A se instalan directamente, sin
+preguntar (rama, pruebas, petición de unión y merge). No cambia los límites: nada de órdenes a
+brókeres, nada de tocar alertas, y el registro de 2027 sigue congelado.
+
 ## Registro de mejoras
 
 | Fecha | Mejora | Tipo | Estado | ¿Pasar a la otra IA? |
 |---|---|---|---|---|
 | 30/12/2026 | Código del registro congelado en `cuaderno-2027/congelado/` | A | Instalada | No (su bot ya es independiente) |
+| 31/12/2026 | Ficha del TSMOM el primer día: el cambio es la entrada entera (antes restaba una posición que la cuenta no tenía) | A | Instalada al unir esta petición | Solo que lo compruebe en el suyo |
+| 31/12/2026 | `revisar.py`: huella del código congelado y estadísticas de la semana | A | Instalada al unir esta petición | Opcional |

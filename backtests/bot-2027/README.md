@@ -26,3 +26,6 @@ Seguridad, tomada de bots publicados (Freqtrade: modo «dry-run» y «protection
 
 Prueba: `--desde 2026-12-01 --ahora "2026-12-29 16:03"` repite el bot en ese momento
 (dio la venta de XLM de las 17:00 de Madrid del 29/12/2026).
+
+Revisión semanal: `python3 backtests/bot-2027/revisar.py` comprueba que el código congelado no ha
+cambiado y resume la semana del cuaderno (no baja datos).

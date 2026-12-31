@@ -38,6 +38,12 @@ def emoji(lado):
     return "🟢 COMPRA" if lado == "COMPRA" else "🔴 VENTA"
 
 
+def peso_previo(pesos, ayer, desde):
+    """Peso que ya tenía la cuenta. El primer día es 0: el registro empieza sin posiciones (igual que
+    apuntar.pata2), así que el cambio es la entrada entera."""
+    return 0.0 if ayer is None or ayer < desde // 86400 - 1 else pesos[ayer]
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--capital", type=float, default=10000.0, help="capital de la cuenta de papel en dólares (los precios de Bitstamp son en USD)")
@@ -49,7 +55,8 @@ def main():
         print("⏸️ ESPERAR\nInterruptor de parada activado (backtests/bot-2027/PARAR): no se generan fichas.")
         return
     desde = int(datetime.strptime(a.desde, "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp())
-    if ahora < desde + 3600:
+    # La ficha TSMOM se puede publicar a medianoche, antes del primer cierre horario.
+    if ahora < desde:
         print("⏸️ ESPERAR\nEl bot empieza el %s." % a.desde)
         return
     horas = int((ahora - desde) / 3600) + 24 * 40
@@ -107,7 +114,7 @@ def main():
         for m, v in hoy.items():
             ayer = sorted(wdia[m])[-2] if len(wdia[m]) > 1 else None
             obj = v["w"] / nm * ap.ESCALA * PESO_TSMOM * patrimonio
-            prev = (wdia[m][ayer] / nm * ap.ESCALA * PESO_TSMOM * patrimonio) if ayer is not None else 0.0
+            prev = peso_previo(wdia[m], ayer, desde) / nm * ap.ESCALA * PESO_TSMOM * patrimonio
             lineas.append("| %s | %s | %.0f $ | %+.0f $ |" % (m, emoji(v["posicion"]), abs(obj), obj - prev))
     # 4) avisos de seguridad (no cambian las reglas)
     stops24 = sum(1 for f in sen if f.get("estado") == "cerrada" and f.get("calma") and f.get("R", 0) < 0
