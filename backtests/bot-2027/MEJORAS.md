@@ -33,3 +33,4 @@ brókeres, nada de tocar alertas, y el registro de 2027 sigue congelado.
 | 30/12/2026 | Código del registro congelado en `cuaderno-2027/congelado/` | A | Instalada | No (su bot ya es independiente) |
 | 31/12/2026 | Ficha del TSMOM el primer día: el cambio es la entrada entera (antes restaba una posición que la cuenta no tenía) | A | Instalada al unir esta petición | Solo que lo compruebe en el suyo |
 | 31/12/2026 | `revisar.py`: huella del código congelado y estadísticas de la semana | A | Instalada al unir esta petición | Opcional |
+| 31/12/2026 | Freqtrade como segundo motor que verifica la regla (solo compras): 96 % de entradas iguales (`robot-abierto-2026-12-31/`) | A | Instalada | Sí, opcional: le puede servir para verificar su bot |
