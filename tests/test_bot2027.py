@@ -69,6 +69,18 @@ class Bot2027(unittest.TestCase):
         self.assertIn("| Quitadas por la calma | 1 | -1.00 | -1.000 | 0 % |", t)
         self.assertIn("suma de 1 observaciones: estimado -1.00 %, observado -2.00 %", t)
 
+    def test_cambio_de_bloque_4h(self):
+        # La última hora de un bloque de 4h usa el bloque anterior, como el registro y el script de Pine.
+        s = importlib.util.spec_from_file_location(
+            "cripto_congelado", os.path.join(BOT, "..", "cuaderno-2027", "congelado", "cripto.py"))
+        cr = importlib.util.module_from_spec(s); s.loader.exec_module(cr)
+        t0 = int(datetime(2027, 1, 1, tzinfo=timezone.utc).timestamp())
+        v4 = [{"t": t0 - 14400 * (60 - i), "o": 1.0, "h": 1.0, "l": 1.0, "c": 100.0 + i} for i in range(62)]
+        cierre = {b["t"]: b["c"] for b in v4}
+        self.assertEqual(cr.contexto(v4, t0 + 3 * 3600)[0], cierre[t0 - 14400])   # 03:00 -> bloque 20:00
+        self.assertEqual(cr.contexto(v4, t0 + 4 * 3600)[0], cierre[t0])           # 04:00 -> bloque 00:00
+        self.assertEqual(cr.contexto(v4, t0)[0], cierre[t0 - 14400])              # 00:00 -> bloque 20:00
+
 
 if __name__ == "__main__":
     unittest.main()
