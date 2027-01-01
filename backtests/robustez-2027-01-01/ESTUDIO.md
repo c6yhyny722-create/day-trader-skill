@@ -53,3 +53,44 @@ Elección año a año (el mejor ajuste de los 2 años anteriores, probado en el 
    «regla con calma» y a «mitad y mitad».
 
 Repetir: `python3 robustez.py CARPETA_CON_FEATHER salida.json` (necesita numpy, pandas y scipy).
+
+## Segunda prueba: las versiones del registro (`robustez2.py`, resultados en `robustez2.json`)
+
+Igual que el cuaderno: una operación a la vez por moneda, filtro de calma (volatilidad de 10 días por
+encima del percentil 70 del año anterior: no se entra), TSMOM con su escala 3,6469 y coste del 0,10 %.
+Mismos 105 ajustes de la regla, 2020 a 2026. R contado el día en que cierra cada operación.
+
+| Prueba | Regla base 1 % | Regla con calma 1 % | Mitad y mitad |
+|---|---|---|---|
+| Ganancia al año | 27,2 % | 31,1 % | 29,9 % |
+| Sharpe anual (mediana de los 105) | 0,92 (0,56) | 1,09 (0,81) | 1,28 (1,08) |
+| Puesto de 20/10/50 | 11 de 105 | 16 de 105 | 10 de 105 |
+| Ajustes con ganancia | 83,8 % | 98,1 % | 100 % |
+| Probabilidad de sobreajuste (PBO) | 19,2 % | 35,1 % | 29,2 % |
+| Sharpe deflactado, 105 intentos | 0,52 | 0,87 | **0,99** ✅ |
+| Sharpe deflactado, 1000 intentos | 0,26 | 0,73 | **0,98** ✅ |
+| Caída máxima real | 33,8 % | 23,9 % | 25,8 % |
+| Caída Montecarlo p95 | 59,9 % | 50,1 % | 41,0 % |
+
+TSMOM solo (sin rejilla): Sharpe 0,80, 23,3 % al año, caída 42,2 %.
+
+Año a año, mitad y mitad (ganancia %): elegido por los 2 años anteriores / 20/10/50 fijo / mediana.
+
+| Año | Elegido | Elegido % | Fijo % | Mediana % |
+|---|---|---|---|---|
+| 2022 | 30/14/50 | +20,4 | +28,3 | +24,2 |
+| 2023 | 20/10/100 | +0,7 | -1,2 | -1,1 |
+| 2024 | 25/10/100 | +20,9 | +46,5 | +34,8 |
+| 2025 | 20/7/50 | +8,5 | +20,4 | +11,2 |
+| 2026 | 30/7/50 | +40,2 | +45,3 | +28,1 |
+
+### Lectura
+
+1. **Mitad y mitad es la única versión que pasa el Sharpe deflactado (0,98 incluso contando 1000
+   intentos)**, gana con los 105 ajustes y tiene la caída de Montecarlo más baja. Es la versión con
+   más respaldo estadístico del estudio.
+2. La regla con calma se queda cerca (0,73 a 0,87); la regla base sola no llega.
+3. Dejar 20/10/50 fijo gana a reoptimizar cada año en 4 de 5 años: no hay que reoptimizar.
+4. Cautelas: 2020-2026 incluye los años con los que se diseñaron la calma y el TSMOM (por eso se cuentan
+   1000 intentos); el TSMOM no tiene rejilla propia; el R se cuenta al cierre, no a mercado cada día.
+   La prueba de verdad es 2027, que está congelado y se apunta cada día.
