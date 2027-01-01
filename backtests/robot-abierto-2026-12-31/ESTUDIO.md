@@ -26,16 +26,28 @@ estrellas cambian cada día; las licencias se comprobaron en sus repositorios.
 3. Comparamos operación por operación con nuestro motor congelado (`comparar_motores.py`), solo
    compras, de junio de 2023 a diciembre de 2026, una operación a la vez por moneda:
 
-| Moneda | Nuestro motor | Freqtrade | Misma entrada | Misma salida |
-|---|---|---|---|---|
-| BTC | 160 | 157 | 149 | 149 |
-| ETH | 163 | 162 | 158 | 156 |
-| SOL | 192 | 190 | 186 | 184 |
-| DOGE | 192 | 193 | 185 | 181 |
-| XLM | 195 | 196 | 194 | 191 |
+| Moneda | Nuestro motor | Freqtrade | Misma entrada | Salida exacta | Salida ±1 h |
+|---|---|---|---|---|---|
+| BTC | 160 | 157 | 149 | 138 | 149 |
+| ETH | 163 | 162 | 158 | 146 | 156 |
+| SOL | 192 | 190 | 186 | 181 | 184 |
+| DOGE | 192 | 193 | 185 | 178 | 181 |
+| XLM | 195 | 196 | 194 | 188 | 191 |
+| Total | 902 | 898 | 872 | 831 | 861 |
 
-Coinciden el 96 % de las entradas y, de esas, el 99 % de las salidas. Las pocas diferencias vienen de
-cómo arranca la media EMA y de volver a entrar en la misma vela en que se cerró la anterior.
+Entradas iguales: 872 de 902 (96,7 %). De esas, salida exacta (misma hora y mismo motivo: objetivo,
+stop o tiempo) en 831 (95,3 %) y salida con hasta una hora de diferencia en 861 (98,7 %). Las pocas
+diferencias vienen de cómo arranca la media EMA y de volver a entrar en la misma vela en que se cerró
+la anterior. Cifras generadas por el script en `RESULTADO.md` (31/12/2026, mejora pedida por la
+revisión externa: exacta y con tolerancia por separado).
+
+## Pruebas guardadas
+
+- `prueba/ud/data/bitstamp/`: las velas exactas de Bitstamp usadas (1h y 4h, formato feather).
+- `prueba/ud/backtest_results/`: el ZIP exacto de la prueba de Freqtrade (operaciones, config y estrategia).
+- `HUELLAS.txt`: SHA-256 de cada uno. `python3 comparar_motores.py` repite la comparación con esos archivos.
+- `tests/test_bot2027.py` comprueba el cambio de bloque de 4h: la vela de 03:00 a 04:00 UTC usa el
+  bloque de 20:00 a 00:00, y la de 04:00 a 05:00 ya usa el de 00:00 a 04:00.
 
 Al principio solo coincidía el 67 %: Freqtrade usa la vela de 4h recién cerrada en la última hora del
 bloque y nuestro motor (igual que el script de TradingView) usa la anterior. Alineado eso, casi todo cuadra.
@@ -56,7 +68,7 @@ python3 -m venv venv && venv/bin/pip install freqtrade
 venv/bin/freqtrade create-userdir --userdir ud && cp Ruptura20.py ud/strategies/
 venv/bin/freqtrade download-data -c config.json --userdir ud -t 1h 4h --timerange 20230101-
 venv/bin/freqtrade backtesting -c config.json --userdir ud -s Ruptura20 --timerange 20230601-20261231 --export trades
-venv/bin/python comparar_motores.py RUTA_DONDE_ESTA_ud
+venv/bin/python comparar_motores.py CARPETA_DONDE_ESTA_ud   (sin carpeta: usa prueba/)
 ```
 
 En la nube de Claude hay un proxy: hay que añadir su certificado al `certifi` del entorno aparte.
