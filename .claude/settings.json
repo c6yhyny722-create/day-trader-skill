@@ -14,11 +14,11 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "mcp__.*",
+        "matcher": "mcp__.*|Bash|Edit|Write|MultiEdit|NotebookEdit",
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/confirm_orders.py\""
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/seguridad.py\""
           }
         ]
       }
