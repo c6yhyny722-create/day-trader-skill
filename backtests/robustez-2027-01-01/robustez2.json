@@ -1,0 +1,164 @@
+[
+ {
+  "version": "regla base (1 %)",
+  "ganancia_total_%": 438.8,
+  "ganancia_anual_%": 27.2,
+  "sharpe_anual": 0.92,
+  "sharpe_anual_mediana_rejilla": 0.56,
+  "puesto": 11,
+  "ajustes_con_ganancia_%": 83.8,
+  "PBO": 0.192,
+  "PSR_contra_0": 0.994,
+  "DSR_N105": 0.5176,
+  "DSR_N1000": 0.2607,
+  "caida_max_%": 33.8,
+  "caida_montecarlo_p95_%": 59.9,
+  "ano_a_ano": [
+   [
+    2022,
+    "30/20/50",
+    3.5,
+    17.6,
+    8.2
+   ],
+   [
+    2023,
+    "30/14/100",
+    12.9,
+    11.7,
+    7.5
+   ],
+   [
+    2024,
+    "20/20/100",
+    26.2,
+    45.4,
+    16.9
+   ],
+   [
+    2025,
+    "20/7/50",
+    -2.9,
+    40.6,
+    16.7
+   ],
+   [
+    2026,
+    "25/7/50",
+    25.7,
+    54.4,
+    13.9
+   ]
+  ]
+ },
+ {
+  "version": "regla con calma (1 %)",
+  "ganancia_total_%": 565.3,
+  "ganancia_anual_%": 31.1,
+  "sharpe_anual": 1.09,
+  "sharpe_anual_mediana_rejilla": 0.81,
+  "puesto": 16,
+  "ajustes_con_ganancia_%": 98.1,
+  "PBO": 0.351,
+  "PSR_contra_0": 0.9988,
+  "DSR_N105": 0.872,
+  "DSR_N1000": 0.7282,
+  "caida_max_%": 23.9,
+  "caida_montecarlo_p95_%": 50.1,
+  "ano_a_ano": [
+   [
+    2022,
+    "30/14/50",
+    4.4,
+    18.1,
+    11.1
+   ],
+   [
+    2023,
+    "20/10/100",
+    23.0,
+    17.8,
+    18.2
+   ],
+   [
+    2024,
+    "20/20/100",
+    22.4,
+    40.5,
+    20.5
+   ],
+   [
+    2025,
+    "25/7/50",
+    38.6,
+    55.5,
+    32.9
+   ],
+   [
+    2026,
+    "30/7/50",
+    38.7,
+    49.1,
+    16.6
+   ]
+  ]
+ },
+ {
+  "version": "mitad y mitad",
+  "ganancia_total_%": 525.5,
+  "ganancia_anual_%": 29.9,
+  "sharpe_anual": 1.28,
+  "sharpe_anual_mediana_rejilla": 1.08,
+  "puesto": 10,
+  "ajustes_con_ganancia_%": 100.0,
+  "PBO": 0.292,
+  "PSR_contra_0": 0.9997,
+  "DSR_N105": 0.9897,
+  "DSR_N1000": 0.9772,
+  "caida_max_%": 25.8,
+  "caida_montecarlo_p95_%": 41.0,
+  "ano_a_ano": [
+   [
+    2022,
+    "30/14/50",
+    20.4,
+    28.3,
+    24.2
+   ],
+   [
+    2023,
+    "20/10/100",
+    0.7,
+    -1.2,
+    -1.1
+   ],
+   [
+    2024,
+    "25/10/100",
+    20.9,
+    46.5,
+    34.8
+   ],
+   [
+    2025,
+    "20/7/50",
+    8.5,
+    20.4,
+    11.2
+   ],
+   [
+    2026,
+    "30/7/50",
+    40.2,
+    45.3,
+    28.1
+   ]
+  ]
+ },
+ {
+  "version": "TSMOM solo (sin rejilla)",
+  "sharpe_anual": 0.8,
+  "ganancia_anual_%": 23.3,
+  "caida_max_%": 42.2
+ }
+]
