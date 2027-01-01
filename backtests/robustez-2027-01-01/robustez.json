@@ -1,0 +1,74 @@
+{
+ "ajustes": 105,
+ "dias": 2557,
+ "operaciones_elegida": 14267,
+ "R_total_elegida": 701.8,
+ "sharpe_anual_elegida": 0.58,
+ "puesto_elegida": 33,
+ "ajustes_con_R_positivo_%": 89.5,
+ "sharpe_anual_mediana": 0.5,
+ "PBO": 0.117,
+ "DSR_N105": 0.359,
+ "DSR_N1000": 0.1843,
+ "caida_R_real": 287.0,
+ "caida_R_montecarlo_p50": 80.4,
+ "caida_R_montecarlo_p95": 120.5,
+ "caida_R_montecarlo_p99": 146.7,
+ "ano_a_ano": [
+  {
+   "anio": 2022,
+   "elegido_por_datos": [
+    50,
+    20,
+    100
+   ],
+   "R_elegido": 60.2,
+   "R_20_10_50": -66.8,
+   "R_mediana_rejilla": -27.8
+  },
+  {
+   "anio": 2023,
+   "elegido_por_datos": [
+    10,
+    20,
+    100
+   ],
+   "R_elegido": 245.6,
+   "R_20_10_50": 72.4,
+   "R_mediana_rejilla": 60.5
+  },
+  {
+   "anio": 2024,
+   "elegido_por_datos": [
+    30,
+    20,
+    100
+   ],
+   "R_elegido": 77.0,
+   "R_20_10_50": 144.5,
+   "R_mediana_rejilla": 91.7
+  },
+  {
+   "anio": 2025,
+   "elegido_por_datos": [
+    10,
+    20,
+    100
+   ],
+   "R_elegido": 174.9,
+   "R_20_10_50": 281.6,
+   "R_mediana_rejilla": 192.1
+  },
+  {
+   "anio": 2026,
+   "elegido_por_datos": [
+    25,
+    10,
+    50
+   ],
+   "R_elegido": 47.7,
+   "R_20_10_50": 126.5,
+   "R_mediana_rejilla": -29.1
+  }
+ ]
+}
